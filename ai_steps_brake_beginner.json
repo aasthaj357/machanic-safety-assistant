@@ -1,0 +1,1305 @@
+[
+    {
+        "step_number": 1,
+        "timestamp": "0.00-4.58",
+        "action": "Hey guys, Chris Fix here and today I'm going to show you how to replace your brake pads",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_0.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "Working with brake system components requires moderate force and proper torque application.",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Ensure proper clearance of caliper and rotor before attempting to remove old pads.",
+            "efficiency_tip": "Use a calibrated torque wrench for accurate tightening."
+        }
+    },
+    {
+        "step_number": 2,
+        "timestamp": "21.82-25.94",
+        "action": "video, you'll know everything you need to do to be able to replace the brakes yourself.",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_1.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "working with tools and applying moderate force",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "be mindful of socket set and torque wrench usage to avoid injury",
+            "efficiency_tip": "use a breaker bar for added leverage, but be careful not to slip"
+        }
+    },
+    {
+        "step_number": 3,
+        "timestamp": "68.24-73.40",
+        "action": "You need a simple socket set, a breaker bar, a torque wrench, a metal wire brush, and",
+        "risk_level": "MEDIUM",
+        "frame": "frames/frame_2.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "lifting heavy tools (jack) and using torque wrench",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Ensure jack is properly placed and stable before lifting. Use torque wrench according to manufacturer's instructions.",
+            "efficiency_tip": "Use a floor jack with a low lifting point for stability."
+        }
+    },
+    {
+        "step_number": 4,
+        "timestamp": "90.12-93.84",
+        "action": "You're also going to need to get your tires off the ground so I'll be using a jack and",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_3.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "Lifting car with jack and working under it poses injury risk.",
+            "ppe": [
+                "Safety glasses",
+                "Steel-toed boots",
+                "High-visibility vest"
+            ],
+            "warning": "Make sure jack stands are securely in place before lifting the car. Always maintain three points of contact (two hands or one hand and one foot).",
+            "efficiency_tip": "Use a torque wrench to ensure proper tightening of lug nuts, rather than relying on guesswork."
+        }
+    },
+    {
+        "step_number": 5,
+        "timestamp": "95.12-97.32",
+        "action": "jack stands. And those are all the tools you're going to need.",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_4.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "lifting a vehicle with a jack can be hazardous if not done properly",
+            "ppe": [
+                "Safety glasses",
+                "Knee pads"
+            ],
+            "warning": "Always use jack stands and ensure the car is securely supported. Never get under a lifted vehicle.",
+            "efficiency_tip": "Use a high-quality jack and follow the manufacturer's instructions for lifting a vehicle of this weight."
+        }
+    },
+    {
+        "step_number": 6,
+        "timestamp": "133.76-137.04",
+        "action": "First, you want to safely lift the car off the ground and then remove the wheel.",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_5.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "lifting a vehicle and using tools like jacks and wrenches can be hazardous if proper precautions aren't taken",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "always use jack stands and ensure the car is securely supported before lifting, and never leave any tools or equipment unattended while working underneath the vehicle",
+            "efficiency_tip": "use a lift point specifically designed for your vehicle type to reduce strain and risk of injury"
+        }
+    },
+    {
+        "step_number": 7,
+        "timestamp": "137.04-140.88",
+        "action": "Second, remove the brake pads, unbolt the caliper, and remove the rotor.",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_6.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "Parsing failed, defaulted",
+            "ppe": [],
+            "warning": "Check step manually",
+            "efficiency_tip": "Proceed carefully"
+        }
+    },
+    {
+        "step_number": 8,
+        "timestamp": "140.88-145.64",
+        "action": "Third, put the new rotor on, reattach the caliper, and install the new brake pads.",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_7.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "lifting the front end and handling heavy components",
+            "ppe": [
+                "lifting equipment",
+                "gloves"
+            ],
+            "warning": "make sure lifting equipment is secure and used correctly, avoid sudden movements",
+            "efficiency_tip": "lift in small increments, use jack stands for support"
+        }
+    },
+    {
+        "step_number": 9,
+        "timestamp": "154.20-156.20",
+        "action": "lift the front end off the ground.",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_8.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "lifting the front end and using heavy tools",
+            "ppe": [
+                "lift assist device",
+                "gloves"
+            ],
+            "warning": "Ensure proper lifting technique to avoid injury. Use a lift assist device if possible.",
+            "efficiency_tip": "Pre-lift all lug nuts to reduce stress on the caliper and prevent damage"
+        }
+    },
+    {
+        "step_number": 10,
+        "timestamp": "163.40-166.84",
+        "action": "And before we lift the tires off the ground, we want to crack all the lug nuts so they're",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_9.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "lifting heavy vehicle and risk of injury from falling or crushing",
+            "ppe": [
+                "jacking equipment",
+                "wheel chocks"
+            ],
+            "warning": "ensure proper jacking procedure and stabilize vehicle before lifting",
+            "efficiency_tip": "consult owner's manual for recommended jacking points to avoid damage"
+        }
+    },
+    {
+        "step_number": 11,
+        "timestamp": "171.56-175.48",
+        "action": "If you're not sure where to jack up your car from, go check out the owner's manual.",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_10.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "lifting tires and using heavy tools",
+            "ppe": [
+                "jacking pad",
+                "torque wrench"
+            ],
+            "warning": "always use proper jacking techniques and ensure vehicle stability before lifting",
+            "efficiency_tip": "use a lug nut key to speed up the process"
+        }
+    },
+    {
+        "step_number": 12,
+        "timestamp": "180.52-184.24",
+        "action": "jack the car up from. Since you replace brake pads in pairs, we're going to be doing both front brake pads.",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_11.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "moderate force required for lifting car",
+            "ppe": [
+                "jack stands",
+                "tire chocks"
+            ],
+            "warning": "ensure stable lift and proper positioning of jack",
+            "efficiency_tip": "use a hydraulic floor jack for easier lifting"
+        }
+    },
+    {
+        "step_number": 13,
+        "timestamp": "184.24-188.88",
+        "action": "So I like jacking the car up from the middle so both tires raise up at the same time.",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_12.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "moderate force and tools required for lifting the car",
+            "ppe": [
+                "jacking bars",
+                "wheel chocks"
+            ],
+            "warning": "ensure proper jacking points and use jack stands for added stability",
+            "efficiency_tip": "use a hydraulic jack for easier lifting and consider using a lift kit for improved accessibility"
+        }
+    },
+    {
+        "step_number": 14,
+        "timestamp": "188.88-192.32",
+        "action": "And the best way to lift up both front tires is by jacking it up from the front cross",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_13.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "Lifting a vehicle can result in injury if proper procedures are not followed.",
+            "ppe": [
+                "jack stand"
+            ],
+            "warning": "Ensure the jack stand is securely positioned under the car and always maintain three points of contact (two tires and the frame).",
+            "efficiency_tip": "Use a jack stand to lift and support the vehicle, allowing you to work underneath safely."
+        }
+    },
+    {
+        "step_number": 15,
+        "timestamp": "196.76-200.36",
+        "action": "And with the car in the air, slide your jack stand underneath the car.",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_14.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "lifting and being under the car pose injury risk",
+            "ppe": [
+                "high-visibility vest",
+                "knee pads"
+            ],
+            "warning": "always use a jack with a load rating suitable for the vehicle's weight, ensure proper placement of jack stand before getting underneath",
+            "efficiency_tip": "use a hydraulic floor jack and consult manufacturer guidelines to reduce strain"
+        }
+    },
+    {
+        "step_number": 16,
+        "timestamp": "200.36-203.92",
+        "action": "And I try to just stick my arms underneath the car when I move the jack stand.",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_15.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "Potential for injury from falling car or pinched arms",
+            "ppe": [
+                "Safety glasses",
+                "Gloves"
+            ],
+            "warning": "Never be under a lifted vehicle until it is securely supported by jack stands. Use gloves to protect hands and safety glasses to prevent eye injuries.",
+            "efficiency_tip": "Use a hydraulic jack with built-in lock to reduce the risk of accidental drops."
+        }
+    },
+    {
+        "step_number": 17,
+        "timestamp": "205.52-209.80",
+        "action": "You don't want to be under the car until the car is securely set onto the jack stands.",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_16.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "injury risk from being crushed by the car",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Never place yourself under the car until it's securely supported on jack stands",
+            "efficiency_tip": "Use a spotter to ensure the car is stable before moving underneath"
+        }
+    },
+    {
+        "step_number": 18,
+        "timestamp": "209.80-213.48",
+        "action": "Now when looking for a place to put your jack stands, this right here is the floor board.",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_17.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "Injury risk from lifting car and potential damage to vehicle",
+            "ppe": [
+                "Safety glasses",
+                "Steel-toed shoes"
+            ],
+            "warning": "Ensure car is securely set onto jack stands before working underneath.",
+            "efficiency_tip": "Use a jack stand that fits your floor type to prevent damage or accidents."
+        }
+    },
+    {
+        "step_number": 19,
+        "timestamp": "213.48-216.92",
+        "action": "If you put it here, your jack will go right through the floor into your car.",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_18.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "Lifting and supporting a heavy vehicle without proper support can cause injury or damage.",
+            "ppe": [
+                "jackstands",
+                "gloves"
+            ],
+            "warning": "Always ensure jack stands are securely in place before lowering the car, and consider using gloves for grip.",
+            "efficiency_tip": "Use a flat, stable surface to prevent the car from rolling off the stand while lowering it."
+        }
+    },
+    {
+        "step_number": 20,
+        "timestamp": "225.16-229.52",
+        "action": "And after both jack stands are in place, slowly lower the car down so that the jack stands",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_19.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "Lifting a vehicle requires careful planning and execution to avoid accidents.",
+            "ppe": [
+                "jack stands",
+                "wheel chocks"
+            ],
+            "warning": "Ensure both jack stands are securely in place before lowering the car. Verify stability of the stand and adjust as needed.",
+            "efficiency_tip": "Use wheel chocks to prevent the vehicle from rolling while lifting."
+        }
+    },
+    {
+        "step_number": 21,
+        "timestamp": "231.32-234.76",
+        "action": "securely support the car. And just as some backup, I like to set up the jack so there's some light pressure on",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_20.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "moderate force required for lifting and supporting the car",
+            "ppe": [
+                "safety glasses",
+                "gloves"
+            ],
+            "warning": "Ensure jack stands are securely positioned to prevent sudden collapse",
+            "efficiency_tip": "Double-check jack stand stability before proceeding"
+        }
+    },
+    {
+        "step_number": 22,
+        "timestamp": "241.32-246.64",
+        "action": "stable and doesn't move. And with the car safely lifted off the ground, we can remove the lug nuts and remove the wheel.",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_21.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "lifting and supporting heavy vehicle parts",
+            "ppe": [
+                "gloves",
+                "steel-toed boots"
+            ],
+            "warning": "ensure jack is stable and sturdy before lifting, do not lift alone",
+            "efficiency_tip": "use a centering device to prevent wheel movement during lifting"
+        }
+    },
+    {
+        "step_number": 23,
+        "timestamp": "259.12-261.92",
+        "action": "So now we want to remove the old brake pads and our old rotor.",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_22.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "working with mechanical components and bolts",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "be mindful of loose parts and sharp edges",
+            "efficiency_tip": "use a torque wrench to avoid over-tightening"
+        }
+    },
+    {
+        "step_number": 24,
+        "timestamp": "261.92-265.64",
+        "action": "And in order to do that, we need to get access to the bolt behind the caliper here.",
+        "risk_level": "MEDIUM",
+        "frame": "frames/frame_23.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required for caliper removal",
+            "ppe": [
+                "steering wheel control gloves"
+            ],
+            "warning": "ensure proper clearance before rotating steering wheel",
+            "efficiency_tip": "consider using a lug wrench or breaker bar for additional leverage"
+        }
+    },
+    {
+        "step_number": 25,
+        "timestamp": "268.60-273.44",
+        "action": "So get in the car and turn the steering wheel so the bolts to the caliper are more accessible.",
+        "risk_level": "MEDIUM",
+        "frame": "frames/frame_24.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required for access, potential pinch points with caliper",
+            "ppe": [
+                "gloves",
+                "steering wheel cover"
+            ],
+            "warning": "Be mindful of caliper and bolts to avoid pinching or scratching yourself",
+            "efficiency_tip": "Use the steering wheel lock to stabilize the wheel while accessing the bolts"
+        }
+    },
+    {
+        "step_number": 26,
+        "timestamp": "273.44-276.00",
+        "action": "And now it's that much easier to get to the bolts.",
+        "risk_level": "MEDIUM",
+        "frame": "frames/frame_25.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "lifting heavy caliper, moderate force required",
+            "ppe": [
+                "gloves",
+                "eye protection"
+            ],
+            "warning": "support the caliper to prevent accidental drop",
+            "efficiency_tip": "use a socket wrench or breaker bar for added leverage"
+        }
+    },
+    {
+        "step_number": 27,
+        "timestamp": "276.00-279.00",
+        "action": "The first thing we're going to do is we're going to remove the brake pads and in order",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_26.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "Moderate force required to loosen bolt, risk of injury if not done properly.",
+            "ppe": [
+                "Gloves"
+            ],
+            "warning": "Use appropriate socket and wrench to avoid stripping the bolt head. Apply even pressure and use a controlled motion to loosen the bolt.",
+            "efficiency_tip": "Use a breaker bar or long extension for extra leverage, making it easier to remove the bolt."
+        }
+    },
+    {
+        "step_number": 28,
+        "timestamp": "279.00-283.36",
+        "action": "to do that, we're going to go and remove this bolt right down here, which is going to allow",
+        "risk_level": "MEDIUM",
+        "frame": "frames/frame_27.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required for bolt removal.",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Be careful not to slip or apply excessive force, which could cause injury.",
+            "efficiency_tip": "Use a wrench or socket to loosen the bolt instead of relying solely on hand strength."
+        }
+    },
+    {
+        "step_number": 29,
+        "timestamp": "283.36-287.96",
+        "action": "our caliper to pivot upwards like a clamshell and then we could pull the pads out.",
+        "risk_level": "LOW",
+        "frame": "frames/frame_28.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "torque required to remove torx bolt",
+            "ppe": [
+                "Torx driver"
+            ],
+            "warning": "be careful not to apply too much pressure and damage surrounding components",
+            "efficiency_tip": "use a breaker bar or cheater pipe for extra leverage"
+        }
+    },
+    {
+        "step_number": 30,
+        "timestamp": "287.96-292.48",
+        "action": "Normally these bolts use a regular socket, but in this case, we have a torx bolt, so we're",
+        "risk_level": "MEDIUM",
+        "frame": "frames/frame_29.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Torque and moderate force required to loosen torx bolt.",
+            "ppe": [
+                "T50 Torx socket",
+                "Breaker bar"
+            ],
+            "warning": "Use caution when applying torque to avoid injury or damage.",
+            "efficiency_tip": "Start with the breaker bar to break loose stubborn bolts, then switch to a regular T50 Torx for finer control."
+        }
+    },
+    {
+        "step_number": 31,
+        "timestamp": "294.68-298.28",
+        "action": "using a T50 Torx. And I start off with the breaker bar every time just so you could break these bolts loose",
+        "risk_level": "MEDIUM",
+        "frame": "frames/frame_30.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "using breaker bar and T50 Torx on torx bolt",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "use caution when breaking loose stuck bolts",
+            "efficiency_tip": "start with breaker bar to minimize force and wear"
+        }
+    },
+    {
+        "step_number": 32,
+        "timestamp": "299.28-302.58",
+        "action": "easily. And then once you use your breaker bar to break the bolt loose, you could use a regular",
+        "risk_level": "MEDIUM",
+        "frame": "frames/frame_31.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Using high-torque tools like breaker bars can lead to loss of control and injury.",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Use caution when using breaker bars, make sure the bolt is fully seated before applying torque.",
+            "efficiency_tip": "Start with the correct size Torx bit for the bolt, apply steady pressure to avoid stripping the head."
+        }
+    },
+    {
+        "step_number": 33,
+        "timestamp": "302.58-306.00",
+        "action": "ratchet to loosen it up the rest of the way and it'll come right out.",
+        "risk_level": "MEDIUM",
+        "frame": "frames/frame_32.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required for prying open caliper",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "use caution when applying force to avoid accidental injury",
+            "efficiency_tip": "consider using a screwdriver or similar tool instead of prying force"
+        }
+    },
+    {
+        "step_number": 34,
+        "timestamp": "311.72-315.84",
+        "action": "Now we could pry open our caliper, which might take a little force and then remove our",
+        "risk_level": "LOW",
+        "frame": "frames/frame_33.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "potential for moderate force required for prying open caliper",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "use caution and controlled motion when applying force to avoid injury or damage",
+            "efficiency_tip": "consider using a specialized tool to reduce the need for prying"
+        }
+    },
+    {
+        "step_number": 35,
+        "timestamp": "319.12-322.52",
+        "action": "So for this brake caliper, we just had to remove that one bolt right down here.",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_34.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "Moderate force may be required to pry open caliper",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Use a suitable prying tool and apply even pressure to avoid damaging components",
+            "efficiency_tip": "Prepare the area beforehand to reduce risk of damage or injury"
+        }
+    },
+    {
+        "step_number": 36,
+        "timestamp": "322.52-326.48",
+        "action": "But on other brake calipers, there's also another bolt right up here that you could remove",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_35.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "moderate force required for lifting",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "lift with care, avoid sudden movements",
+            "efficiency_tip": "use a lift assist tool if available"
+        }
+    },
+    {
+        "step_number": 37,
+        "timestamp": "328.32-332.72",
+        "action": "In this case, all you have to do is lift this up like that and the caliper slides right",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_36.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "lifting and sliding out a heavy component (caliper) can cause injury or damage if not done properly",
+            "ppe": [
+                "gloves",
+                "lifting strap"
+            ],
+            "warning": "lift with care, avoid sudden movements and ensure brake line is secured before caliper removal",
+            "efficiency_tip": "use a lifting device to minimize strain and maintain control during the process"
+        }
+    },
+    {
+        "step_number": 38,
+        "timestamp": "333.72-337.48",
+        "action": "out. So the caliper removed, you don't want the caliper to just dangle by the brake line",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_37.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "lifting and handling heavy caliper equipment",
+            "ppe": [
+                "hard hat",
+                "gloves"
+            ],
+            "warning": "be mindful of your back when lifting, use proper lifting techniques to avoid injury",
+            "efficiency_tip": "consider enlisting a second person to help with the lift for added stability"
+        }
+    },
+    {
+        "step_number": 39,
+        "timestamp": "351.36-354.88",
+        "action": "All right, next we want to remove this caliper bracket so we could pull the old brake",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_38.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "Moderate force required for removal, potential for tool slippage or loss of control.",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Be mindful of your grip and maintain a secure hold on the caliper bracket to avoid accidents.",
+            "efficiency_tip": "Use a suitable puller tool to minimize force and reduce risk of damage."
+        }
+    },
+    {
+        "step_number": 40,
+        "timestamp": "355.88-359.60",
+        "action": "rotor off. And to remove the caliper bracket, we want to go behind the knuckle and you can see there's",
+        "risk_level": "LOW",
+        "frame": "frames/frame_39.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required for removal of bolts",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Be mindful of sharp edges and points on caliper bracket",
+            "efficiency_tip": "Use a socket wrench or ratchet to loosen the bolts quickly"
+        }
+    },
+    {
+        "step_number": 41,
+        "timestamp": "359.60-363.68",
+        "action": "a bolt right up here and a bolt right down here holding this bracket in that we need",
+        "risk_level": "MEDIUM",
+        "frame": "frames/frame_40.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required for bolting",
+            "ppe": [
+                "breaker bar"
+            ],
+            "warning": "apply gentle but firm force to avoid stripping bolts or damaging surrounding components",
+            "efficiency_tip": "use a breaker bar to reduce fatigue and increase control"
+        }
+    },
+    {
+        "step_number": 42,
+        "timestamp": "364.76-368.64",
+        "action": "to remove. In this case, it's a 15 millimeter bolt and again, start off with your breaker bar so",
+        "risk_level": "MEDIUM",
+        "frame": "frames/frame_41.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Tightening and loosening heavy-duty bolts without proper tools or technique can lead to hand fatigue, muscle strain, and potential injury.",
+            "ppe": [
+                "Wrench gloves",
+                "Torque wrench"
+            ],
+            "warning": "Use a breaker bar and torque wrench for initial tightening and loosening. Apply steady pressure and avoid sudden jerks.",
+            "efficiency_tip": "Use a pre-set torque value to ensure consistent tightening and prevent over-tightening."
+        }
+    },
+    {
+        "step_number": 43,
+        "timestamp": "370.36-373.24",
+        "action": "These are going to be the tightest bolts so they're going to be the toughest to brake",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_42.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "lifting heavy tools and applying moderate force",
+            "ppe": [
+                "breaker bar safety gloves"
+            ],
+            "warning": "Ensure proper grip on breaker bar to avoid injury. Use caution when cracking loose tight bolts.",
+            "efficiency_tip": "Use a socket wrench instead of a breaker bar for added control."
+        }
+    },
+    {
+        "step_number": 44,
+        "timestamp": "374.24-377.52",
+        "action": "loose. And again, after we're done cracking the bolts loose with our breaker bar, we could loosen",
+        "risk_level": "MEDIUM",
+        "frame": "frames/frame_43.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "injury risk from heavy tools and pressure",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "use caution when using breaker bar to avoid injury",
+            "efficiency_tip": "use proper technique and leverage to minimize effort"
+        }
+    },
+    {
+        "step_number": 45,
+        "timestamp": "380.28-384.20",
+        "action": "And that's one and now we'll remove the bottom and with no bolts holding it in, the caliper",
+        "risk_level": "MEDIUM",
+        "frame": "frames/frame_44.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "using a breaker bar on bolts requires moderate force",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "be mindful of sudden bolt release, keep hands away from working area",
+            "efficiency_tip": "use a breaker bar with a good grip to avoid fatigue"
+        }
+    },
+    {
+        "step_number": 46,
+        "timestamp": "385.84-388.84",
+        "action": "bracket slides right out. Now we're going to remove the brake rotor and you want to make sure that the brake rotor",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_45.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "lifting heavy object (brake rotor) with blunt force",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "keep hands and face clear of falling debris",
+            "efficiency_tip": "use a breaker bar or slide-hammer to reduce strain"
+        }
+    },
+    {
+        "step_number": 47,
+        "timestamp": "396.20-399.56",
+        "action": "So to remove the rotor, we're going to be using a large hammer and you want to use a pretty",
+        "risk_level": "LOW",
+        "frame": "frames/frame_46.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "lifting heavy rotor with large hammer poses injury risk",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "make sure to lift with proper form and avoid sudden movements",
+            "efficiency_tip": "consider using a pulley system or asking for assistance if possible"
+        }
+    },
+    {
+        "step_number": 48,
+        "timestamp": "457.72-461.72",
+        "action": "So I just removed all the grease, I sanded it down, used a little bit of primer, and then",
+        "risk_level": "LOW",
+        "frame": "frames/frame_47.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "Using a large hammer can cause injury risk due to improper handling or unexpected rebound.",
+            "ppe": [
+                "Safety glasses",
+                "Steel-toed shoes"
+            ],
+            "warning": "Wear protective gear and ensure proper footing when striking the rotor.",
+            "efficiency_tip": "Use a controlled, smooth motion with the hammer and maintain a secure stance."
+        }
+    },
+    {
+        "step_number": 49,
+        "timestamp": "471.60-473.72",
+        "action": "could install our new brake rotor.",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_48.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Handle the brake rotor carefully to avoid scratching the surrounding area.",
+            "efficiency_tip": "Install the new brake rotor immediately after primer drying for optimal adhesion."
+        }
+    },
+    {
+        "step_number": 50,
+        "timestamp": "473.72-477.44",
+        "action": "And before you go and install your brake rotor, one thing that they do with brake rotors",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_49.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "removing old oil and debris requires moderate force and potential for tool misalignment",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "avoid sharp edges and slippery surfaces",
+            "efficiency_tip": "use a cleaning brush to remove loose debris before using solvents"
+        }
+    },
+    {
+        "step_number": 51,
+        "timestamp": "490.80-494.08",
+        "action": "And you can see all the oils that are getting removed from that rotor surface.",
+        "risk_level": "LOW",
+        "frame": "frames/frame_50.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required to wipe away oils from brake rotor surface",
+            "ppe": [
+                "Gloves",
+                "Safety glasses"
+            ],
+            "warning": "Be cautious not to scratch or damage the rotor surface during cleaning",
+            "efficiency_tip": "Use a clean rag and gentle circular motions to remove oils effectively"
+        }
+    },
+    {
+        "step_number": 52,
+        "timestamp": "496.68-499.40",
+        "action": "Wipe it clean and again, look at all the oils removed.",
+        "risk_level": "LOW",
+        "frame": "frames/frame_51.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Minimal risk of contamination or physical harm",
+            "ppe": [
+                "Gloves"
+            ],
+            "warning": "Ensure all oils are fully removed to prevent residue affecting rotor performance",
+            "efficiency_tip": "Use a lint-free cloth to wipe clean and minimize rework"
+        }
+    },
+    {
+        "step_number": 53,
+        "timestamp": "500.48-502.60",
+        "action": "Good. Now we can install our rotor.",
+        "risk_level": "LOW",
+        "frame": "frames/frame_52.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "installing heavy rotor, moderate force required",
+            "ppe": [
+                "brake cleaning gloves"
+            ],
+            "warning": "ensure rotor is securely held to prevent movement during installation",
+            "efficiency_tip": "use a rotor holder or assistant to reduce manual effort"
+        }
+    },
+    {
+        "step_number": 54,
+        "timestamp": "509.56-513.00",
+        "action": "way on. So it prevents the rotor from moving while you install the rest of the brakes.",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_53.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "Minimal risk; only moderate force required for installation.",
+            "ppe": [],
+            "warning": "Ensure correct alignment before tightening.",
+            "efficiency_tip": "Use a torque wrench to save time and reduce errors."
+        }
+    },
+    {
+        "step_number": 55,
+        "timestamp": "513.00-517.36",
+        "action": "With the rotor securely in place, now we can install our caliper bracket, which is held",
+        "risk_level": "LOW",
+        "frame": "frames/frame_54.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "medium force required for bolt tightening and potential for vibration loosening",
+            "ppe": [
+                "gloves",
+                "eye protection"
+            ],
+            "warning": "apply thread locker with moderate force only, avoid overtightening",
+            "efficiency_tip": "use a torque wrench to ensure consistent force and prevent over-torquing"
+        }
+    },
+    {
+        "step_number": 56,
+        "timestamp": "519.36-522.84",
+        "action": "in with these two bolts. And we want to add some medium strength thread locker to prevent vibrations from loosening",
+        "risk_level": "MEDIUM",
+        "frame": "frames/frame_55.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force and torque required for bolt installation",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "be mindful of vibrations loosening bolts over time, apply thread locker correctly to avoid damage",
+            "efficiency_tip": "use a torque wrench to ensure proper tightening"
+        }
+    },
+    {
+        "step_number": 57,
+        "timestamp": "522.84-524.48",
+        "action": "up the bolts as we drive.",
+        "risk_level": "MEDIUM",
+        "frame": "frames/frame_56.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Tighten bolts evenly to avoid damaging surrounding components.",
+            "efficiency_tip": "Use a consistent tightening pattern and check torque specifications for optimal results."
+        }
+    },
+    {
+        "step_number": 58,
+        "timestamp": "524.48-528.56",
+        "action": "Now we can take a bolt and align our caliper bracket and tighten the bolt by hand.",
+        "risk_level": "MEDIUM",
+        "frame": "frames/frame_57.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "manual tightening only, no heavy tools or force required",
+            "PPE": [
+                "gloves"
+            ],
+            "warning": "be mindful of losing small bolts in tight spaces",
+            "efficiency_tip": "use a caliper bracket with a large enough opening to reduce searching time"
+        }
+    },
+    {
+        "step_number": 59,
+        "timestamp": "528.56-530.48",
+        "action": "And we'll do the same thing with the second bolt.",
+        "risk_level": "MEDIUM",
+        "frame": "frames/frame_58.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Manual tightening of bolts, minimal risk of injury.",
+            "ppe": [
+                "Gloves"
+            ],
+            "warning": "Make sure not to overtighten and damage the components.",
+            "efficiency_tip": "Use a torque wrench for precise tightening when required."
+        }
+    },
+    {
+        "step_number": 60,
+        "timestamp": "530.48-532.36",
+        "action": "And hand tighten that all the way down.",
+        "risk_level": "MEDIUM",
+        "frame": "frames/frame_59.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required with torque wrench",
+            "ppe": [
+                "Torque wrench",
+                "Gloves (recommended)"
+            ],
+            "warning": "Ensure accurate torque specification to avoid over-tightening or stripping bolts",
+            "efficiency_tip": "Use a torque wrench with audible click for more precise control"
+        }
+    },
+    {
+        "step_number": 61,
+        "timestamp": "533.36-536.76",
+        "action": "Good. Now grab your torque wrench and on this car, the caliper bracket bolts get torqued down",
+        "risk_level": "MEDIUM",
+        "frame": "frames/frame_60.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required for torque wrench",
+            "ppe": [
+                "torque wrench"
+            ],
+            "warning": "ensure proper grip and control when applying torque",
+            "efficiency_tip": "use a calibrated torque wrench to avoid over- or under-tightening"
+        }
+    },
+    {
+        "step_number": 62,
+        "timestamp": "551.72-556.44",
+        "action": "And a quick tip is before you go and compress this piston into the caliper, we want to remove",
+        "risk_level": "LOW",
+        "frame": "frames/frame_61.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Torque wrench use requires moderate force",
+            "ppe": [
+                "torque wrench"
+            ],
+            "warning": "Be careful not to apply excessive force, which can damage the caliper or surrounding components",
+            "efficiency_tip": "Loosen the piston tool before removal to prevent scratching or damaging the caliper"
+        }
+    },
+    {
+        "step_number": 63,
+        "timestamp": "596.44-600.80",
+        "action": "difficult to turn, that means you bottomed out here so loosen it up and remove the tool",
+        "risk_level": "MEDIUM",
+        "frame": "frames/frame_62.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required to loosen and remove the tool",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Be careful not to damage surrounding components or pinch yourself with loose parts.",
+            "efficiency_tip": "Use a wrench or pliers to help loosen stubborn tools for faster removal."
+        }
+    },
+    {
+        "step_number": 64,
+        "timestamp": "626.92-630.00",
+        "action": "like that. So we'll install our new one in the exact same orientation.",
+        "risk_level": "LOW",
+        "frame": "frames/frame_63.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required to loosen and install brake pads",
+            "ppe": [
+                "brake pad installation gloves"
+            ],
+            "warning": "be careful not to contaminate brake system with lubricant residue",
+            "efficiency_tip": "use a torque wrench for consistent tightening"
+        }
+    },
+    {
+        "step_number": 65,
+        "timestamp": "637.76-642.52",
+        "action": "to install our brake pads. But before we do that, we need to lubricate the brake system and to do that, we're going",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_64.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "moderate force required for installation",
+            "ppe": [
+                "gloves",
+                "brake cleaner"
+            ],
+            "warning": "make sure to follow correct lubrication procedure to avoid contamination",
+            "efficiency_tip": "use a torque wrench to ensure proper pad seating"
+        }
+    },
+    {
+        "step_number": 66,
+        "timestamp": "702.76-704.80",
+        "action": "fail. Alright, so let's install our brake pads.",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_65.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "Moderate force required for lubrication",
+            "ppe": [
+                "gloves",
+                "protective eyewear"
+            ],
+            "warning": "Wear proper PPE to avoid injury from fluid spills or splashes",
+            "efficiency_tip": "Use a rag to absorb excess fluid, reducing mess and minimizing waste"
+        }
+    },
+    {
+        "step_number": 67,
+        "timestamp": "718.04-721.64",
+        "action": "where I was saying it's really easy to install brakes and it's really hard to mess this",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_66.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "moderate force required for installation",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "ensure correct torque on bolts to prevent damage or injury",
+            "efficiency_tip": "use a torque wrench and take your time"
+        }
+    },
+    {
+        "step_number": 68,
+        "timestamp": "754.68-759.08",
+        "action": "like bolts that you slide out, clean off, lubricate and then push back in.",
+        "risk_level": "MEDIUM",
+        "frame": "frames/frame_67.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required for installation and potential damage from incorrect torque",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Use correct torque settings to avoid damaging components or causing injury. Apply even pressure when pushing bolts back in.",
+            "efficiency_tip": "Consider using a torque wrench to ensure accurate measurements"
+        }
+    },
+    {
+        "step_number": 69,
+        "timestamp": "768.64-772.24",
+        "action": "the brake pads like so. And now we're going to install our bolt but if you remember we saw some blue lock tight",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_68.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "Torque required, potential for tool slipping or over-tightening.",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Tighten in small increments to avoid damaging surrounding components. Keep fingers away from the tightening mechanism.",
+            "efficiency_tip": "Use a torque wrench to ensure consistent and safe tightening."
+        }
+    },
+    {
+        "step_number": 70,
+        "timestamp": "772.24-777.76",
+        "action": "on the end here so I'm going to add a little bit of blue lock tight on the end and tighten",
+        "risk_level": "MEDIUM",
+        "frame": "frames/frame_69.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force and torque required for installation",
+            "PPE": [
+                "Torque wrench"
+            ],
+            "warning": "Ensure proper torque specification (25 lb-ft) to avoid damage or malfunction",
+            "efficiency_tip": "Use a torque wrench with a built-in angle gauge to ensure accurate installation"
+        }
+    },
+    {
+        "step_number": 71,
+        "timestamp": "779.28-782.68",
+        "action": "our bolt up. Now this bolt gets torqued down to 25 pound feet of torque.",
+        "risk_level": "MEDIUM",
+        "frame": "frames/frame_70.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required (torque) and potential for tool malfunction",
+            "PPE": [
+                "Torque wrench",
+                "Wrench"
+            ],
+            "warning": "Ensure proper torque value is achieved to avoid damage or injury",
+            "efficiency_tip": "Use a torque wrench with a long handle to reduce strain on the arm"
+        }
+    },
+    {
+        "step_number": 72,
+        "timestamp": "786.20-790.00",
+        "action": "And don't forget to remove that lug nut you had on there to hold the rotor in place.",
+        "risk_level": "LOW",
+        "frame": "frames/frame_71.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "torqueing down a bolt requires moderate force, which can lead to injury if proper precautions are not taken",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Ensure proper grip and stance when applying torque. Do not exceed recommended 25 pound feet of torque.",
+            "efficiency_tip": "Use a torque wrench for accurate application of pressure."
+        }
+    },
+    {
+        "step_number": 73,
+        "timestamp": "790.00-793.60",
+        "action": "Then you can put the wheel on your car and hand tighten all your lug nuts.",
+        "risk_level": "MEDIUM",
+        "frame": "frames/frame_72.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "torque and moderate force required for removing lug nut",
+            "PPE": [
+                "lug wrench"
+            ],
+            "warning": "use correct technique to avoid stripping lug nut or injuring yourself",
+            "efficiency_tip": "make sure lug nut is properly seated before applying torque"
+        }
+    },
+    {
+        "step_number": 74,
+        "timestamp": "796.16-799.88",
+        "action": "And we are almost done. Now go do your brakes on the other side and then after you finish the other side remove",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_73.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "minimal risk, no heavy lifting or force required",
+            "ppe": [],
+            "warning": "double-check lug nuts are hand-tightened before driving off",
+            "efficiency_tip": "use a torque wrench for added precision"
+        }
+    },
+    {
+        "step_number": 75,
+        "timestamp": "799.88-805.08",
+        "action": "the jack stands and slowly lower the car so the tires are just touching the ground so",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_74.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "Torqueing can cause injury if not done correctly, and removing jack stands requires caution to avoid accidental lowering.",
+            "ppe": [
+                "gloves",
+                "eye protection"
+            ],
+            "warning": "Make sure the car is stable on both sides before removing jack stands. Use a slow and controlled pace when lowering the car.",
+            "efficiency_tip": "Consider using a torque wrench for increased accuracy and control."
+        }
+    },
+    {
+        "step_number": 76,
+        "timestamp": "805.08-807.08",
+        "action": "they won't spin when you go to torque them.",
+        "risk_level": "MEDIUM",
+        "frame": "frames/frame_75.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "No high-risk activities involved, just gentle lowering of car and torquing of lug nuts.",
+            "ppe": [
+                "Safety glasses"
+            ],
+            "warning": "Make sure to maintain control of the car while lowering and ensure lug nuts are tightened evenly to prevent wheel damage or uneven wear.",
+            "efficiency_tip": "Use a lug wrench with a long handle for better leverage and reduce fatigue."
+        }
+    },
+    {
+        "step_number": 77,
+        "timestamp": "807.12-811.92",
+        "action": "Now you want to torque down your lug nuts in a star pattern so the wheel tightens evenly.",
+        "risk_level": "MEDIUM",
+        "frame": "frames/frame_76.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required for proper torqueing",
+            "ppe": [
+                "wheel chocks",
+                "torque wrench"
+            ],
+            "warning": "ensure lug nuts are properly seated before applying torque, avoid over-tightening",
+            "efficiency_tip": "use a torque wrench with built-in display to ensure accurate readings"
+        }
+    },
+    {
+        "step_number": 78,
+        "timestamp": "811.92-815.96",
+        "action": "Most wheels are torqued between 80 and 100 pound feet and in this case I'm torquing them",
+        "risk_level": "MEDIUM",
+        "frame": "frames/frame_77.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Parsing failed, defaulted",
+            "ppe": [],
+            "warning": "Check step manually",
+            "efficiency_tip": "Proceed carefully"
+        }
+    },
+    {
+        "step_number": 79,
+        "timestamp": "817.64-822.24",
+        "action": "to 100. With the wheels torqued let the full weight of the car on the wheels and remove the jack.",
+        "risk_level": "HIGH",
+        "frame": "frames/frame_78.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "Lifting a vehicle, even with jacking equipment, poses moderate risk of injury if proper precautions are not taken.",
+            "ppe": [
+                "Safety glasses",
+                "Knee pads"
+            ],
+            "warning": "Ensure the vehicle is securely supported by jack stands before removing the jack. Verify stability and adjust as necessary.",
+            "efficiency_tip": "Consider using a torque wrench to ensure accurate tightening, reducing risk of over-torquing."
+        }
+    }
+]

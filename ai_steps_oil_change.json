@@ -1,0 +1,2000 @@
+[
+    {
+        "step_number": 1,
+        "timestamp": "13.92-18.36",
+        "action": "Many inexpensive oil change shops will use cheap oil and really cheap filters.",
+        "context": "So this is going to be an in-depth video and after watching it you'll be able to change your own oil.  Many inexpensive oil change shops will use cheap oil and really cheap filters.  So by doing an oil change yourself you could use good motor oil, a good filter, and know the job is getting done right.",
+        "frame": "frames/oil_changee_frame_6.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "No high-risk activities involved, only basic mechanical work.",
+            "ppe": [],
+            "warning": "Use proper draining procedures to avoid spills and environmental damage.",
+            "efficiency_tip": "Invest in a good oil filter wrench for easier installation."
+        }
+    },
+    {
+        "step_number": 2,
+        "timestamp": "18.36-23.88",
+        "action": "So by doing an oil change yourself you could use good motor oil, a good filter, and know the job is getting done right.",
+        "context": "Many inexpensive oil change shops will use cheap oil and really cheap filters.  So by doing an oil change yourself you could use good motor oil, a good filter, and know the job is getting done right.  Plus you get to save some money and it's fun to work on your own car.",
+        "frame": "frames/oil_changee_frame_9.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Minimal physical risk involved with an oil change, no heavy lifting or fluids",
+            "ppe": [],
+            "warning": "Make sure to dispose of used oil and filter responsibly",
+            "efficiency_tip": "Use a drip pan to catch any spills and save time cleaning up"
+        }
+    },
+    {
+        "step_number": 3,
+        "timestamp": "23.88-26.80",
+        "action": "Plus you get to save some money and it's fun to work on your own car.",
+        "context": "So by doing an oil change yourself you could use good motor oil, a good filter, and know the job is getting done right.  Plus you get to save some money and it's fun to work on your own car.  If you've ever done oil changes before and want to share your tips, leave a comment.",
+        "frame": "frames/oil_changee_frame_11.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required for filter removal",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "be mindful of sharp edges and slippery surfaces",
+            "efficiency_tip": "use a torque wrench to ensure proper tightening"
+        }
+    },
+    {
+        "step_number": 4,
+        "timestamp": "27.20-31.84",
+        "action": "If you've ever done oil changes before and want to share your tips, leave a comment.",
+        "context": "Plus you get to save some money and it's fun to work on your own car.  If you've ever done oil changes before and want to share your tips, leave a comment.  Now let's take a look at the tools you need to change your oil.",
+        "frame": "frames/oil_changee_frame_13.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "no high-risk activities involved",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "make sure to dispose of used oil and filter responsibly",
+            "efficiency_tip": "use a drip pan to contain spills"
+        }
+    },
+    {
+        "step_number": 5,
+        "timestamp": "31.84-34.72",
+        "action": "Now let's take a look at the tools you need to change your oil.",
+        "context": "If you've ever done oil changes before and want to share your tips, leave a comment.  Now let's take a look at the tools you need to change your oil.  So here's everything you're going to need to change your oil.",
+        "frame": "frames/oil_changee_frame_15.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "minimal risk involved with collecting tools",
+            "ppe": [
+                "none"
+            ],
+            "warning": "double-check tool inventory to avoid misplacement",
+            "efficiency_tip": "organize tools by category for quick access"
+        }
+    },
+    {
+        "step_number": 6,
+        "timestamp": "45.68-53.36",
+        "action": "Capertiles to clean up, we have our oil and filter and I'll explain in a second how to find the correct oil and the correct filter for your car.",
+        "context": "We have a socket set that has a ratchet and some sockets, gloves so you don't get the oil on your skin because oil is not good for you.  Capertiles to clean up, we have our oil and filter and I'll explain in a second how to find the correct oil and the correct filter for your car.  We have an oil filter wrench, you might need it or you might not but it's worth to have just in case.",
+        "frame": "frames/oil_changee_frame_22.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "No hazardous materials or tools are involved.",
+            "PPE": [],
+            "warning": "Make sure to dispose of used oil and filters properly.",
+            "efficiency_tip": "Have all necessary tools ready before starting to minimize downtime."
+        }
+    },
+    {
+        "step_number": 7,
+        "timestamp": "66.96-68.56",
+        "action": "This will make it really easy.",
+        "context": "I'm also including a breaker bar just in case your drain bolt is hard to get off.  This will make it really easy.  In addition to tools to change the oil you're also going to need something to jack your vehicle up.",
+        "frame": "frames/oil_changee_frame_33.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Jacking and lifting a vehicle can be hazardous if proper precautions are not taken.",
+            "ppe": [
+                "jacking pad",
+                "sturdy blocks"
+            ],
+            "warning": "Always use a jacking pad or sturdy blocks to support the vehicle's weight, never rely solely on the jack.",
+            "efficiency_tip": "Prepare the workspace by positioning the jacking pad or blocks before attempting to lift the vehicle."
+        }
+    },
+    {
+        "step_number": 8,
+        "timestamp": "68.56-73.20",
+        "action": "In addition to tools to change the oil you're also going to need something to jack your vehicle up.",
+        "context": "This will make it really easy.  In addition to tools to change the oil you're also going to need something to jack your vehicle up.  In this case we have ramps or you could use jack and jack stands and then a piece of wood to block off the rear tires and I'll show you everything.",
+        "frame": "frames/oil_changee_frame_34.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "lifting vehicle, moderate force",
+            "ppe": [
+                "jack safety bars",
+                "gloves"
+            ],
+            "warning": "always use jack safety bars and ensure vehicle is stable",
+            "efficiency_tip": "use ramps for added stability"
+        }
+    },
+    {
+        "step_number": 9,
+        "timestamp": "73.20-80.16",
+        "action": "In this case we have ramps or you could use jack and jack stands and then a piece of wood to block off the rear tires and I'll show you everything.",
+        "context": "In addition to tools to change the oil you're also going to need something to jack your vehicle up.  In this case we have ramps or you could use jack and jack stands and then a piece of wood to block off the rear tires and I'll show you everything.  There's also another method you could use where you don't need any of this.",
+        "frame": "frames/oil_changee_frame_36.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "lifting vehicles with ramps or jacks can pose a risk of injury if proper safety measures are not followed",
+            "ppe": [
+                "jack and jack stands",
+                "ramps"
+            ],
+            "warning": "always use ramps on level ground and ensure vehicle is securely supported, never get under a raised vehicle without proper support",
+            "efficiency_tip": "use a combination of jacking and blocking to lift the vehicle for added stability"
+        }
+    },
+    {
+        "step_number": 10,
+        "timestamp": "80.16-82.96",
+        "action": "There's also another method you could use where you don't need any of this.",
+        "context": "In this case we have ramps or you could use jack and jack stands and then a piece of wood to block off the rear tires and I'll show you everything.  There's also another method you could use where you don't need any of this.  You could just drive your vehicle up onto the curb to get enough access to safely get underneath and drain the oil.",
+        "frame": "frames/oil_changee_frame_40.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "minimal risk, using ramps or jacking method",
+            "ppe": [
+                "safety glasses"
+            ],
+            "warning": "ensure ramps are secure and vehicle is stable",
+            "efficiency_tip": "consider driving onto curb for easier access"
+        }
+    },
+    {
+        "step_number": 11,
+        "timestamp": "82.96-88.80",
+        "action": "You could just drive your vehicle up onto the curb to get enough access to safely get underneath and drain the oil.",
+        "context": "There's also another method you could use where you don't need any of this.  You could just drive your vehicle up onto the curb to get enough access to safely get underneath and drain the oil.  So you could use whatever method works for you.",
+        "frame": "frames/oil_changee_frame_41.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "no lifting, heavy tools or fluids involved",
+            "ppe": [],
+            "warning": "be mindful of vehicle position on curb",
+            "efficiency_tip": "consider alternative method for similar ease"
+        }
+    },
+    {
+        "step_number": 12,
+        "timestamp": "88.80-90.88",
+        "action": "So you could use whatever method works for you.",
+        "context": "You could just drive your vehicle up onto the curb to get enough access to safely get underneath and drain the oil.  So you could use whatever method works for you.  I just want to note also that any tools that I'm using here including the jacks, jack stands, ramps and even the oil.",
+        "frame": "frames/oil_changee_frame_44.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "Lifting and supporting a vehicle carries injury risk",
+            "ppe": [
+                "jack",
+                "jack stand"
+            ],
+            "warning": "Always use jacks and stands rated for your vehicle's weight, and ensure they are securely positioned before lifting.",
+            "efficiency_tip": "Use ramps or drive up onto the curb instead of lifting to reduce risks"
+        }
+    },
+    {
+        "step_number": 13,
+        "timestamp": "90.88-97.52",
+        "action": "I just want to note also that any tools that I'm using here including the jacks, jack stands, ramps and even the oil.",
+        "context": "So you could use whatever method works for you.  I just want to note also that any tools that I'm using here including the jacks, jack stands, ramps and even the oil.  Check the description, I'll link everything so if you don't have something you could easily find it and you could easily see what I used.",
+        "frame": "frames/oil_changee_frame_45.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Tools (jacks, jack stands, ramps) and heavy materials (W20) involved.",
+            "PPE": [
+                "hard hat",
+                "safety glasses"
+            ],
+            "warning": "Ensure jacks and stands are properly positioned and secured before lifting the vehicle.",
+            "efficiency_tip": "Use a standardized process for placing jacks and stands to minimize errors."
+        }
+    },
+    {
+        "step_number": 14,
+        "timestamp": "140.16-143.92",
+        "action": "And we're going to need four and a quarter courts of zero W20.",
+        "context": "So we're going to need four and a quarter courts and then you want to check the viscosity of the oil that you need.  And we're going to need four and a quarter courts of zero W20.  So let's go to the store and we'll check that out right now.",
+        "frame": "frames/oil_changee_frame_70.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "No heavy lifting or force required, just transportation and acquisition of materials.",
+            "ppe": [
+                "safety glasses"
+            ],
+            "warning": "Be cautious while walking near traffic and follow pedestrian safety guidelines.",
+            "efficiency_tip": "Consider ordering materials online to reduce travel time."
+        }
+    },
+    {
+        "step_number": 15,
+        "timestamp": "143.92-146.40",
+        "action": "So let's go to the store and we'll check that out right now.",
+        "context": "And we're going to need four and a quarter courts of zero W20.  So let's go to the store and we'll check that out right now.  All right we're in the store and we need to find a synthetic zero W20 oil.",
+        "frame": "frames/oil_changee_frame_71.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Shopping for oil, no heavy lifting or hazardous materials involved.",
+            "ppe": [],
+            "warning": "Be mindful of pedestrian traffic and store aisles when shopping for oil.",
+            "efficiency_tip": "Use store navigation apps to quickly find the desired section."
+        }
+    },
+    {
+        "step_number": 16,
+        "timestamp": "146.40-150.32",
+        "action": "All right we're in the store and we need to find a synthetic zero W20 oil.",
+        "context": "So let's go to the store and we'll check that out right now.  All right we're in the store and we need to find a synthetic zero W20 oil.  There's a ton of oil to choose from.",
+        "frame": "frames/oil_changee_frame_73.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Manual handling of containers only, no heavy lifting or tools required.",
+            "ppe": [
+                ""
+            ],
+            "warning": "Be mindful of your surroundings and avoid tripping hazards while navigating the store aisles.",
+            "efficiency_tip": "Make a list and prioritize aisle visits to minimize backtracking."
+        }
+    },
+    {
+        "step_number": 17,
+        "timestamp": "167.12-170.72",
+        "action": "We need at least four courts and this container has five so that's plenty.",
+        "context": "We want a full synthetic.  We need at least four courts and this container has five so that's plenty.  If you have an older car you might not need synthetic but I personally like running synthetic oil even in my older cars.",
+        "frame": "frames/oil_changee_frame_83.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "No physical risks involved, just shopping",
+            "ppe": [],
+            "warning": "Double-check the container contents to ensure you're getting at least four courts of synthetic oil",
+            "efficiency_tip": "Consider using a store app or website to check availability before going to the store"
+        }
+    },
+    {
+        "step_number": 18,
+        "timestamp": "170.72-175.92",
+        "action": "If you have an older car you might not need synthetic but I personally like running synthetic oil even in my older cars.",
+        "context": "We need at least four courts and this container has five so that's plenty.  If you have an older car you might not need synthetic but I personally like running synthetic oil even in my older cars.  There are a lot of mits out there on switching to synthetic and just so that you know",
+        "frame": "frames/oil_changee_frame_85.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Minimal risk, handling containers and courts",
+            "PPE": [],
+            "warning": "Verify court quantity before discarding excess material",
+            "efficiency_tip": "Consider reusing courts for future projects"
+        }
+    },
+    {
+        "step_number": 19,
+        "timestamp": "176.72-180.88",
+        "action": "There are a lot of mits out there on switching to synthetic and just so that you know",
+        "context": "If you have an older car you might not need synthetic but I personally like running synthetic oil even in my older cars.  There are a lot of mits out there on switching to synthetic and just so that you know  you could switch to synthetic and you could switch back to conventional at any time.",
+        "frame": "frames/oil_changee_frame_88.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "no high-risk activities mentioned",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "be mindful of lubricants and avoid spills",
+            "efficiency_tip": "consider consulting maintenance guide for specific recommendations"
+        }
+    },
+    {
+        "step_number": 20,
+        "timestamp": "185.04-188.88",
+        "action": "Conventional is cheaper but on most new cars you need a run synthetic.",
+        "context": "you could switch to synthetic and you could switch back to conventional at any time.  Conventional is cheaper but on most new cars you need a run synthetic.  Plus synthetic oil lasts longer.",
+        "frame": "frames/oil_changee_frame_92.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Potential for strain or injury due to manual handling of oil filters and potentially heavy car parts.",
+            "ppe": [
+                "gloves",
+                "back support"
+            ],
+            "warning": "Bend at the knees, not the back. Lift with your legs, not your back.",
+            "efficiency_tip": "Use a socket wrench to remove and install oil filters instead of manual handling."
+        }
+    },
+    {
+        "step_number": 21,
+        "timestamp": "188.88-190.56",
+        "action": "Plus synthetic oil lasts longer.",
+        "context": "Conventional is cheaper but on most new cars you need a run synthetic.  Plus synthetic oil lasts longer.  Speaking of how long oil lasts, change your oil at the recommended mileage",
+        "frame": "frames/oil_changee_frame_94.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "No high-risk activities, just normal car maintenance",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Remember to dispose of used oil and filters responsibly",
+            "efficiency_tip": "Check your owner's manual for the recommended oil change interval"
+        }
+    },
+    {
+        "step_number": 22,
+        "timestamp": "191.12-195.12",
+        "action": "Speaking of how long oil lasts, change your oil at the recommended mileage",
+        "context": "Plus synthetic oil lasts longer.  Speaking of how long oil lasts, change your oil at the recommended mileage  that's listed in the owner's manual.",
+        "frame": "frames/oil_changee_frame_95.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "No high-risk activities involved.",
+            "ppe": [
+                "Gloves"
+            ],
+            "warning": "Use protective gloves to avoid cuts or scratches from sharp objects.",
+            "efficiency_tip": "Check oil level before changing to ensure you're not over- or under-oiling the vehicle."
+        }
+    },
+    {
+        "step_number": 23,
+        "timestamp": "195.12-196.96",
+        "action": "that's listed in the owner's manual.",
+        "context": "Speaking of how long oil lasts, change your oil at the recommended mileage  that's listed in the owner's manual.  Many cars have an oil life monitor that will tell you when you need to change your oil.",
+        "frame": "frames/oil_changee_frame_97.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Minimal risk, as no heavy tools or physical strain involved.",
+            "ppe": [],
+            "warning": "Remember to refer to the owner's manual for specific guidelines on oil change intervals.",
+            "efficiency_tip": "Take a few extra minutes to check and top off other fluids while you're under the hood."
+        }
+    },
+    {
+        "step_number": 24,
+        "timestamp": "196.96-200.72",
+        "action": "Many cars have an oil life monitor that will tell you when you need to change your oil.",
+        "context": "that's listed in the owner's manual.  Many cars have an oil life monitor that will tell you when you need to change your oil.  So just go by that.",
+        "frame": "frames/oil_changee_frame_98.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Monitoring oil life monitor eliminates manual errors",
+            "ppe": [],
+            "warning": "Regularly check your owner's manual for maintenance recommendations",
+            "efficiency_tip": "Check the monitor periodically to stay on schedule"
+        }
+    },
+    {
+        "step_number": 25,
+        "timestamp": "207.60-211.68",
+        "action": "My van has over three hundred thousand miles and we've had that car since new",
+        "context": "I change the oil in my cars at around five thousand miles.  My van has over three hundred thousand miles and we've had that car since new  and she's still running great.",
+        "frame": "frames/oil_changee_frame_103.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "No hazardous materials or tools involved",
+            "ppe": [],
+            "warning": "Regularly check oil level to prevent damage",
+            "efficiency_tip": "Use a dipstick instead of relying on monitor"
+        }
+    },
+    {
+        "step_number": 26,
+        "timestamp": "211.68-213.20",
+        "action": "and she's still running great.",
+        "context": "My van has over three hundred thousand miles and we've had that car since new  and she's still running great.  Okay so we have our oil now let's go find the filter.",
+        "frame": "frames/oil_changee_frame_105.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Lifting and handling a heavy filter",
+            "ppe": [
+                "gloves",
+                "back support"
+            ],
+            "warning": "Bend at the knees, not at the back to avoid straining",
+            "efficiency_tip": "Use a filter wrench to make removal easier"
+        }
+    },
+    {
+        "step_number": 27,
+        "timestamp": "213.28-215.60",
+        "action": "Okay so we have our oil now let's go find the filter.",
+        "context": "and she's still running great.  Okay so we have our oil now let's go find the filter.  There are tons of oil filters but which one do you pick?",
+        "frame": "frames/oil_changee_frame_106.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Minor risk from handling small parts, no heavy lifting or machinery involved.",
+            "ppe": [],
+            "warning": "Be careful not to touch any sharp edges or points on the oil filter.",
+            "efficiency_tip": "Use a magnet to attract and retrieve any loose metal shavings in the engine compartment."
+        }
+    },
+    {
+        "step_number": 28,
+        "timestamp": "216.32-219.36",
+        "action": "There are tons of oil filters but which one do you pick?",
+        "context": "Okay so we have our oil now let's go find the filter.  There are tons of oil filters but which one do you pick?  Well just look in the book here and we're doing the oil change on a 2014 Nissan Central.",
+        "frame": "frames/oil_changee_frame_108.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Visual inspection only, minimal risk of injury or accident.",
+            "PPE": [
+                "Goggles"
+            ],
+            "warning": "Double-check filter type and compatibility with vehicle before proceeding.",
+            "efficiency_tip": "Use a filter lookup tool or consult the owner's manual to ensure correct selection."
+        }
+    },
+    {
+        "step_number": 29,
+        "timestamp": "219.36-225.60",
+        "action": "Well just look in the book here and we're doing the oil change on a 2014 Nissan Central.",
+        "context": "There are tons of oil filters but which one do you pick?  Well just look in the book here and we're doing the oil change on a 2014 Nissan Central.  Personally I like using perilator filters but any quality filter will do.",
+        "frame": "frames/oil_changee_frame_109.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Minimal risk of injury or damage, routine maintenance task",
+            "PPE": [],
+            "warning": "Double-check oil filter compatibility with vehicle specifications",
+            "efficiency_tip": "Pre-filter the new oil to ensure it's free from contaminants"
+        }
+    },
+    {
+        "step_number": 30,
+        "timestamp": "226.72-230.88",
+        "action": "Personally I like using perilator filters but any quality filter will do.",
+        "context": "Well just look in the book here and we're doing the oil change on a 2014 Nissan Central.  Personally I like using perilator filters but any quality filter will do.  We need an L14612.",
+        "frame": "frames/oil_changee_frame_113.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force and tools required for oil change",
+            "ppe": [
+                "L14612 (oil filter wrench)"
+            ],
+            "warning": "ensure proper torque on new filter and tighten securely",
+            "efficiency_tip": "use a oil change mat to contain spills"
+        }
+    },
+    {
+        "step_number": 31,
+        "timestamp": "230.88-234.00",
+        "action": "We need an L14612.",
+        "context": "Personally I like using perilator filters but any quality filter will do.  We need an L14612.  Okay L14612, L14612 right here.",
+        "frame": "frames/oil_changee_frame_115.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "No high-risk activities or hazardous substances involved.",
+            "ppe": [],
+            "warning": "Verify filter quality and compatibility before installation.",
+            "efficiency_tip": "Use a dedicated filter wrench to avoid scratching surrounding components."
+        }
+    },
+    {
+        "step_number": 32,
+        "timestamp": "234.80-241.84",
+        "action": "Okay L14612, L14612 right here.",
+        "context": "We need an L14612.  Okay L14612, L14612 right here.  So there we go we got the oil and the filter.",
+        "frame": "frames/oil_changee_frame_117.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Lifting heavy objects (oil and filter) may cause strain or injury",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Use proper lifting techniques to avoid back strain, bend at the knees, and lift with your legs.",
+            "efficiency_tip": "Consider using a dolly or hand truck for heavy loads to reduce manual handling."
+        }
+    },
+    {
+        "step_number": 33,
+        "timestamp": "242.48-244.48",
+        "action": "So there we go we got the oil and the filter.",
+        "context": "Okay L14612, L14612 right here.  So there we go we got the oil and the filter.  I'm going to go check out real quick and let's go change the oil.",
+        "frame": "frames/oil_changee_frame_121.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "no heavy lifting or hazards involved",
+            "PPE": [],
+            "warning": "ensure proper disposal of used oil filter",
+            "efficiency_tip": "use a drip pan to contain spills and clean up easily"
+        }
+    },
+    {
+        "step_number": 34,
+        "timestamp": "244.48-247.28",
+        "action": "I'm going to go check out real quick and let's go change the oil.",
+        "context": "So there we go we got the oil and the filter.  I'm going to go check out real quick and let's go change the oil.  All right so now that we got our correct viscosity oil, 0W20 and we have the correct oil filter.",
+        "frame": "frames/oil_changee_frame_122.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "working with oil, filter, and tools",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "be careful not to spill oil or damage engine components",
+            "efficiency_tip": "have all necessary tools ready before starting the job"
+        }
+    },
+    {
+        "step_number": 35,
+        "timestamp": "261.52-264.24",
+        "action": "So an oil change has three basic parts.",
+        "context": "and then I'm going to use the ramps because that's what I prefer.  So an oil change has three basic parts.  One you got to drain the oil.",
+        "frame": "frames/oil_changee_frame_130.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Lifting heavy oil drain pan, potential for fluid spills and slippery surfaces",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Be mindful of your footing and ensure good lighting to avoid slips and falls.",
+            "efficiency_tip": "Use a drip tray or mat under the oil drain pan to contain any spills."
+        }
+    },
+    {
+        "step_number": 36,
+        "timestamp": "264.24-265.92",
+        "action": "One you got to drain the oil.",
+        "context": "So an oil change has three basic parts.  One you got to drain the oil.  Two you have to change the oil filter and three you have to fill it with the correct new oil.",
+        "frame": "frames/oil_changee_frame_132.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "using tools for oil filter replacement and manual lifting of car",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "ensure proper filter installation to avoid leaks and fires",
+            "efficiency_tip": "use a socket wrench for faster oil filter removal"
+        }
+    },
+    {
+        "step_number": 37,
+        "timestamp": "265.92-271.52",
+        "action": "Two you have to change the oil filter and three you have to fill it with the correct new oil.",
+        "context": "One you got to drain the oil.  Two you have to change the oil filter and three you have to fill it with the correct new oil.  Let's go step by step so you know exactly what you need to do.",
+        "frame": "frames/oil_changee_frame_132.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Lifting and handling heavy tools, potential for spills",
+            "ppe": [
+                "gloves",
+                "oil-resistant apron"
+            ],
+            "warning": "Ensure proper drainage before changing filter. Handle new oil carefully to avoid spills.",
+            "efficiency_tip": "Drain old oil into a drip pan to prevent mess, change filter first to minimize contamination."
+        }
+    },
+    {
+        "step_number": 38,
+        "timestamp": "271.52-274.56",
+        "action": "Let's go step by step so you know exactly what you need to do.",
+        "context": "Two you have to change the oil filter and three you have to fill it with the correct new oil.  Let's go step by step so you know exactly what you need to do.  The first step is to drain the oil and to get to the oil drain plug we have to go underneath the vehicle",
+        "frame": "frames/oil_changee_frame_135.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "Working underneath a vehicle can lead to injury from being crushed or struck by falling objects.",
+            "ppe": [
+                "Hard hat",
+                "Safety glasses"
+            ],
+            "warning": "Ensure proper clearance and support for the vehicle before proceeding. Use caution when working in tight spaces.",
+            "efficiency_tip": "Consider using ramps or jack stands to lift the vehicle instead of working underneath it."
+        }
+    },
+    {
+        "step_number": 39,
+        "timestamp": "274.56-279.76",
+        "action": "The first step is to drain the oil and to get to the oil drain plug we have to go underneath the vehicle",
+        "context": "Let's go step by step so you know exactly what you need to do.  The first step is to drain the oil and to get to the oil drain plug we have to go underneath the vehicle  so we're going to have to lift the vehicle up.",
+        "frame": "frames/oil_changee_frame_137.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "Lifting a vehicle can cause injuries due to sudden drops or falls.",
+            "ppe": [
+                "Hard hat",
+                "Safety glasses"
+            ],
+            "warning": "Ensure the vehicle is securely supported by jack stands and use a lifting device if necessary. Always maintain three points of contact (two hands and one foot, or two feet and one hand).",
+            "efficiency_tip": "Consider using a hydraulic lift or scissor jack to reduce physical strain."
+        }
+    },
+    {
+        "step_number": 40,
+        "timestamp": "279.76-281.52",
+        "action": "so we're going to have to lift the vehicle up.",
+        "context": "The first step is to drain the oil and to get to the oil drain plug we have to go underneath the vehicle  so we're going to have to lift the vehicle up.  To jack the car up if you're not completely sure how to do it you could check the owner's manual.",
+        "frame": "frames/oil_changee_frame_139.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "lifting a vehicle can lead to injury or damage",
+            "ppe": [
+                "safety glasses",
+                "lift jack safety blocks"
+            ],
+            "warning": "make sure you're on firm and level ground, use proper lifting techniques, and consult the owner's manual if unsure",
+            "efficiency_tip": "use a scissor jack for easier access and consider having a second person assist with lifting"
+        }
+    },
+    {
+        "step_number": 41,
+        "timestamp": "281.52-285.28",
+        "action": "To jack the car up if you're not completely sure how to do it you could check the owner's manual.",
+        "context": "so we're going to have to lift the vehicle up.  To jack the car up if you're not completely sure how to do it you could check the owner's manual.  It tells you exactly how to jack the car up to change your spare tire",
+        "frame": "frames/oil_changee_frame_140.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "Lifting a vehicle can cause injury due to falling or crushing hazards",
+            "ppe": [
+                "hard hat",
+                "steel-toed boots"
+            ],
+            "warning": "Ensure proper lifting technique and use jack stands for support. Always check parking brake and transmission is in park.",
+            "efficiency_tip": "Consider having an extra pair of hands to help with lifting, and make sure the surface is level and firm."
+        }
+    },
+    {
+        "step_number": 42,
+        "timestamp": "295.52-298.80",
+        "action": "The other thing you want to do is if you have an automatic make sure it's in park.",
+        "context": "the vehicle up you block off the rear tire so the car doesn't roll.  The other thing you want to do is if you have an automatic make sure it's in park.  If you have a manual put it in first gear and also pull the emergency brake which will",
+        "frame": "frames/oil_changee_frame_147.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "lifting car, potential injury risk",
+            "ppe": [
+                "safety glasses",
+                "jack stands"
+            ],
+            "warning": "Always consult owner's manual and ensure correct gear/parking brake engagement",
+            "efficiency_tip": "Use jack stands for added stability and refer to manual for specific lifting procedures"
+        }
+    },
+    {
+        "step_number": 43,
+        "timestamp": "298.88-304.56",
+        "action": "If you have a manual put it in first gear and also pull the emergency brake which will",
+        "context": "The other thing you want to do is if you have an automatic make sure it's in park.  If you have a manual put it in first gear and also pull the emergency brake which will  prevent the car from rolling.",
+        "frame": "frames/oil_changee_frame_149.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Injury risk due to vehicle movement if not properly secured.",
+            "ppe": [
+                "Emergency brake"
+            ],
+            "warning": "Always ensure the vehicle is in park (automatic) or first gear and emergency brake engaged (manual) before leaving the car unattended.",
+            "efficiency_tip": "Make it a habit to double-check your parking procedure to avoid accidents."
+        }
+    },
+    {
+        "step_number": 44,
+        "timestamp": "304.56-305.92",
+        "action": "prevent the car from rolling.",
+        "context": "If you have a manual put it in first gear and also pull the emergency brake which will  prevent the car from rolling.  So get your jack and place it underneath the vehicle right where your jacking points are.",
+        "frame": "frames/oil_changee_frame_152.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "no heavy lifting or force required",
+            "ppe": [
+                "jacket (if working under vehicle)",
+                "gloves"
+            ],
+            "warning": "check for level surface and ensure emergency brake is engaged",
+            "efficiency_tip": "position jack correctly to prevent uneven lifting"
+        }
+    },
+    {
+        "step_number": 45,
+        "timestamp": "306.56-312.08",
+        "action": "So get your jack and place it underneath the vehicle right where your jacking points are.",
+        "context": "prevent the car from rolling.  So get your jack and place it underneath the vehicle right where your jacking points are.  In this case the jacking points have these little indent syndrome.",
+        "frame": "frames/oil_changee_frame_153.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Risk of dropping car or losing stability",
+            "ppe": [
+                "Safety glasses",
+                "Sturdy jack"
+            ],
+            "warning": "Ensure correct placement of jack and stable support before lifting.",
+            "efficiency_tip": "Use a secondary support (e.g., block) for added stability."
+        }
+    },
+    {
+        "step_number": 46,
+        "timestamp": "312.08-315.20",
+        "action": "In this case the jacking points have these little indent syndrome.",
+        "context": "So get your jack and place it underneath the vehicle right where your jacking points are.  In this case the jacking points have these little indent syndrome.  That area of the frame is meant to support the vehicle and then you could jack the car up.",
+        "frame": "frames/oil_changee_frame_156.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "lifting a vehicle, moderate force required",
+            "ppe": [
+                "jack, jack stands"
+            ],
+            "warning": "ensure proper placement of jacking points to avoid damage or injury",
+            "efficiency_tip": "double-check the stability of the vehicle before lowering it onto the jack stands"
+        }
+    },
+    {
+        "step_number": 47,
+        "timestamp": "332.72-337.20",
+        "action": "and then you're going to lower the car down into the jack stands and then you have plenty of room",
+        "context": "and place it under the car right where there's a big piece of metal on the frame  and then you're going to lower the car down into the jack stands and then you have plenty of room  to get to the oil pan.",
+        "frame": "frames/oil_changee_frame_166.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "Injury risk from lifting car with indent syndrome jacking points",
+            "ppe": [
+                "jack stand",
+                "ramp"
+            ],
+            "warning": "Always use jack stands and ramps to prevent accidents",
+            "efficiency_tip": "Use ramps for easier and safer lifting"
+        }
+    },
+    {
+        "step_number": 48,
+        "timestamp": "365.28-370.88",
+        "action": "prefer it's a lot easier a lot safer and that's using ramps. Make sure you always use jack stands",
+        "context": "So that's how you jack your car up to do an oil change. I want to show you the method that I  prefer it's a lot easier a lot safer and that's using ramps. Make sure you always use jack stands  and not just the jack. You don't want to just rely on the jack to protect you from the car falling",
+        "frame": "frames/oil_changee_frame_182.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "Lifting a car and relying solely on a jack for support poses a significant injury risk.",
+            "ppe": [
+                "Safety glasses",
+                "Steel-toed boots"
+            ],
+            "warning": "Always use jack stands in conjunction with jacks to ensure proper lifting and stabilization of vehicles.",
+            "efficiency_tip": "Prefer using ramps instead, as it's safer and easier to work underneath the vehicle."
+        }
+    },
+    {
+        "step_number": 49,
+        "timestamp": "370.88-375.60",
+        "action": "and not just the jack. You don't want to just rely on the jack to protect you from the car falling",
+        "context": "prefer it's a lot easier a lot safer and that's using ramps. Make sure you always use jack stands  and not just the jack. You don't want to just rely on the jack to protect you from the car falling  on you like you saw. I like to use both double the protection. Now using ramps is my favorite method",
+        "frame": "frames/oil_changee_frame_185.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Using ramps with jack stands provides a stable and secure lifting mechanism, minimizing the risk of injury.",
+            "ppe": [
+                "safety glasses",
+                "gloves"
+            ],
+            "warning": "Never rely solely on a jack for support; use jack stands for added protection.",
+            "efficiency_tip": "Double-check ramp stability before lifting the vehicle to ensure a smooth and safe experience."
+        }
+    },
+    {
+        "step_number": 50,
+        "timestamp": "375.60-382.08",
+        "action": "on you like you saw. I like to use both double the protection. Now using ramps is my favorite method",
+        "context": "and not just the jack. You don't want to just rely on the jack to protect you from the car falling  on you like you saw. I like to use both double the protection. Now using ramps is my favorite method  it's the easiest it's the safest and it also raises the vehicle pretty high. All you have to do",
+        "frame": "frames/oil_changee_frame_187.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Using ramps under a vehicle can lead to loss of control or unexpected movement, posing a risk of injury.",
+            "ppe": [
+                "Safety glasses",
+                "Steel-toed boots"
+            ],
+            "warning": "Always pull the emergency brake and block off all wheels before working underneath a vehicle. Be aware of your surroundings and ensure the area is clear of any obstacles.",
+            "efficiency_tip": "Consider using jack stands in addition to ramps for added stability and safety."
+        }
+    },
+    {
+        "step_number": 51,
+        "timestamp": "401.28-406.00",
+        "action": "Make sure that you pull the emergency brake again and we're blocking off the rear tires again",
+        "context": "and then you just drive the car up the ramps it's that simple.  Make sure that you pull the emergency brake again and we're blocking off the rear tires again  and I think you could get why I like the ramp so much before you go under the car even when you",
+        "frame": "frames/oil_changee_frame_200.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "working underneath a vehicle with moderate force required",
+            "ppe": [
+                "ramps",
+                "tire blocks"
+            ],
+            "warning": "Always ensure the emergency brake is engaged and rear tires are blocked before working underneath the car.",
+            "efficiency_tip": "Consider using both ramps and jack stands for added stability."
+        }
+    },
+    {
+        "step_number": 52,
+        "timestamp": "407.28-411.68",
+        "action": "and I think you could get why I like the ramp so much before you go under the car even when you",
+        "context": "Make sure that you pull the emergency brake again and we're blocking off the rear tires again  and I think you could get why I like the ramp so much before you go under the car even when you  have the car jacked up what you want to do is you want to just shake the car with your hand.",
+        "frame": "frames/oil_changee_frame_203.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Working under a vehicle can involve tools, torque, and moderate force.",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Make sure to block off the rear tires securely before proceeding.",
+            "efficiency_tip": "Consider using jack stands for added stability."
+        }
+    },
+    {
+        "step_number": 53,
+        "timestamp": "460.56-464.96",
+        "action": "and you're looking for the black pan but you could also see right here is another drain pan",
+        "context": "things that look like it but this should be pretty easy to find because you're looking for that bolt  and you're looking for the black pan but you could also see right here is another drain pan  but this drain pan here doesn't have any bolts to let fluid out this is the transmission drain pan",
+        "frame": "frames/oil_changee_frame_230.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required, potential for injury if not careful",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Be mindful of your body position and use a spotter if possible to avoid awkward lifting.",
+            "efficiency_tip": "Use a transmission jack or ramps to minimize manual lifting efforts."
+        }
+    },
+    {
+        "step_number": 54,
+        "timestamp": "464.96-469.92",
+        "action": "but this drain pan here doesn't have any bolts to let fluid out this is the transmission drain pan",
+        "context": "and you're looking for the black pan but you could also see right here is another drain pan  but this drain pan here doesn't have any bolts to let fluid out this is the transmission drain pan  so really simple to find the oil drain pan and then actually you could see right behind the",
+        "frame": "frames/oil_changee_frame_232.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Minimal risk, visual inspection only",
+            "ppe": [],
+            "warning": "Be aware of surroundings to avoid obstacles or distractions.",
+            "efficiency_tip": "Keep a clear mental picture of the area and focus on finding the oil drain pan."
+        }
+    },
+    {
+        "step_number": 55,
+        "timestamp": "470.64-474.32",
+        "action": "so really simple to find the oil drain pan and then actually you could see right behind the",
+        "context": "but this drain pan here doesn't have any bolts to let fluid out this is the transmission drain pan  so really simple to find the oil drain pan and then actually you could see right behind the  drain pan you want to locate your oil filter. In this case oil drain pan here oil filter is right",
+        "frame": "frames/oil_changee_frame_235.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "No hazardous materials or equipment involved",
+            "ppe": [],
+            "warning": "Verify transmission fluid level before draining and ensure proper disposal of used fluids",
+            "efficiency_tip": "Locate oil filter immediately after finishing drain pan to avoid unnecessary disassembly"
+        }
+    },
+    {
+        "step_number": 56,
+        "timestamp": "474.32-480.24",
+        "action": "drain pan you want to locate your oil filter. In this case oil drain pan here oil filter is right",
+        "context": "so really simple to find the oil drain pan and then actually you could see right behind the  drain pan you want to locate your oil filter. In this case oil drain pan here oil filter is right  behind it and it's up and down nice and easy to get to which is really good. In some vehicles",
+        "frame": "frames/oil_changee_frame_237.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "No hazardous materials or tools involved, straightforward access to oil filter",
+            "ppe": [],
+            "warning": "Ensure the vehicle is on a level surface and apply the parking brake before servicing.",
+            "efficiency_tip": "Consider using a drain pan with a lip to prevent spills and make cleanup easier."
+        }
+    },
+    {
+        "step_number": 57,
+        "timestamp": "480.24-485.68",
+        "action": "behind it and it's up and down nice and easy to get to which is really good. In some vehicles",
+        "context": "drain pan you want to locate your oil filter. In this case oil drain pan here oil filter is right  behind it and it's up and down nice and easy to get to which is really good. In some vehicles  the oil filter is actually on top of the engine for example in this Toyota Tacoma you could see here",
+        "frame": "frames/oil_changee_frame_240.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "minimal risk, no heavy lifting or sharp objects involved",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "be mindful of oil spills and slippery surfaces",
+            "efficiency_tip": "have a drip tray ready to catch any stray oil"
+        }
+    },
+    {
+        "step_number": 58,
+        "timestamp": "485.68-490.80",
+        "action": "the oil filter is actually on top of the engine for example in this Toyota Tacoma you could see here",
+        "context": "behind it and it's up and down nice and easy to get to which is really good. In some vehicles  the oil filter is actually on top of the engine for example in this Toyota Tacoma you could see here  in this case so it's underneath it's pretty easy to get to this is really easy to get to also",
+        "frame": "frames/oil_changee_frame_242.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Minimal risk due to easy access and no heavy lifting required.",
+            "ppe": [],
+            "warning": "Be mindful of engine components and avoid damaging surrounding areas.",
+            "efficiency_tip": "Take your time and work methodically to ensure a clean oil filter removal."
+        }
+    },
+    {
+        "step_number": 59,
+        "timestamp": "491.68-497.44",
+        "action": "in this case so it's underneath it's pretty easy to get to this is really easy to get to also",
+        "context": "the oil filter is actually on top of the engine for example in this Toyota Tacoma you could see here  in this case so it's underneath it's pretty easy to get to this is really easy to get to also  you could see the drain plug right there let's go get it off. Now before we remove the drain plug",
+        "frame": "frames/oil_changee_frame_245.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force and potential for tool slippage",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Ensure proper grip on filter wrench to avoid accidental release",
+            "efficiency_tip": "Use a drain pan to contain spills and make cleanup easier"
+        }
+    },
+    {
+        "step_number": 60,
+        "timestamp": "515.28-519.92",
+        "action": "catch can right here it's kind of aimed behind a little bit because the oil is going to come out",
+        "context": "right here our oil drain pan is right here and our oil drain plug is right there we have our oil  catch can right here it's kind of aimed behind a little bit because the oil is going to come out  that way in this case we're using a 14 millimeter socket on our ratchet and to loosen",
+        "frame": "frames/oil_changee_frame_257.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required, potential for tool slipping or misalignment",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Be careful not to slip or let the socket fall, as it may cause injury",
+            "efficiency_tip": "Use a torque wrench for added control and precision"
+        }
+    },
+    {
+        "step_number": 61,
+        "timestamp": "519.92-526.88",
+        "action": "that way in this case we're using a 14 millimeter socket on our ratchet and to loosen",
+        "context": "catch can right here it's kind of aimed behind a little bit because the oil is going to come out  that way in this case we're using a 14 millimeter socket on our ratchet and to loosen  you want to go this way counterclockwise righty tidy lefty loosey",
+        "frame": "frames/oil_changee_frame_259.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Using a ratchet with a 14mm socket may cause accidental release of oil if not controlled",
+            "ppe": [
+                "gloves",
+                "eye protection"
+            ],
+            "warning": "Keep hands away from socket and oil stream, ensure workspace is clear of debris",
+            "efficiency_tip": "Use a torque wrench instead for more precise control"
+        }
+    },
+    {
+        "step_number": 62,
+        "timestamp": "527.76-531.52",
+        "action": "you want to go this way counterclockwise righty tidy lefty loosey",
+        "context": "that way in this case we're using a 14 millimeter socket on our ratchet and to loosen  you want to go this way counterclockwise righty tidy lefty loosey  so this might be a problem some of you might encounter where you're using your normal size ratchet",
+        "frame": "frames/oil_changee_frame_263.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "using a 14mm socket on a standard ratchet may cause excessive torque or wrist strain",
+            "PPE": [
+                "gloves",
+                "wrist support"
+            ],
+            "warning": "use caution and apply gentle force to avoid injury",
+            "efficiency_tip": "consider using an adjustable wrench for better leverage"
+        }
+    },
+    {
+        "step_number": 63,
+        "timestamp": "534.48-539.36",
+        "action": "so this might be a problem some of you might encounter where you're using your normal size ratchet",
+        "context": "you want to go this way counterclockwise righty tidy lefty loosey  so this might be a problem some of you might encounter where you're using your normal size ratchet  it's hard to get that drain plug out well don't be discouraged there's an easy trick to use",
+        "frame": "frames/oil_changee_frame_267.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "using a normal-sized ratchet may not provide enough leverage for removal of drain plug",
+            "ppe": [
+                "ratcheting gloves"
+            ],
+            "warning": "use caution when applying force to avoid injury or damage",
+            "efficiency_tip": "consider using a larger ratchet or an extension bar for increased leverage"
+        }
+    },
+    {
+        "step_number": 64,
+        "timestamp": "539.36-543.60",
+        "action": "it's hard to get that drain plug out well don't be discouraged there's an easy trick to use",
+        "context": "so this might be a problem some of you might encounter where you're using your normal size ratchet  it's hard to get that drain plug out well don't be discouraged there's an easy trick to use  and that trick is to use one of these long breaker bars you could see here how much longer it is",
+        "frame": "frames/oil_changee_frame_269.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "using a ratchet on a drain plug can lead to straining or wrist injury",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "apply gentle and consistent pressure when using the long breaker bar",
+            "efficiency_tip": "use a long breaker bar to reduce strain and increase leverage"
+        }
+    },
+    {
+        "step_number": 65,
+        "timestamp": "543.84-550.48",
+        "action": "and that trick is to use one of these long breaker bars you could see here how much longer it is",
+        "context": "it's hard to get that drain plug out well don't be discouraged there's an easy trick to use  and that trick is to use one of these long breaker bars you could see here how much longer it is  than my ratchet and this is going to give you so much leverage that's going to be really easy to",
+        "frame": "frames/oil_changee_frame_271.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "using a long breaker bar may require moderate force and torque",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "use caution when applying pressure, avoid sudden movements",
+            "efficiency_tip": "position the breaker bar at an optimal angle for maximum leverage"
+        }
+    },
+    {
+        "step_number": 66,
+        "timestamp": "593.36-597.92",
+        "action": "in reality it doesn't matter if you want to change your oil with the car sitting there you just",
+        "context": "change your oil after you run the car for like 10 minutes so the oil's warm and it flows easier  in reality it doesn't matter if you want to change your oil with the car sitting there you just  jack it up and the car is cold all that oil is going to be in the oil pan you're not going to risk",
+        "frame": "frames/oil_changee_frame_296.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Using a long breaker bar can generate excessive torque, potentially causing injury or damage.",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Always use caution when applying force with tools. Keep hands away from moving parts and avoid sudden jerks.",
+            "efficiency_tip": "Use the correct size breaker bar for the job to reduce unnecessary strain."
+        }
+    },
+    {
+        "step_number": 67,
+        "timestamp": "597.92-602.64",
+        "action": "jack it up and the car is cold all that oil is going to be in the oil pan you're not going to risk",
+        "context": "in reality it doesn't matter if you want to change your oil with the car sitting there you just  jack it up and the car is cold all that oil is going to be in the oil pan you're not going to risk  burning yourself and sometimes it just makes the job easier now if you're going to put your car",
+        "frame": "frames/oil_changee_frame_298.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "No injury risks involved with jacking up a cold engine for oil changes.",
+            "ppe": [
+                "Safety glasses"
+            ],
+            "warning": "Ensure proper jack placement and use of safety glasses when lifting car.",
+            "efficiency_tip": "Use a torque wrench to tighten the drain plug after replacing the oil filter."
+        }
+    },
+    {
+        "step_number": 68,
+        "timestamp": "602.64-606.80",
+        "action": "burning yourself and sometimes it just makes the job easier now if you're going to put your car",
+        "context": "jack it up and the car is cold all that oil is going to be in the oil pan you're not going to risk  burning yourself and sometimes it just makes the job easier now if you're going to put your car  up on the ramps then you're starting your car anyway just make sure if you run your engine you let",
+        "frame": "frames/oil_changee_frame_301.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "Risk of burns from hot oil and risk of injury from lifting car",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Be cautious when working around hot oil and ensure proper lifting techniques are used.",
+            "efficiency_tip": "Consider using ramps with a stable and secure mechanism to reduce the need for lifting."
+        }
+    },
+    {
+        "step_number": 69,
+        "timestamp": "606.80-611.12",
+        "action": "up on the ramps then you're starting your car anyway just make sure if you run your engine you let",
+        "context": "burning yourself and sometimes it just makes the job easier now if you're going to put your car  up on the ramps then you're starting your car anyway just make sure if you run your engine you let  it sit for like five to ten minutes let it cool off a little bit so you don't burn yourself and",
+        "frame": "frames/oil_changee_frame_303.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Risk of burns from hot surfaces or fluids.",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Let engine cool off before working under car to prevent burns. ",
+            "efficiency_tip": "Take breaks and give yourself time to assess the situation before starting work."
+        }
+    },
+    {
+        "step_number": 70,
+        "timestamp": "611.12-615.60",
+        "action": "it sit for like five to ten minutes let it cool off a little bit so you don't burn yourself and",
+        "context": "up on the ramps then you're starting your car anyway just make sure if you run your engine you let  it sit for like five to ten minutes let it cool off a little bit so you don't burn yourself and  also so all the oil collects in the drain pan on some oil drain plugs there's a gasket to help",
+        "frame": "frames/oil_changee_frame_305.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Running engine without proper cooling can cause burns and damage to gaskets.",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Let engine cool off for at least 5-10 minutes before working under the hood.",
+            "efficiency_tip": "Take regular breaks to inspect the engine area and ensure proper cooling."
+        }
+    },
+    {
+        "step_number": 71,
+        "timestamp": "629.68-633.76",
+        "action": "gaskets one or two times and never have a problem with leaks and I'm one of those people but in",
+        "context": "time use so take off the old gasket and replace it with a new one some people reuse these  gaskets one or two times and never have a problem with leaks and I'm one of those people but in  general I suggest you replace the gasket all right the oil is completely drained there are a few",
+        "frame": "frames/oil_changee_frame_314.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Waiting for components to cool down reduces risk of burns and minimizes damage.",
+            "ppe": [],
+            "warning": "Ensure components have cooled sufficiently before handling.",
+            "efficiency_tip": "Allow for adequate cooling time to prevent premature wear or damage."
+        }
+    },
+    {
+        "step_number": 72,
+        "timestamp": "633.76-638.48",
+        "action": "general I suggest you replace the gasket all right the oil is completely drained there are a few",
+        "context": "gaskets one or two times and never have a problem with leaks and I'm one of those people but in  general I suggest you replace the gasket all right the oil is completely drained there are a few  drops coming out so let's screw in the drain plug and move on to the next step just screw it in by",
+        "frame": "frames/oil_changee_frame_316.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "incomplete drainage, residual oil risk",
+            "ppe": [
+                "gloves",
+                "eye protection"
+            ],
+            "warning": "ensure complete drain before reassembling",
+            "efficiency_tip": "drain and clean as you go to avoid rework"
+        }
+    },
+    {
+        "step_number": 73,
+        "timestamp": "638.48-643.92",
+        "action": "drops coming out so let's screw in the drain plug and move on to the next step just screw it in by",
+        "context": "general I suggest you replace the gasket all right the oil is completely drained there are a few  drops coming out so let's screw in the drain plug and move on to the next step just screw it in by  hand and it should tighten right up I like the wipe away any extra oil before I tighten it down",
+        "frame": "frames/oil_changee_frame_319.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required for tightening",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "wipe away excess oil to avoid slipping while tightening",
+            "efficiency_tip": "use a torque wrench if possible"
+        }
+    },
+    {
+        "step_number": 74,
+        "timestamp": "643.92-648.80",
+        "action": "hand and it should tighten right up I like the wipe away any extra oil before I tighten it down",
+        "context": "drops coming out so let's screw in the drain plug and move on to the next step just screw it in by  hand and it should tighten right up I like the wipe away any extra oil before I tighten it down  all the way so your drain pan stays clean and so you know if there's any oil leaking from the drain",
+        "frame": "frames/oil_changee_frame_321.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required for tightening",
+            "PPE": [
+                "gloves"
+            ],
+            "warning": "ensure good grip to avoid slipping",
+            "efficiency_tip": "wipe away oil first to prevent slipping"
+        }
+    },
+    {
+        "step_number": 75,
+        "timestamp": "648.88-653.76",
+        "action": "all the way so your drain pan stays clean and so you know if there's any oil leaking from the drain",
+        "context": "hand and it should tighten right up I like the wipe away any extra oil before I tighten it down  all the way so your drain pan stays clean and so you know if there's any oil leaking from the drain  plug down the road now we want to tighten up our drain plug and to do that we want to go clockwise",
+        "frame": "frames/oil_changee_frame_324.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Minimal risk, no heavy lifting or force required.",
+            "ppe": [],
+            "warning": "Remember to wipe away any excess oil before tightening the drain plug to ensure a clean and safe work environment.",
+            "efficiency_tip": "Tighten the drain plug in a clockwise direction to avoid stripping the threads."
+        }
+    },
+    {
+        "step_number": 76,
+        "timestamp": "653.76-662.08",
+        "action": "plug down the road now we want to tighten up our drain plug and to do that we want to go clockwise",
+        "context": "all the way so your drain pan stays clean and so you know if there's any oil leaking from the drain  plug down the road now we want to tighten up our drain plug and to do that we want to go clockwise  so we're going to switch this so now we're going to tighten this clockwise and notice I'm using",
+        "frame": "frames/oil_changee_frame_326.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Tightening a drain plug requires moderate force, which can lead to tool slipping or injury if proper technique is not used.",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Make sure to maintain good grip and control when tightening the drain plug.",
+            "efficiency_tip": "Use a torque wrench for more precise tightening and reduce risk of over-tightening."
+        }
+    },
+    {
+        "step_number": 77,
+        "timestamp": "662.64-667.68",
+        "action": "so we're going to switch this so now we're going to tighten this clockwise and notice I'm using",
+        "context": "plug down the road now we want to tighten up our drain plug and to do that we want to go clockwise  so we're going to switch this so now we're going to tighten this clockwise and notice I'm using  our ratchet and not our breaker bar you want to use the small ratchet to tighten this you're only",
+        "frame": "frames/oil_changee_frame_331.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "minimal risk, using ratchet instead of breaker bar",
+            "PPE": [
+                "gloves"
+            ],
+            "warning": "be mindful of the drain plug's threads not getting damaged",
+            "efficiency_tip": "use small ratchet to avoid over-tightening"
+        }
+    },
+    {
+        "step_number": 78,
+        "timestamp": "667.68-673.20",
+        "action": "our ratchet and not our breaker bar you want to use the small ratchet to tighten this you're only",
+        "context": "so we're going to switch this so now we're going to tighten this clockwise and notice I'm using  our ratchet and not our breaker bar you want to use the small ratchet to tighten this you're only  tightening it so it's snug you don't want it over tighten it you over tighten it you'll strip the",
+        "frame": "frames/oil_changee_frame_333.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Risk of stripping threads with over-tightening",
+            "ppe": [
+                "Safety glasses"
+            ],
+            "warning": "Tighten only until snug, avoid over-tightening",
+            "efficiency_tip": "Use small ratchet for precise control"
+        }
+    },
+    {
+        "step_number": 79,
+        "timestamp": "673.20-677.92",
+        "action": "tightening it so it's snug you don't want it over tighten it you over tighten it you'll strip the",
+        "context": "our ratchet and not our breaker bar you want to use the small ratchet to tighten this you're only  tightening it so it's snug you don't want it over tighten it you over tighten it you'll strip the  drain plug and you'll cause way more problems you have a washer on there all you need to do is",
+        "frame": "frames/oil_changee_frame_336.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Over-tightening can strip the drain plug",
+            "ppe": [
+                "Gloves"
+            ],
+            "warning": "Tighten snugly, no over-tightening!",
+            "efficiency_tip": "Use the small ratchet to avoid over-tightening"
+        }
+    },
+    {
+        "step_number": 80,
+        "timestamp": "677.92-682.80",
+        "action": "drain plug and you'll cause way more problems you have a washer on there all you need to do is",
+        "context": "tightening it so it's snug you don't want it over tighten it you over tighten it you'll strip the  drain plug and you'll cause way more problems you have a washer on there all you need to do is  tighten it down to 20 foot pounds of torque which is nothing so use the small ratchet",
+        "frame": "frames/oil_changee_frame_338.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Parsing failed, defaulted",
+            "ppe": [],
+            "warning": "Check step manually",
+            "efficiency_tip": "Proceed carefully"
+        }
+    },
+    {
+        "step_number": 81,
+        "timestamp": "682.80-687.84",
+        "action": "tighten it down to 20 foot pounds of torque which is nothing so use the small ratchet",
+        "context": "drain plug and you'll cause way more problems you have a washer on there all you need to do is  tighten it down to 20 foot pounds of torque which is nothing so use the small ratchet  tighten it and once it's snug give it a little extra turn and that's it so we just finished step",
+        "frame": "frames/oil_changee_frame_341.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Torque application requires moderate force, potential for over-tightening.",
+            "ppe": [
+                "gloves",
+                "ratchet handle protection"
+            ],
+            "warning": "Apply torque slowly and incrementally to avoid over-tightening. Check washer position before final tightening.",
+            "efficiency_tip": "Use a torque wrench for precise application instead of relying on feel."
+        }
+    },
+    {
+        "step_number": 82,
+        "timestamp": "691.84-699.28",
+        "action": "tighten it and once it's snug give it a little extra turn and that's it so we just finished step",
+        "context": "tighten it down to 20 foot pounds of torque which is nothing so use the small ratchet  tighten it and once it's snug give it a little extra turn and that's it so we just finished step  one removing all the old oil now step two is changing the old oil filter okay so we should be",
+        "frame": "frames/oil_changee_frame_345.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Minimal force required, no heavy lifting or hazardous materials involved.",
+            "ppe": [],
+            "warning": "Be careful not to overtighten, as this can damage components.",
+            "efficiency_tip": "Use the small ratchet and a gentle touch to ensure proper torque."
+        }
+    },
+    {
+        "step_number": 83,
+        "timestamp": "699.28-706.40",
+        "action": "one removing all the old oil now step two is changing the old oil filter okay so we should be",
+        "context": "tighten it and once it's snug give it a little extra turn and that's it so we just finished step  one removing all the old oil now step two is changing the old oil filter okay so we should be  able to get this off by hand nope too tight so if your oil filter is tight and it won't come off",
+        "frame": "frames/oil_changee_frame_349.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required, potential for tool breakage or discomfort",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "use gentle and controlled force to avoid damaging filter or surrounding components",
+            "efficiency_tip": "try using a filter wrench or breaker bar for extra leverage"
+        }
+    },
+    {
+        "step_number": 84,
+        "timestamp": "706.40-713.60",
+        "action": "able to get this off by hand nope too tight so if your oil filter is tight and it won't come off",
+        "context": "one removing all the old oil now step two is changing the old oil filter okay so we should be  able to get this off by hand nope too tight so if your oil filter is tight and it won't come off  we have four different style tools that you could use to get your oil filter off this one's my",
+        "frame": "frames/oil_changee_frame_353.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "struggling to remove old oil filter may lead to increased risk of injury or damage",
+            "ppe": [
+                "filter wrench"
+            ],
+            "warning": "be cautious when using tools and consider a rubber grip or strap for added control",
+            "efficiency_tip": "keep the filter wrench clean and dry to ensure proper grip and ease of use"
+        }
+    },
+    {
+        "step_number": 85,
+        "timestamp": "713.60-717.84",
+        "action": "we have four different style tools that you could use to get your oil filter off this one's my",
+        "context": "able to get this off by hand nope too tight so if your oil filter is tight and it won't come off  we have four different style tools that you could use to get your oil filter off this one's my  favorite because it works for all different sizes it's literally just a wrench and it grabs on",
+        "frame": "frames/oil_changee_frame_356.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Requires manual force to remove oil filter, may strain or cause injury",
+            "ppe": [
+                "Wrench",
+                "Oil Filter Removal Tool"
+            ],
+            "warning": "Use proper technique and avoid applying excessive force to prevent injury",
+            "efficiency_tip": "Choose the right tool for your oil filter size to reduce effort and risk"
+        }
+    },
+    {
+        "step_number": 86,
+        "timestamp": "717.84-722.64",
+        "action": "favorite because it works for all different sizes it's literally just a wrench and it grabs on",
+        "context": "we have four different style tools that you could use to get your oil filter off this one's my  favorite because it works for all different sizes it's literally just a wrench and it grabs on  and then you could turn it this one put in here and then as you turn you could see you get smaller",
+        "frame": "frames/oil_changee_frame_358.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Using a wrench to remove oil filter may require moderate force, potentially causing fatigue or strain",
+            "ppe": [
+                "gloves",
+                "eye protection"
+            ],
+            "warning": "Use proper grip and posture to avoid straining yourself; take regular breaks if needed",
+            "efficiency_tip": "Prevent over-tightening by releasing the wrench a little at a time as you turn"
+        }
+    },
+    {
+        "step_number": 87,
+        "timestamp": "722.64-729.20",
+        "action": "and then you could turn it this one put in here and then as you turn you could see you get smaller",
+        "context": "favorite because it works for all different sizes it's literally just a wrench and it grabs on  and then you could turn it this one put in here and then as you turn you could see you get smaller  but you could see this is a really small filter this is for actually a big 454 cubic inch engine",
+        "frame": "frames/oil_changee_frame_361.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Manual operation, no heavy lifting or force required",
+            "ppe": [
+                "work gloves"
+            ],
+            "warning": "Be mindful of filter size and orientation to avoid damage",
+            "efficiency_tip": "Use a torque wrench for consistent tightening"
+        }
+    },
+    {
+        "step_number": 88,
+        "timestamp": "729.20-735.04",
+        "action": "but you could see this is a really small filter this is for actually a big 454 cubic inch engine",
+        "context": "and then you could turn it this one put in here and then as you turn you could see you get smaller  but you could see this is a really small filter this is for actually a big 454 cubic inch engine  so the oil filter on that is huge here's another adjustable one to rubber so it grabs on really",
+        "frame": "frames/oil_changee_frame_364.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required to turn and adjust the filter",
+            "ppe": [
+                "work gloves"
+            ],
+            "warning": "Be mindful of your grip and avoid applying too much torque",
+            "efficiency_tip": "Use a combination wrench or socket to ensure a secure fit"
+        }
+    },
+    {
+        "step_number": 89,
+        "timestamp": "736.00-741.60",
+        "action": "so the oil filter on that is huge here's another adjustable one to rubber so it grabs on really",
+        "context": "but you could see this is a really small filter this is for actually a big 454 cubic inch engine  so the oil filter on that is huge here's another adjustable one to rubber so it grabs on really  tight just close it by pulling the rubber through here and then when you turn to loosen you turn",
+        "frame": "frames/oil_changee_frame_368.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Minimal risk, adjusting filter does not require significant force or pressure.",
+            "ppe": [],
+            "warning": "Make sure filter is securely closed before starting engine to prevent oil leaks.",
+            "efficiency_tip": "Consider using a socket wrench for easier adjustment."
+        }
+    },
+    {
+        "step_number": 90,
+        "timestamp": "741.60-748.32",
+        "action": "tight just close it by pulling the rubber through here and then when you turn to loosen you turn",
+        "context": "so the oil filter on that is huge here's another adjustable one to rubber so it grabs on really  tight just close it by pulling the rubber through here and then when you turn to loosen you turn  like this and it kind of grips because it's turning on here and grabbing it these are good because",
+        "frame": "frames/oil_changee_frame_370.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required for closing and opening the adjustable oil filter cap",
+            "ppe": [
+                "Gloves"
+            ],
+            "warning": "Ensure a firm grip when closing or opening the cap to avoid accidental tightening or loosening.",
+            "efficiency_tip": "Use a consistent turning motion to close the cap, as excessive force can cause it to slip and require re-adjustment."
+        }
+    },
+    {
+        "step_number": 91,
+        "timestamp": "748.32-753.60",
+        "action": "like this and it kind of grips because it's turning on here and grabbing it these are good because",
+        "context": "tight just close it by pulling the rubber through here and then when you turn to loosen you turn  like this and it kind of grips because it's turning on here and grabbing it these are good because  they're adjustable and they work on all different sizes and the last style is this style but you need",
+        "frame": "frames/oil_changee_frame_374.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required for turning",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "ensure proper grip to avoid twisting injuries",
+            "efficiency_tip": "use adjustable wrench for optimal leverage"
+        }
+    },
+    {
+        "step_number": 92,
+        "timestamp": "753.60-758.96",
+        "action": "they're adjustable and they work on all different sizes and the last style is this style but you need",
+        "context": "like this and it kind of grips because it's turning on here and grabbing it these are good because  they're adjustable and they work on all different sizes and the last style is this style but you need  it for each specific size that you use but this is a really small filter so you could see it won't",
+        "frame": "frames/oil_changee_frame_376.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required to grip and turn, may cause strain or fatigue.",
+            "ppe": [
+                "Gloves"
+            ],
+            "warning": "Adjust grip to avoid straining hands or wrists. Use correct posture to prevent back strain.",
+            "efficiency_tip": "Use a consistent grip pattern to maintain control and reduce fatigue."
+        }
+    },
+    {
+        "step_number": 93,
+        "timestamp": "758.96-764.96",
+        "action": "it for each specific size that you use but this is a really small filter so you could see it won't",
+        "context": "they're adjustable and they work on all different sizes and the last style is this style but you need  it for each specific size that you use but this is a really small filter so you could see it won't  work but the idea is it's just like a giant socket for a filter and then you could put your",
+        "frame": "frames/oil_changee_frame_379.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required to adjust and use on different sizes",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Use gloves to prevent fatigue and improve grip",
+            "efficiency_tip": "Adjust one end before moving to the other to avoid misalignment"
+        }
+    },
+    {
+        "step_number": 94,
+        "timestamp": "764.96-771.12",
+        "action": "work but the idea is it's just like a giant socket for a filter and then you could put your",
+        "context": "it for each specific size that you use but this is a really small filter so you could see it won't  work but the idea is it's just like a giant socket for a filter and then you could put your  wrench right in here just like that and then boom comes right off but we're going to be using this",
+        "frame": "frames/oil_changee_frame_382.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required, potential torque-related injury",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "ensure proper alignment and gentle application of force to avoid stripping the socket or filter",
+            "efficiency_tip": "use a ratchet and extension for added leverage and control"
+        }
+    },
+    {
+        "step_number": 95,
+        "timestamp": "771.12-777.12",
+        "action": "wrench right in here just like that and then boom comes right off but we're going to be using this",
+        "context": "work but the idea is it's just like a giant socket for a filter and then you could put your  wrench right in here just like that and then boom comes right off but we're going to be using this  because it's easy to use quick grabs on all different size filters so let's get this filter off",
+        "frame": "frames/oil_changee_frame_385.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required for filter removal",
+            "ppe": [
+                "gloves",
+                "wrench"
+            ],
+            "warning": "ensure wrench fits securely to avoid filter damage or manual injury",
+            "efficiency_tip": "pre-oil the filter as described to prevent initial dry startup"
+        }
+    },
+    {
+        "step_number": 96,
+        "timestamp": "815.76-823.04",
+        "action": "filter and I like to pre-oil my filter it prevents the car from running dry when you first started up",
+        "context": "there we go just put that right in there all right so with our old filter out we want to grab our new  filter and I like to pre-oil my filter it prevents the car from running dry when you first started up  so if you just put this filter in now and screw it in there's no oil in here so the oil has to",
+        "frame": "frames/oil_changee_frame_407.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required for tightening",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Prevent over-tightening to avoid damaging filter or surrounding components.",
+            "efficiency_tip": "Use a torque wrench to ensure consistent and controlled force."
+        }
+    },
+    {
+        "step_number": 97,
+        "timestamp": "823.60-827.92",
+        "action": "so if you just put this filter in now and screw it in there's no oil in here so the oil has to",
+        "context": "filter and I like to pre-oil my filter it prevents the car from running dry when you first started up  so if you just put this filter in now and screw it in there's no oil in here so the oil has to  fill this and then go to all the engine parts but if we fill this first with our brand new oil then we",
+        "frame": "frames/oil_changee_frame_411.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required, potential for over-tightening or stripping of filter threads.",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Ensure proper torque specification and avoid overtightening to prevent damage to filter and engine components.",
+            "efficiency_tip": "Use a torque wrench to ensure accurate and consistent tightening."
+        }
+    },
+    {
+        "step_number": 98,
+        "timestamp": "827.92-833.60",
+        "action": "fill this and then go to all the engine parts but if we fill this first with our brand new oil then we",
+        "context": "so if you just put this filter in now and screw it in there's no oil in here so the oil has to  fill this and then go to all the engine parts but if we fill this first with our brand new oil then we  don't have to worry about the engine running dry and this is just going to give you a longer lasting",
+        "frame": "frames/oil_changee_frame_413.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "filling an engine filter without proper priming can cause sudden pressure release, potentially causing injury",
+            "ppe": [
+                "Safety glasses"
+            ],
+            "warning": "Always prime the filter before filling with oil to avoid sudden pressure release",
+            "efficiency_tip": "Fill the filter slowly and steadily to minimize risk of oil spills"
+        }
+    },
+    {
+        "step_number": 99,
+        "timestamp": "833.60-837.28",
+        "action": "don't have to worry about the engine running dry and this is just going to give you a longer lasting",
+        "context": "fill this and then go to all the engine parts but if we fill this first with our brand new oil then we  don't have to worry about the engine running dry and this is just going to give you a longer lasting  engine and I should also mention that not every car you're going to be able to pre-fill these because",
+        "frame": "frames/oil_changee_frame_416.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Minimal risk, no heavy lifting or hazardous materials.",
+            "ppe": [],
+            "warning": "Verify correct oil type and capacity for your vehicle.",
+            "efficiency_tip": "Prepare all necessary engine parts ahead of time to minimize walking distance."
+        }
+    },
+    {
+        "step_number": 100,
+        "timestamp": "837.28-841.68",
+        "action": "engine and I should also mention that not every car you're going to be able to pre-fill these because",
+        "context": "don't have to worry about the engine running dry and this is just going to give you a longer lasting  engine and I should also mention that not every car you're going to be able to pre-fill these because  some cars it's upside down or some cars it's inside ways we just want to carefully fill this filter to",
+        "frame": "frames/oil_changee_frame_418.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required for filling filter",
+            "ppe": [
+                "gloves",
+                "filter wrench"
+            ],
+            "warning": "be cautious when handling filter and fluids",
+            "efficiency_tip": "use a funnel to prevent spills"
+        }
+    },
+    {
+        "step_number": 101,
+        "timestamp": "841.68-848.48",
+        "action": "some cars it's upside down or some cars it's inside ways we just want to carefully fill this filter to",
+        "context": "engine and I should also mention that not every car you're going to be able to pre-fill these because  some cars it's upside down or some cars it's inside ways we just want to carefully fill this filter to  the top just like that now what you want to do is you want to get oil around this gasket you",
+        "frame": "frames/oil_changee_frame_420.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Torque and moderate force required for filling filter",
+            "ppe": [
+                "Gloves"
+            ],
+            "warning": "Be careful not to overfill or underfill the filter",
+            "efficiency_tip": "Make sure the filter is properly seated before filling"
+        }
+    },
+    {
+        "step_number": 102,
+        "timestamp": "848.48-859.12",
+        "action": "the top just like that now what you want to do is you want to get oil around this gasket you",
+        "context": "some cars it's upside down or some cars it's inside ways we just want to carefully fill this filter to  the top just like that now what you want to do is you want to get oil around this gasket you  can see a little bit of oil got on the gasket just by chance but you want to make sure you have a",
+        "frame": "frames/oil_changee_frame_424.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Lifting car or using heavy tools, moderate force required",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Be mindful of oil spillage and slippery surfaces. Ensure proper support for the lifted vehicle.",
+            "efficiency_tip": "Use a hydraulic jack instead of lifting manually, if possible, to reduce manual labor."
+        }
+    },
+    {
+        "step_number": 103,
+        "timestamp": "859.12-862.88",
+        "action": "can see a little bit of oil got on the gasket just by chance but you want to make sure you have a",
+        "context": "the top just like that now what you want to do is you want to get oil around this gasket you  can see a little bit of oil got on the gasket just by chance but you want to make sure you have a  clean finger just get a little bit of oil and just put it right around this gasket and what",
+        "frame": "frames/oil_changee_frame_429.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Lifting fluids can cause eye irritation or skin contact, even with gloves.",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Avoid getting oil in eyes or on skin. Use a clean cloth to wipe hands and face if necessary.",
+            "efficiency_tip": "Use a small amount of oil to minimize waste and mess."
+        }
+    },
+    {
+        "step_number": 104,
+        "timestamp": "862.88-868.80",
+        "action": "clean finger just get a little bit of oil and just put it right around this gasket and what",
+        "context": "can see a little bit of oil got on the gasket just by chance but you want to make sure you have a  clean finger just get a little bit of oil and just put it right around this gasket and what  that's going to do is it's going to make it easier to come off next time you do this and it's",
+        "frame": "frames/oil_changee_frame_431.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Oil residue on gasket can lead to stuck or damaged parts.",
+            "ppe": [
+                "Gloves"
+            ],
+            "warning": "Be cautious when handling oil, use a cloth or paper towel to clean your finger instead of risking contamination.",
+            "efficiency_tip": "Consider using a brush or a cloth to apply the oil evenly and avoid direct contact with your skin."
+        }
+    },
+    {
+        "step_number": 105,
+        "timestamp": "868.80-872.32",
+        "action": "that's going to do is it's going to make it easier to come off next time you do this and it's",
+        "context": "clean finger just get a little bit of oil and just put it right around this gasket and what  that's going to do is it's going to make it easier to come off next time you do this and it's  also going to prevent leaks and that's all you need to do now let's go install it so there's the",
+        "frame": "frames/oil_changee_frame_434.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "using oil near gasket may lead to accidental ingestion or skin exposure",
+            "ppe": [
+                "gloves",
+                "face shield"
+            ],
+            "warning": "handle oil carefully, avoid getting on skin or ingesting",
+            "efficiency_tip": "use a small amount of oil and wipe off excess with a cloth"
+        }
+    },
+    {
+        "step_number": 106,
+        "timestamp": "872.32-877.92",
+        "action": "also going to prevent leaks and that's all you need to do now let's go install it so there's the",
+        "context": "that's going to do is it's going to make it easier to come off next time you do this and it's  also going to prevent leaks and that's all you need to do now let's go install it so there's the  drain pin we go up and you look here and that's what the oil filter adapter looks like and if we",
+        "frame": "frames/oil_changee_frame_436.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force may be required to install, potential for tool misalignment.",
+            "ppe": [
+                "Gloves",
+                "Safety glasses"
+            ],
+            "warning": "Don't force the installation; ensure proper alignment and gentle pressure.",
+            "efficiency_tip": "Use a torque wrench if available to minimize manual force."
+        }
+    },
+    {
+        "step_number": 107,
+        "timestamp": "900.88-906.00",
+        "action": "and you'll know when it grabs you'll feel it don't force it it should go on really easily you",
+        "context": "there and just try to make it flush as you turn it so if it's flat as you turn it it should grab  and you'll know when it grabs you'll feel it don't force it it should go on really easily you  can see there it's on so now I just tighten it by hand don't use any tools to tighten these just",
+        "frame": "frames/oil_changee_frame_450.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required for installation",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "don't force it, let it grab easily",
+            "efficiency_tip": "ensure filter is properly seated before proceeding"
+        }
+    },
+    {
+        "step_number": 108,
+        "timestamp": "927.04-932.80",
+        "action": "filter is done now let's get the car on the ground and do step three which is adding new oil",
+        "context": "and then turn it more by hand with the towel good so step one is done step two changing the oil  filter is done now let's get the car on the ground and do step three which is adding new oil  so we're going to add the oil to the engine while we're on the ramps just so that we make sure that",
+        "frame": "frames/oil_changee_frame_463.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required, potential for straining or pulling muscles.",
+            "ppe": [
+                "Torsion wrench",
+                "Long handle oil filler"
+            ],
+            "warning": "Don't force the filter to avoid damaging the engine. Keep your back straight and lift smoothly when putting the car on the ground.",
+            "efficiency_tip": "Use a long handle oil filler to reduce strain and improve access."
+        }
+    },
+    {
+        "step_number": 109,
+        "timestamp": "933.60-938.08",
+        "action": "so we're going to add the oil to the engine while we're on the ramps just so that we make sure that",
+        "context": "filter is done now let's get the car on the ground and do step three which is adding new oil  so we're going to add the oil to the engine while we're on the ramps just so that we make sure that  we don't start the engine with no oil in it and when you're looking for where you add your oil",
+        "frame": "frames/oil_changee_frame_466.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required for lifting and handling the car. Oil spill risk.",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Use ramps safely, ensure they are secure and sturdy. Prevent oil spills by careful pouring.",
+            "efficiency_tip": "Consider using a drip pan to contain any spills and make cleanup easier."
+        }
+    },
+    {
+        "step_number": 110,
+        "timestamp": "953.12-957.60",
+        "action": "sign it's upside down but it has the oil sign on here and this is all dirty so you don't want to",
+        "context": "on here and that's not where you fill it where you fill it is right up here it has the oil  sign it's upside down but it has the oil sign on here and this is all dirty so you don't want to  just take this cap off you want to clean the area first because you don't want that junk falling",
+        "frame": "frames/oil_changee_frame_476.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required to remove cap, risk of oil spill or contamination",
+            "ppe": [
+                "gloves",
+                "eye protection"
+            ],
+            "warning": "clean area before removing cap to prevent contamination and ensure safe handling",
+            "efficiency_tip": "consider using a drip tray or funnel when pouring in new oil"
+        }
+    },
+    {
+        "step_number": 111,
+        "timestamp": "957.60-961.68",
+        "action": "just take this cap off you want to clean the area first because you don't want that junk falling",
+        "context": "sign it's upside down but it has the oil sign on here and this is all dirty so you don't want to  just take this cap off you want to clean the area first because you don't want that junk falling  into the engine so just get your paper towel get in here and clean it good now that that's clean",
+        "frame": "frames/oil_changee_frame_478.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required to lift cap, risk of debris falling into engine.",
+            "ppe": [
+                "gloves",
+                "paper towel"
+            ],
+            "warning": "Clean area thoroughly before removing cap to prevent debris from entering engine.",
+            "efficiency_tip": "Use a soft-bristled brush or cloth to sweep away dirt and debris, then use a paper towel to clean the area."
+        }
+    },
+    {
+        "step_number": 112,
+        "timestamp": "961.68-968.08",
+        "action": "into the engine so just get your paper towel get in here and clean it good now that that's clean",
+        "context": "just take this cap off you want to clean the area first because you don't want that junk falling  into the engine so just get your paper towel get in here and clean it good now that that's clean  we can take this cap off and we'll place our funnel right in here so we could fill the engine up",
+        "frame": "frames/oil_changee_frame_480.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "No injury risk or heavy lifting involved.",
+            "ppe": [],
+            "warning": "Ensure area is clean before proceeding to prevent debris from falling into the engine.",
+            "efficiency_tip": "Use a funnel to contain fluids when filling the engine."
+        }
+    },
+    {
+        "step_number": 113,
+        "timestamp": "968.08-976.08",
+        "action": "we can take this cap off and we'll place our funnel right in here so we could fill the engine up",
+        "context": "into the engine so just get your paper towel get in here and clean it good now that that's clean  we can take this cap off and we'll place our funnel right in here so we could fill the engine up  with brand new oil so on the side of our bottle we have a scale here that tells you how many courts",
+        "frame": "frames/oil_changee_frame_484.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Minimal risk, no heavy lifting or force required.",
+            "ppe": [],
+            "warning": "Be cautious not to spill oil on hot engine components.",
+            "efficiency_tip": "Make sure to check the oil level gauge first to avoid overfilling."
+        }
+    },
+    {
+        "step_number": 114,
+        "timestamp": "976.08-982.56",
+        "action": "with brand new oil so on the side of our bottle we have a scale here that tells you how many courts",
+        "context": "we can take this cap off and we'll place our funnel right in here so we could fill the engine up  with brand new oil so on the side of our bottle we have a scale here that tells you how many courts  or leaders you have and you want to do this on a level surface but you could see we're pretty",
+        "frame": "frames/oil_changee_frame_488.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "no high-risk actions involved",
+            "ppe": [
+                "goggles",
+                "funnel"
+            ],
+            "warning": "ensure level surface and avoid spills",
+            "efficiency_tip": "place funnel before removing cap for easier filling"
+        }
+    },
+    {
+        "step_number": 115,
+        "timestamp": "982.56-987.04",
+        "action": "or leaders you have and you want to do this on a level surface but you could see we're pretty",
+        "context": "with brand new oil so on the side of our bottle we have a scale here that tells you how many courts  or leaders you have and you want to do this on a level surface but you could see we're pretty  much full right now and we need to add four courts it was four and a quarter courts with the filter",
+        "frame": "frames/oil_changee_frame_491.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "no heavy lifting or physical strain involved",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "ensure the oil bottle remains upright during filling",
+            "efficiency_tip": "use a funnel to avoid spills and make the process more efficient"
+        }
+    },
+    {
+        "step_number": 116,
+        "timestamp": "987.12-992.32",
+        "action": "much full right now and we need to add four courts it was four and a quarter courts with the filter",
+        "context": "or leaders you have and you want to do this on a level surface but you could see we're pretty  much full right now and we need to add four courts it was four and a quarter courts with the filter  but we added the oil to the filter so it's really just four courts so we want to have a court",
+        "frame": "frames/oil_changee_frame_493.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required for lifting and moving equipment",
+            "ppe": [
+                "hard hat",
+                "gloves"
+            ],
+            "warning": "ensure proper lifting techniques to avoid injury; keep loose clothing secure",
+            "efficiency_tip": "consider enlisting additional help or using mechanical aids to reduce strain"
+        }
+    },
+    {
+        "step_number": 117,
+        "timestamp": "992.32-997.60",
+        "action": "but we added the oil to the filter so it's really just four courts so we want to have a court",
+        "context": "much full right now and we need to add four courts it was four and a quarter courts with the filter  but we added the oil to the filter so it's really just four courts so we want to have a court  left which is right down here I always have a towel ready just in case I hate spilling oil on engine",
+        "frame": "frames/oil_changee_frame_496.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Lifting and moving heavy courts with oil present increases risk of injury.",
+            "ppe": [
+                "gloves",
+                "kneeling pad"
+            ],
+            "warning": "Be mindful of your body positioning and keep a towel ready to clean up any spills.",
+            "efficiency_tip": "Consider enlisting help to lift the courts, or use a court-moving device for added safety."
+        }
+    },
+    {
+        "step_number": 118,
+        "timestamp": "997.60-1003.68",
+        "action": "left which is right down here I always have a towel ready just in case I hate spilling oil on engine",
+        "context": "but we added the oil to the filter so it's really just four courts so we want to have a court  left which is right down here I always have a towel ready just in case I hate spilling oil on engine  parts just a little top tip if you pour it sideways like this you actually have a little more control",
+        "frame": "frames/oil_changee_frame_498.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "pouring oil can lead to spills and loss of control",
+            "ppe": [
+                "towel"
+            ],
+            "warning": "be mindful of your pouring technique to avoid spills",
+            "efficiency_tip": "try pouring sideways to gain more control"
+        }
+    },
+    {
+        "step_number": 119,
+        "timestamp": "1003.68-1010.24",
+        "action": "parts just a little top tip if you pour it sideways like this you actually have a little more control",
+        "context": "left which is right down here I always have a towel ready just in case I hate spilling oil on engine  parts just a little top tip if you pour it sideways like this you actually have a little more control  surprisingly and usually the oil doesn't come out and blabs it comes out nice and smooth instead",
+        "frame": "frames/oil_changee_frame_501.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Lifting heavy objects (oil containers) without proper support or control can lead to accidents.",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Always pour oil slowly and evenly, away from your body. Keep a towel handy in case of spills.",
+            "efficiency_tip": "Pour oil sideways, as described, for better control and reduced mess."
+        }
+    },
+    {
+        "step_number": 120,
+        "timestamp": "1010.24-1015.04",
+        "action": "surprisingly and usually the oil doesn't come out and blabs it comes out nice and smooth instead",
+        "context": "parts just a little top tip if you pour it sideways like this you actually have a little more control  surprisingly and usually the oil doesn't come out and blabs it comes out nice and smooth instead  so if we look here we have about a half a court we need to add",
+        "frame": "frames/oil_changee_frame_505.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "no high-risk activities or tools involved",
+            "ppe": [],
+            "warning": "be mindful of slippery surfaces and uneven terrain",
+            "efficiency_tip": "pour slowly and smoothly to maintain control"
+        }
+    },
+    {
+        "step_number": 121,
+        "timestamp": "1015.76-1019.84",
+        "action": "so if we look here we have about a half a court we need to add",
+        "context": "surprisingly and usually the oil doesn't come out and blabs it comes out nice and smooth instead  so if we look here we have about a half a court we need to add  and it looks like we're at about one court so I'm going to stop there",
+        "frame": "frames/oil_changee_frame_507.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required to close the oil valve",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "ensure proper torque and do not overtighten",
+            "efficiency_tip": "use a wrench or socket to make the process easier"
+        }
+    },
+    {
+        "step_number": 122,
+        "timestamp": "1035.36-1036.16",
+        "action": "close that up",
+        "context": "and it looks like we're at about one court so I'm going to stop there  close that up  so we just finished the last step which is add oil we have one more step to do",
+        "frame": "frames/oil_changee_frame_517.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required for closing, potential strain on joints.",
+            "ppe": [
+                "gloves",
+                "back support"
+            ],
+            "warning": "Take regular breaks and maintain proper posture to avoid fatigue.",
+            "efficiency_tip": "Use a controlled motion and focus on one section at a time to minimize strain."
+        }
+    },
+    {
+        "step_number": 123,
+        "timestamp": "1038.08-1042.24",
+        "action": "so we just finished the last step which is add oil we have one more step to do",
+        "context": "close that up  so we just finished the last step which is add oil we have one more step to do  and that is to get the car off the jack stands or in this case the ramp on level grounds and check",
+        "frame": "frames/oil_changee_frame_519.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "lifting a heavy vehicle requires moderate force and control",
+            "ppe": [
+                "gloves",
+                "steel-toed boots"
+            ],
+            "warning": "make sure ramp is stable and secure before lifting the car, ensure good visibility around the area",
+            "efficiency_tip": "have someone assist you in stabilizing the car or use additional support if necessary"
+        }
+    },
+    {
+        "step_number": 124,
+        "timestamp": "1042.72-1048.00",
+        "action": "and that is to get the car off the jack stands or in this case the ramp on level grounds and check",
+        "context": "so we just finished the last step which is add oil we have one more step to do  and that is to get the car off the jack stands or in this case the ramp on level grounds and check  the oil since we added oil we could start the car",
+        "frame": "frames/oil_changee_frame_521.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "minimal risk, no heavy lifting or force required",
+            "ppe": [],
+            "warning": "be mindful of slippery surfaces and ensure the ramp is stable",
+            "efficiency_tip": "take this opportunity to visually inspect the car's underside for any damage or issues"
+        }
+    },
+    {
+        "step_number": 125,
+        "timestamp": "1067.84-1071.28",
+        "action": "and now that we have the car back down on level grounds let's go check the oil",
+        "context": "so that means the engine is getting oil now we could back the car down  and now that we have the car back down on level grounds let's go check the oil  so shut the engine off you want to let the engine sit for about five minutes so all the oil",
+        "frame": "frames/oil_changee_frame_533.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Torque and moderate force required to access the oil check.",
+            "ppe": [
+                "Gloves",
+                "Safety glasses"
+            ],
+            "warning": "Ensure engine is fully shut off before starting work. Letting the engine sit for 5 minutes allows the oil to drain back into the pan.",
+            "efficiency_tip": "Keep the car on level ground and avoid working under a raised vehicle without proper support."
+        }
+    }
+]

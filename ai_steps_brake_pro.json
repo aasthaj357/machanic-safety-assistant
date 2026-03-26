@@ -1,0 +1,2027 @@
+[
+    {
+        "step_number": 1,
+        "timestamp": "32.08-36.96",
+        "action": "must. No questions about it and lastly let's take the wheel right off",
+        "context": "Next we're gonna slide some jack stands underneath the frame gotta do it. This is an absolute  must. No questions about it and lastly let's take the wheel right off  As far as brakes go the first thing we're gonna do is locate the brake master cylinder underneath the hood",
+        "frame": "frames/brake_pro_frame_16.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "working under the hood, lifting and reaching",
+            "ppe": [
+                "gloves",
+                "lifting assist"
+            ],
+            "warning": "be mindful of your back and avoid heavy lifting",
+            "efficiency_tip": "plan your route to minimize bending and stretching"
+        }
+    },
+    {
+        "step_number": 2,
+        "timestamp": "38.96-43.44",
+        "action": "As far as brakes go the first thing we're gonna do is locate the brake master cylinder underneath the hood",
+        "context": "must. No questions about it and lastly let's take the wheel right off  As far as brakes go the first thing we're gonna do is locate the brake master cylinder underneath the hood  And we're gonna just take this cap and open it up. Just crack it like that",
+        "frame": "frames/brake_pro_frame_19.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required to remove cap",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "be mindful of sharp edges inside master cylinder",
+            "efficiency_tip": "use a screwdriver or wrench to crack open the cap instead of just using your hands"
+        }
+    },
+    {
+        "step_number": 3,
+        "timestamp": "43.44-46.40",
+        "action": "And we're gonna just take this cap and open it up. Just crack it like that",
+        "context": "As far as brakes go the first thing we're gonna do is locate the brake master cylinder underneath the hood  And we're gonna just take this cap and open it up. Just crack it like that  It's okay because we want to leave any pressure. It's gonna build up",
+        "frame": "frames/brake_pro_frame_21.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Opening brake master cylinder can release pressure, causing injury or damage.",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Take care when opening the cap to avoid sudden pressure releases. Wear PPE to protect yourself from accidental spills or sharp edges.",
+            "efficiency_tip": "Consider using a wrench or pliers to carefully loosen the cap instead of relying on brute force."
+        }
+    },
+    {
+        "step_number": 4,
+        "timestamp": "46.40-49.68",
+        "action": "It's okay because we want to leave any pressure. It's gonna build up",
+        "context": "And we're gonna just take this cap and open it up. Just crack it like that  It's okay because we want to leave any pressure. It's gonna build up  When we compress that piston inside the caliper so we don't do any damage to lines or anything like that",
+        "frame": "frames/brake_pro_frame_23.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Opening a cap without prior compression can cause pressure buildup, but in this case, the risk is minimal as it's being done slowly and intentionally.",
+            "PPE": [],
+            "warning": "Ensure slow and controlled opening to avoid sudden pressure release.",
+            "efficiency_tip": ""
+        }
+    },
+    {
+        "step_number": 5,
+        "timestamp": "50.16-55.36",
+        "action": "When we compress that piston inside the caliper so we don't do any damage to lines or anything like that",
+        "context": "It's okay because we want to leave any pressure. It's gonna build up  When we compress that piston inside the caliper so we don't do any damage to lines or anything like that  My first tip would be this because we're going to try to get to these two bolts",
+        "frame": "frames/brake_pro_frame_25.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Compressing piston inside caliper may cause pressure buildup, posing a risk of damage or injury",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Ensure both wheels are off the ground to prevent accidental movement and maintain control",
+            "efficiency_tip": "Use a centerstand or wheel chocks to stabilize the vehicle and reduce strain"
+        }
+    },
+    {
+        "step_number": 6,
+        "timestamp": "69.44-72.96",
+        "action": "So as long as both wheels are off the ground just makes it a little bit easier",
+        "context": "But it'd be easier if the wheel was facing this way and we have access to those bolts a little bit easier  So as long as both wheels are off the ground just makes it a little bit easier  And your car is in a CC mode so that's either one push of the button or one click of the key",
+        "frame": "frames/brake_pro_frame_34.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required to compress piston",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "be careful not to damage brake lines or caliper components",
+            "efficiency_tip": "completely lift both wheels off the ground for improved access"
+        }
+    },
+    {
+        "step_number": 7,
+        "timestamp": "85.68-90.88",
+        "action": "We have much better access to the two bolts we have to get to first on the back side of your brakes",
+        "context": "And now as you see  We have much better access to the two bolts we have to get to first on the back side of your brakes  You're going to see three bolts one two",
+        "frame": "frames/brake_pro_frame_42.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Minimal risk with access to bolts, no heavy lifting or tools involved.",
+            "ppe": [],
+            "warning": "Verify wheel safety before proceeding to prevent accidental movement.",
+            "efficiency_tip": "Use a good flashlight for better visibility in tight spaces."
+        }
+    },
+    {
+        "step_number": 8,
+        "timestamp": "90.88-93.04",
+        "action": "You're going to see three bolts one two",
+        "context": "We have much better access to the two bolts we have to get to first on the back side of your brakes  You're going to see three bolts one two  And three now the ones with the rubber boots",
+        "frame": "frames/brake_pro_frame_45.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Easy access reduces manual effort and risk",
+            "PPE": [
+                "Gloves"
+            ],
+            "warning": "Verify bolt positions before removal",
+            "efficiency_tip": "Use a torque wrench for precise tightening"
+        }
+    },
+    {
+        "step_number": 9,
+        "timestamp": "94.00-96.00",
+        "action": "And three now the ones with the rubber boots",
+        "context": "You're going to see three bolts one two  And three now the ones with the rubber boots  Upper one and the lower one these are the bolts that we want to remove these are the brake caliper bolts",
+        "frame": "frames/brake_pro_frame_47.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Removing brake caliper bolts requires moderate force, but there's minimal risk of injury or exposure.",
+            "ppe": [],
+            "warning": "Ensure the vehicle is safely supported and on a level surface before starting work. Avoid applying excessive force or using tools that may slip.",
+            "efficiency_tip": "Use a torque wrench to ensure correct tightening when reassembling, rather than relying on guesswork."
+        }
+    },
+    {
+        "step_number": 10,
+        "timestamp": "96.40-101.36",
+        "action": "Upper one and the lower one these are the bolts that we want to remove these are the brake caliper bolts",
+        "context": "And three now the ones with the rubber boots  Upper one and the lower one these are the bolts that we want to remove these are the brake caliper bolts  This is what holds the caliper on the place this third one in the middle here that is accompanied by a hose",
+        "frame": "frames/brake_pro_frame_48.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required to loosen bolts, potential for torque-related injuries",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Ensure brake caliper is properly supported before loosening bolts",
+            "efficiency_tip": "Use a breaker bar or long wrench to amplify leverage and reduce strain"
+        }
+    },
+    {
+        "step_number": 11,
+        "timestamp": "101.44-106.00",
+        "action": "This is what holds the caliper on the place this third one in the middle here that is accompanied by a hose",
+        "context": "Upper one and the lower one these are the bolts that we want to remove these are the brake caliper bolts  This is what holds the caliper on the place this third one in the middle here that is accompanied by a hose  That's attached to it",
+        "frame": "frames/brake_pro_frame_50.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Removing brake caliper bolts requires moderate force and can lead to accidental slipping or stripping if not done carefully.",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Make sure the vehicle is securely supported on jack stands before attempting to remove the bolts, and avoid applying excessive force that could damage surrounding components.",
+            "efficiency_tip": "Use a breaker bar or long wrench to apply consistent torque and avoid straining your back."
+        }
+    },
+    {
+        "step_number": 12,
+        "timestamp": "106.00-107.20",
+        "action": "That's attached to it",
+        "context": "This is what holds the caliper on the place this third one in the middle here that is accompanied by a hose  That's attached to it  That's actually called a banjo bolt you don't want to remove that",
+        "frame": "frames/brake_pro_frame_53.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required for caliper adjustment",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "do not apply excessive force, risk of damage or injury",
+            "efficiency_tip": "use proper leverage and control to avoid fatigue"
+        }
+    },
+    {
+        "step_number": 13,
+        "timestamp": "107.20-109.92",
+        "action": "That's actually called a banjo bolt you don't want to remove that",
+        "context": "That's attached to it  That's actually called a banjo bolt you don't want to remove that  That's what feeds all the fluid in into your braking system that when we keep attached",
+        "frame": "frames/brake_pro_frame_53.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required for removal",
+            "ppe": [
+                "gloves",
+                "wrench"
+            ],
+            "warning": "do not disconnect banjo bolt, as this will compromise braking system functionality",
+            "efficiency_tip": "use a wrench to loosen and tighten the banjo bolt instead of relying on manual force"
+        }
+    },
+    {
+        "step_number": 14,
+        "timestamp": "110.00-114.08",
+        "action": "That's what feeds all the fluid in into your braking system that when we keep attached",
+        "context": "That's actually called a banjo bolt you don't want to remove that  That's what feeds all the fluid in into your braking system that when we keep attached  These are the ones this upper and lower we're going to remove we're going to take our ratchet",
+        "frame": "frames/brake_pro_frame_55.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required for removal",
+            "ppe": [
+                "Safety glasses"
+            ],
+            "warning": "Be mindful of torque settings and tool control to avoid injury",
+            "efficiency_tip": "Use a ratchet with a comfortable grip to reduce fatigue"
+        }
+    },
+    {
+        "step_number": 15,
+        "timestamp": "114.40-118.72",
+        "action": "These are the ones this upper and lower we're going to remove we're going to take our ratchet",
+        "context": "That's what feeds all the fluid in into your braking system that when we keep attached  These are the ones this upper and lower we're going to remove we're going to take our ratchet  This is actually a 14-mill bolt and we're going to loosen these",
+        "frame": "frames/brake_pro_frame_57.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required for loosening bolts, potential for over-tightening or stripping threads.",
+            "ppe": [
+                "Safety glasses"
+            ],
+            "warning": "Use a ratchet and extension carefully to avoid applying excessive force. Check the bolt head frequently to ensure it is not being stripped.",
+            "efficiency_tip": "Use a torque wrench instead of a ratchet for more precise control."
+        }
+    },
+    {
+        "step_number": 16,
+        "timestamp": "118.72-121.36",
+        "action": "This is actually a 14-mill bolt and we're going to loosen these",
+        "context": "These are the ones this upper and lower we're going to remove we're going to take our ratchet  This is actually a 14-mill bolt and we're going to loosen these  All right, we go",
+        "frame": "frames/brake_pro_frame_59.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Using a ratchet and wrench can lead to overexertion or loss of control",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Ensure proper grip and leverage to avoid injury",
+            "efficiency_tip": "Use a combination wrench for added leverage"
+        }
+    },
+    {
+        "step_number": 17,
+        "timestamp": "123.52-125.52",
+        "action": "All right, we go",
+        "context": "This is actually a 14-mill bolt and we're going to loosen these  All right, we go  That one's loosen",
+        "frame": "frames/brake_pro_frame_61.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required to loosen 14mm bolt",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "apply gentle but consistent pressure to avoid stripping or breaking the bolt",
+            "efficiency_tip": "use a wrench with a comfortable grip and leverage for easier loosening"
+        }
+    },
+    {
+        "step_number": 18,
+        "timestamp": "125.52-127.52",
+        "action": "That one's loosen",
+        "context": "All right, we go  That one's loosen  Let's do this bottom one",
+        "frame": "frames/brake_pro_frame_62.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Loosening can cause parts to fall or move unexpectedly",
+            "ppe": [
+                "Wrench gloves"
+            ],
+            "warning": "Use caution and control when loosening parts. Make sure they are fully seated before applying force.",
+            "efficiency_tip": "Use the correct wrench size to reduce the need for excessive force"
+        }
+    },
+    {
+        "step_number": 19,
+        "timestamp": "127.52-129.52",
+        "action": "Let's do this bottom one",
+        "context": "That one's loosen  Let's do this bottom one  And you're going to remove these bolts",
+        "frame": "frames/brake_pro_frame_63.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required for bolt removal",
+            "ppe": [
+                "wrench",
+                "gloves"
+            ],
+            "warning": "Ensure proper grip and control of tools to avoid injury",
+            "efficiency_tip": "Use a torque wrench for added precision"
+        }
+    },
+    {
+        "step_number": 20,
+        "timestamp": "132.32-134.32",
+        "action": "And you're going to remove these bolts",
+        "context": "Let's do this bottom one  And you're going to remove these bolts  Upper one",
+        "frame": "frames/brake_pro_frame_66.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Tools required for bolt removal (e.g. wrench, sockets) can cause injury if not handled carefully.",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Ensure tools are properly secured and controlled to prevent accidental release.",
+            "efficiency_tip": "Use a socket set with a comfortable grip and consider using a torque multiplier for reduced strain."
+        }
+    },
+    {
+        "step_number": 21,
+        "timestamp": "138.16-140.16",
+        "action": "Upper one",
+        "context": "And you're going to remove these bolts  Upper one  And the lower one",
+        "frame": "frames/brake_pro_frame_69.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "torque required, moderate force needed",
+            "ppe": [
+                "wrench gloves"
+            ],
+            "warning": "ensure correct bolt orientation and torque setting to avoid damage or injury",
+            "efficiency_tip": "use a ratchet and socket for easier and faster bolt removal"
+        }
+    },
+    {
+        "step_number": 22,
+        "timestamp": "140.80-143.76",
+        "action": "And the lower one",
+        "context": "Upper one  And the lower one  We think I can just take the caliper off right not always that easy a lot of times it stuck on there",
+        "frame": "frames/brake_pro_frame_70.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Caliper may be stuck, requiring force or leverage to remove",
+            "ppe": [
+                "Gloves",
+                "Safety glasses"
+            ],
+            "warning": "Use caution when attempting to remove caliper to avoid injury from unexpected movement",
+            "efficiency_tip": "Apply gentle and consistent pressure while wiggling the caliper back and forth to increase chances of successful removal"
+        }
+    },
+    {
+        "step_number": 23,
+        "timestamp": "143.76-148.96",
+        "action": "We think I can just take the caliper off right not always that easy a lot of times it stuck on there",
+        "context": "And the lower one  We think I can just take the caliper off right not always that easy a lot of times it stuck on there  That's because the piston is extended outward holding it on",
+        "frame": "frames/brake_pro_frame_71.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "Risk of injury from lifting/lowering and potentially stuck caliper",
+            "ppe": [
+                "Safety glasses",
+                "Gloves"
+            ],
+            "warning": "Be cautious when handling the caliper and avoid sudden movements.",
+            "efficiency_tip": "Use a gentle and controlled motion to remove the caliper, or consider using a tool to help dislodge it."
+        }
+    },
+    {
+        "step_number": 24,
+        "timestamp": "149.12-152.40",
+        "action": "That's because the piston is extended outward holding it on",
+        "context": "We think I can just take the caliper off right not always that easy a lot of times it stuck on there  That's because the piston is extended outward holding it on  Grab yourself one of these it's a big old C-clan",
+        "frame": "frames/brake_pro_frame_74.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Risk of twisting or straining due to manual force required to remove stuck caliper.",
+            "ppe": [
+                "C-clamp"
+            ],
+            "warning": "Use caution and controlled motion when attempting to remove stuck caliper. Avoid using excessive force which may cause injury.",
+            "efficiency_tip": "Prepare the C-clamp beforehand by having it ready and in the correct position before attempting to remove the caliper."
+        }
+    },
+    {
+        "step_number": 25,
+        "timestamp": "153.36-155.52",
+        "action": "Grab yourself one of these it's a big old C-clan",
+        "context": "That's because the piston is extended outward holding it on  Grab yourself one of these it's a big old C-clan  This is an 8 inch and you're going to attach to two points one in the front of the caliper and one in the back",
+        "frame": "frames/brake_pro_frame_76.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "using tools to secure the piston can cause strain or discomfort if proper technique is not used",
+            "ppe": [
+                "gloves",
+                "worklight"
+            ],
+            "warning": "use both hands when using tools and avoid overreaching to maintain control",
+            "efficiency_tip": "use a C-clamp with a handle for better grip and reduced fatigue"
+        }
+    },
+    {
+        "step_number": 26,
+        "timestamp": "190.08-191.04",
+        "action": "Here's one point",
+        "context": "To leave pressure off that piston  Here's one point  I'm going to put the one end of the C-clan right here on the caliper and the other end is right in the front",
+        "frame": "frames/brake_pro_frame_95.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required for handling the C-clamp",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Be careful not to pinch your fingers or skin",
+            "efficiency_tip": "Use a comfortable grip and apply steady force"
+        }
+    },
+    {
+        "step_number": 27,
+        "timestamp": "191.04-195.60",
+        "action": "I'm going to put the one end of the C-clan right here on the caliper and the other end is right in the front",
+        "context": "Here's one point  I'm going to put the one end of the C-clan right here on the caliper and the other end is right in the front  As I showed you and we're going to tighten this up and the act of doing that is going to compress the piston",
+        "frame": "frames/brake_pro_frame_95.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Using torque to compress piston, potential for over-tightening or loss of control.",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Keep firm grip on C-clamp and avoid sudden movements while tightening.",
+            "efficiency_tip": "Use a torque wrench to ensure precise pressure application."
+        }
+    },
+    {
+        "step_number": 28,
+        "timestamp": "196.00-200.88",
+        "action": "As I showed you and we're going to tighten this up and the act of doing that is going to compress the piston",
+        "context": "I'm going to put the one end of the C-clan right here on the caliper and the other end is right in the front  As I showed you and we're going to tighten this up and the act of doing that is going to compress the piston  And we can get this caliper off so you want to tighten it",
+        "frame": "frames/brake_pro_frame_98.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Tightening the C-clamp with moderate force, which may lead to slipping or losing control",
+            "ppe": [
+                "Gloves"
+            ],
+            "warning": "Use steady and controlled motions when tightening, avoid sudden jerks",
+            "efficiency_tip": "Pre-tension the caliper before applying full torque"
+        }
+    },
+    {
+        "step_number": 29,
+        "timestamp": "202.00-204.64",
+        "action": "And we can get this caliper off so you want to tighten it",
+        "context": "As I showed you and we're going to tighten this up and the act of doing that is going to compress the piston  And we can get this caliper off so you want to tighten it  Until you start to see this caliper maybe even move a little bit",
+        "frame": "frames/brake_pro_frame_101.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required for tightening, potential for over-torquing or damaging components",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Be cautious not to overtighten and damage surrounding components. Monitor caliper movement carefully.",
+            "efficiency_tip": "Use a torque wrench if available to ensure accurate tightening."
+        }
+    },
+    {
+        "step_number": 30,
+        "timestamp": "205.68-209.44",
+        "action": "Until you start to see this caliper maybe even move a little bit",
+        "context": "And we can get this caliper off so you want to tighten it  Until you start to see this caliper maybe even move a little bit  All right, so I just felt it actually kind of pop so now we're going to loosen it up",
+        "frame": "frames/brake_pro_frame_102.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "torque and potential for over-tightening",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Be cautious when tightening calipers to avoid damage or injury",
+            "efficiency_tip": "Use a torque wrench to ensure accurate tightening, rather than relying on feel"
+        }
+    },
+    {
+        "step_number": 31,
+        "timestamp": "211.12-214.32",
+        "action": "All right, so I just felt it actually kind of pop so now we're going to loosen it up",
+        "context": "Until you start to see this caliper maybe even move a little bit  All right, so I just felt it actually kind of pop so now we're going to loosen it up  And see how this caliper all of a sudden is moving",
+        "frame": "frames/brake_pro_frame_105.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required to loosen caliper, risk of injury if not done properly",
+            "ppe": [
+                "gloves",
+                "wrench"
+            ],
+            "warning": "use correct wrench and apply even pressure to avoid stripping screws or causing accidental movement",
+            "efficiency_tip": "keep the caliper steady with one hand while loosening with the other to maintain control"
+        }
+    },
+    {
+        "step_number": 32,
+        "timestamp": "216.40-218.16",
+        "action": "And see how this caliper all of a sudden is moving",
+        "context": "All right, so I just felt it actually kind of pop so now we're going to loosen it up  And see how this caliper all of a sudden is moving  We're going to move our C-clan",
+        "frame": "frames/brake_pro_frame_108.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "loosening and manipulation of tools can cause accidental release or injury",
+            "ppe": [
+                "gloves",
+                "eye protection"
+            ],
+            "warning": "be cautious when loosening and manipulating tools to avoid accidents",
+            "efficiency_tip": "use a steady, controlled motion when tightening or loosening"
+        }
+    },
+    {
+        "step_number": 33,
+        "timestamp": "219.28-221.28",
+        "action": "We're going to move our C-clan",
+        "context": "And see how this caliper all of a sudden is moving  We're going to move our C-clan  And",
+        "frame": "frames/brake_pro_frame_109.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "unexpected movement of caliper, potential for tool-related injury",
+            "ppe": [
+                "gloves",
+                " safety glasses"
+            ],
+            "warning": "be cautious when handling tools and equipment, unexpected movements can cause accidents",
+            "efficiency_tip": "double-check the caliper's locking mechanism before use"
+        }
+    },
+    {
+        "step_number": 34,
+        "timestamp": "221.76-222.96",
+        "action": "And",
+        "context": "We're going to move our C-clan  And  And now you see the caliper is ready to come off",
+        "frame": "frames/brake_pro_frame_110.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Caliper removal typically involves minimal force and no risk of injury or exposure to hazardous materials.",
+            "ppe": [
+                "Safety glasses"
+            ],
+            "warning": "Be mindful not to damage surrounding components while removing the caliper.",
+            "efficiency_tip": "Use a soft cloth or grip to prevent scratching surfaces."
+        }
+    },
+    {
+        "step_number": 35,
+        "timestamp": "224.72-227.12",
+        "action": "And now you see the caliper is ready to come off",
+        "context": "And  And now you see the caliper is ready to come off  You want a place to hang this caliper you shouldn't just let it hang on to the floor",
+        "frame": "frames/brake_pro_frame_112.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "caliper can fall and cause damage or injury",
+            "ppe": [
+                "gloves",
+                "tool holder"
+            ],
+            "warning": "never leave loose tools on the floor, always secure them",
+            "efficiency_tip": "designate a specific area for hanging tools"
+        }
+    },
+    {
+        "step_number": 36,
+        "timestamp": "227.76-232.24",
+        "action": "You want a place to hang this caliper you shouldn't just let it hang on to the floor",
+        "context": "And now you see the caliper is ready to come off  You want a place to hang this caliper you shouldn't just let it hang on to the floor  It will stretch and ruin your brake lines now. I just use a hanger. They actually have",
+        "frame": "frames/brake_pro_frame_113.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "caliper falling could cause damage or injury from brake line rupture",
+            "ppe": [
+                "brake cleaner gloves",
+                "safety glasses"
+            ],
+            "warning": "be mindful of caliper's weight and potential impact if it falls",
+            "efficiency_tip": "have a hanger ready to secure the caliper and prevent accidents"
+        }
+    },
+    {
+        "step_number": 37,
+        "timestamp": "232.24-236.48",
+        "action": "It will stretch and ruin your brake lines now. I just use a hanger. They actually have",
+        "context": "You want a place to hang this caliper you shouldn't just let it hang on to the floor  It will stretch and ruin your brake lines now. I just use a hanger. They actually have  Caliper hanging brackets, but this metal hanger cost me nothing. So I'm going to take my caliper",
+        "frame": "frames/brake_pro_frame_116.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "minimal risk as it's just using a metal hanger and no heavy objects are involved",
+            "ppe": [],
+            "warning": "make sure the hanger is securely attached to prevent accidents",
+            "efficiency_tip": "use a caliper hanging bracket for a more secure and dedicated solution"
+        }
+    },
+    {
+        "step_number": 38,
+        "timestamp": "237.04-242.48",
+        "action": "Caliper hanging brackets, but this metal hanger cost me nothing. So I'm going to take my caliper",
+        "context": "It will stretch and ruin your brake lines now. I just use a hanger. They actually have  Caliper hanging brackets, but this metal hanger cost me nothing. So I'm going to take my caliper  I'm going to slide it through and I'm going to hang it right",
+        "frame": "frames/brake_pro_frame_118.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Risk of damaging brake lines with improper hanging method",
+            "ppe": [
+                "Safety wire or cable"
+            ],
+            "warning": "Use a proper caliper hanger bracket to avoid damage to brake lines and ensure accurate measurements.",
+            "efficiency_tip": "Consider investing in a Caliper hanging bracket for future use."
+        }
+    },
+    {
+        "step_number": 39,
+        "timestamp": "244.08-246.24",
+        "action": "I'm going to slide it through and I'm going to hang it right",
+        "context": "Caliper hanging brackets, but this metal hanger cost me nothing. So I'm going to take my caliper  I'm going to slide it through and I'm going to hang it right  There out of the way",
+        "frame": "frames/brake_pro_frame_122.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "No heavy lifting or force required. Minimal risk of injury.",
+            "ppe": [],
+            "warning": "Be mindful of sharp edges and pointy corners on caliper and brackets.",
+            "efficiency_tip": "Use a level to ensure the caliper is properly aligned for accurate readings."
+        }
+    },
+    {
+        "step_number": 40,
+        "timestamp": "250.48-251.52",
+        "action": "It's good to go",
+        "context": "There out of the way  It's good to go  We've already removed the two bolts that went into the slide pins here",
+        "frame": "frames/brake_pro_frame_125.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required, potential for tool slips or pinches",
+            "ppe": [
+                "gloves",
+                "work shoes"
+            ],
+            "warning": "Make sure to keep hands clear of the slide and pins. Use a steady motion when sliding.",
+            "efficiency_tip": "Use a gentle rocking motion to help guide the slide into place."
+        }
+    },
+    {
+        "step_number": 41,
+        "timestamp": "251.52-254.88",
+        "action": "We've already removed the two bolts that went into the slide pins here",
+        "context": "It's good to go  We've already removed the two bolts that went into the slide pins here  Now we're going to remove the actual slide pin itself and put it aside because this is a step that a lot of people skip",
+        "frame": "frames/brake_pro_frame_125.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required for removal. Risk of tool slippage or accidental striking.",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Use a steady motion and controlled grip to avoid accidents. Keep hands clear of tools.",
+            "efficiency_tip": "Consider using a slide pin punch or pliers to ease removal."
+        }
+    },
+    {
+        "step_number": 42,
+        "timestamp": "254.88-261.04",
+        "action": "Now we're going to remove the actual slide pin itself and put it aside because this is a step that a lot of people skip",
+        "context": "We've already removed the two bolts that went into the slide pins here  Now we're going to remove the actual slide pin itself and put it aside because this is a step that a lot of people skip  This is your slide pin and we don't want to forget it so we move the upper",
+        "frame": "frames/brake_pro_frame_127.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "using force or tools may cause injury or damage",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "be mindful of your grip and body positioning",
+            "efficiency_tip": "use a gentle prying motion to avoid applying excessive force"
+        }
+    },
+    {
+        "step_number": 43,
+        "timestamp": "261.04-264.80",
+        "action": "This is your slide pin and we don't want to forget it so we move the upper",
+        "context": "Now we're going to remove the actual slide pin itself and put it aside because this is a step that a lot of people skip  This is your slide pin and we don't want to forget it so we move the upper  And now see if we get this lower one out",
+        "frame": "frames/brake_pro_frame_130.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "moderate force required, but no injury risk",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "don't forget to put slide pin aside to avoid losing it",
+            "efficiency_tip": "work efficiently by removing both pins together"
+        }
+    },
+    {
+        "step_number": 44,
+        "timestamp": "266.08-267.76",
+        "action": "And now see if we get this lower one out",
+        "context": "This is your slide pin and we don't want to forget it so we move the upper  And now see if we get this lower one out  And there's the lower slide pin you want to remove these because we're going to use them later",
+        "frame": "frames/brake_pro_frame_133.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Risk of injury from forgetting or misplacing pins",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Double-check pin removal to avoid losing or mixing them up.",
+            "efficiency_tip": "Designate a specific spot for removed pins to prevent mistakes."
+        }
+    },
+    {
+        "step_number": 45,
+        "timestamp": "269.84-273.44",
+        "action": "And there's the lower slide pin you want to remove these because we're going to use them later",
+        "context": "And now see if we get this lower one out  And there's the lower slide pin you want to remove these because we're going to use them later  Next I'm going to remove the pads the front and the back they just come right out",
+        "frame": "frames/brake_pro_frame_134.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Removing slide pins and pads requires moderate force, potential for accidental pinch or pinching.",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Be careful not to pinch yourself while removing slide pins and pads. Keep fingers away from moving parts.",
+            "efficiency_tip": "Use a wrench or pliers to loosen the slide pins if they're stubborn, rather than applying excessive force by hand."
+        }
+    },
+    {
+        "step_number": 46,
+        "timestamp": "274.08-278.32",
+        "action": "Next I'm going to remove the pads the front and the back they just come right out",
+        "context": "And there's the lower slide pin you want to remove these because we're going to use them later  Next I'm going to remove the pads the front and the back they just come right out  And these retainer clips that are also in there",
+        "frame": "frames/brake_pro_frame_137.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Removing parts with moderate force, potential for accidental release",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Be careful not to damage nearby components; keep hands and tools away from sharp edges",
+            "efficiency_tip": "Use a gentle prying motion instead of excessive force"
+        }
+    },
+    {
+        "step_number": 47,
+        "timestamp": "280.24-282.56",
+        "action": "And these retainer clips that are also in there",
+        "context": "Next I'm going to remove the pads the front and the back they just come right out  And these retainer clips that are also in there  Top one",
+        "frame": "frames/brake_pro_frame_140.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Removing retaining clips and pads can lead to tools getting stuck or falling, causing injury.",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Use a flathead screwdriver or wrench to avoid applying too much force. Keep fingers away from sharp edges.",
+            "efficiency_tip": "Remove the clips and pads in small sections to maintain control."
+        }
+    },
+    {
+        "step_number": 48,
+        "timestamp": "288.96-290.24",
+        "action": "And the bottom one",
+        "context": "Top one  And the bottom one  This next step is why I gave you that tip of turning your wheel out towards you because you have to get to this bolts",
+        "frame": "frames/brake_pro_frame_144.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "reaching for and manipulating retainer clips in a confined space",
+            "ppe": [
+                "gloves",
+                "vision protection"
+            ],
+            "warning": "watch your fingers and hands to avoid injury",
+            "efficiency_tip": "use a wrench or pliers to grip the clips if possible"
+        }
+    },
+    {
+        "step_number": 49,
+        "timestamp": "290.24-294.88",
+        "action": "This next step is why I gave you that tip of turning your wheel out towards you because you have to get to this bolts",
+        "context": "And the bottom one  This next step is why I gave you that tip of turning your wheel out towards you because you have to get to this bolts  And this bolts because this is what's holding this carrier on",
+        "frame": "frames/brake_pro_frame_145.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "Lifting heavy components and working under a suspended load can cause injury or equipment damage.",
+            "ppe": [
+                "Safety glasses",
+                "Steel-toed boots"
+            ],
+            "warning": "Ensure proper lifting techniques and maintain three-point contact. Make sure the carrier is properly secured before proceeding.",
+            "efficiency_tip": "Consider enlisting a second person to help with lifting and securing the load for added stability."
+        }
+    },
+    {
+        "step_number": 50,
+        "timestamp": "295.60-298.48",
+        "action": "And this bolts because this is what's holding this carrier on",
+        "context": "This next step is why I gave you that tip of turning your wheel out towards you because you have to get to this bolts  And this bolts because this is what's holding this carrier on  And in order to get the rotor off we have to take the carrier off now these bolts are torn down pretty tight",
+        "frame": "frames/brake_pro_frame_147.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "tightly secured bolts requiring moderate force for removal",
+            "ppe": [
+                "gloves",
+                "wrench"
+            ],
+            "warning": "Use wrench with secure grip and avoid applying excessive force to prevent injury.",
+            "efficiency_tip": "Consider using a breaker bar or extension handle for added leverage."
+        }
+    },
+    {
+        "step_number": 51,
+        "timestamp": "299.04-304.32",
+        "action": "And in order to get the rotor off we have to take the carrier off now these bolts are torn down pretty tight",
+        "context": "And this bolts because this is what's holding this carrier on  And in order to get the rotor off we have to take the carrier off now these bolts are torn down pretty tight  So you're going to need either a breaker bar or a longer ratchet like this",
+        "frame": "frames/brake_pro_frame_149.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "tightly torqued bolts require excessive force and may cause injury",
+            "ppe": [
+                "breaker bar",
+                "longer ratchet"
+            ],
+            "warning": "use proper tools to avoid strain and injury",
+            "efficiency_tip": "consider using a breaker bar or long ratchet to reduce fatigue"
+        }
+    },
+    {
+        "step_number": 52,
+        "timestamp": "304.32-307.28",
+        "action": "So you're going to need either a breaker bar or a longer ratchet like this",
+        "context": "And in order to get the rotor off we have to take the carrier off now these bolts are torn down pretty tight  So you're going to need either a breaker bar or a longer ratchet like this  Let's get in and take these off",
+        "frame": "frames/brake_pro_frame_152.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "tight bolts require moderate force and potential tool failure",
+            "ppe": [
+                "breaker bar",
+                "longer ratchet"
+            ],
+            "warning": "Ensure proper fitting of tools to avoid damage or injury.",
+            "efficiency_tip": "Use a breaker bar for added torque, or consider using an impact wrench for faster results."
+        }
+    },
+    {
+        "step_number": 53,
+        "timestamp": "313.52-315.04",
+        "action": "There we go",
+        "context": "Let's get in and take these off  There we go  We got the top one loosened",
+        "frame": "frames/brake_pro_frame_156.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required, potential for tool failure",
+            "ppe": [
+                "work gloves"
+            ],
+            "warning": "use a breaker bar or longer ratchet to avoid over-tightening",
+            "efficiency_tip": "keep the ratchet parallel to the bolt head to maintain control"
+        }
+    },
+    {
+        "step_number": 54,
+        "timestamp": "316.00-318.00",
+        "action": "We got the top one loosened",
+        "context": "There we go  We got the top one loosened  See we get this bottom one",
+        "frame": "frames/brake_pro_frame_158.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "using moderate force to loosen a part",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "ensure proper grip and control to avoid injury",
+            "efficiency_tip": "use a wrench or socket instead of relying on manual force"
+        }
+    },
+    {
+        "step_number": 55,
+        "timestamp": "318.00-320.00",
+        "action": "See we get this bottom one",
+        "context": "We got the top one loosened  See we get this bottom one  It's budget there we go",
+        "frame": "frames/brake_pro_frame_159.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "Injury risk from applying moderate force to remove stubborn parts",
+            "ppe": [
+                "gloves",
+                "eye protection"
+            ],
+            "warning": "Use proper technique and controlled force to avoid injury or damage",
+            "efficiency_tip": "Apply lubricant if necessary, and use a combination of gentle prying and careful pulling"
+        }
+    },
+    {
+        "step_number": 56,
+        "timestamp": "329.12-331.44",
+        "action": "So it's going to take a little oomph to get these out",
+        "context": "Again these are torn down usually 85 90 foot-pound torque  So it's going to take a little oomph to get these out  Now you just want to remove these and as you see",
+        "frame": "frames/brake_pro_frame_164.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required to remove components",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "be careful not to damage surrounding areas",
+            "efficiency_tip": "use a pry bar or similar tool for easier removal"
+        }
+    },
+    {
+        "step_number": 57,
+        "timestamp": "332.16-334.16",
+        "action": "Now you just want to remove these and as you see",
+        "context": "So it's going to take a little oomph to get these out  Now you just want to remove these and as you see  That whole carrier starts to move with it as well",
+        "frame": "frames/brake_pro_frame_166.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required to remove parts, risk of injury if not controlled",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Use proper leverage and control when applying force",
+            "efficiency_tip": "Work in small sections to maintain control and reduce fatigue"
+        }
+    },
+    {
+        "step_number": 58,
+        "timestamp": "334.88-336.72",
+        "action": "That whole carrier starts to move with it as well",
+        "context": "Now you just want to remove these and as you see  That whole carrier starts to move with it as well  And now the carrier",
+        "frame": "frames/brake_pro_frame_167.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "Lifting heavy carrier without proper support",
+            "ppe": [
+                "hard hat",
+                "lifting gloves"
+            ],
+            "warning": "Ensure stable footing and use lifting aids if necessary",
+            "efficiency_tip": "Use a team lift or mechanical lift assist when possible"
+        }
+    },
+    {
+        "step_number": 59,
+        "timestamp": "344.32-345.76",
+        "action": "Slide right off",
+        "context": "And now the carrier  Slide right off  Let's quickly recap what we have here so you don't throw away parts that you're going to need later",
+        "frame": "frames/brake_pro_frame_172.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required, potential for tool or part displacement",
+            "ppe": [
+                "Gloves"
+            ],
+            "warning": "Keep hands and tools away from moving parts, secure any loose items",
+            "efficiency_tip": "Use a soft-jawed grip to prevent scratching surfaces"
+        }
+    },
+    {
+        "step_number": 60,
+        "timestamp": "345.76-349.84",
+        "action": "Let's quickly recap what we have here so you don't throw away parts that you're going to need later",
+        "context": "Slide right off  Let's quickly recap what we have here so you don't throw away parts that you're going to need later  Here's the carrier obviously we're going to need this",
+        "frame": "frames/brake_pro_frame_172.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "recapping and handling carrier without heavy lifting or tools",
+            "ppe": [],
+            "warning": "Be mindful of parts falling off during re-assembly",
+            "efficiency_tip": "Keep components organized to avoid misplacement"
+        }
+    },
+    {
+        "step_number": 61,
+        "timestamp": "350.00-352.48",
+        "action": "Here's the carrier obviously we're going to need this",
+        "context": "Let's quickly recap what we have here so you don't throw away parts that you're going to need later  Here's the carrier obviously we're going to need this  We're going to clean this up because it is filthy we're keeping that",
+        "frame": "frames/brake_pro_frame_175.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "minimal risk of injury or damage",
+            "ppe": [],
+            "warning": "be mindful of slippery or dirty surfaces to prevent slips and falls",
+            "efficiency_tip": "clean as you go to avoid re-work and maintain a tidy workspace"
+        }
+    },
+    {
+        "step_number": 62,
+        "timestamp": "352.48-356.08",
+        "action": "We're going to clean this up because it is filthy we're keeping that",
+        "context": "Here's the carrier obviously we're going to need this  We're going to clean this up because it is filthy we're keeping that  These are the bolts that slid into the carrier that hold it onto the knuckle",
+        "frame": "frames/brake_pro_frame_176.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required for cleaning and potential exposure to sharp edges",
+            "ppe": [
+                "gloves",
+                " safety glasses"
+            ],
+            "warning": "Be mindful of slippery surfaces and avoid using excessive force when cleaning",
+            "efficiency_tip": "Use a soft-bristled brush or cloth to minimize scratches"
+        }
+    },
+    {
+        "step_number": 63,
+        "timestamp": "356.08-360.80",
+        "action": "These are the bolts that slid into the carrier that hold it onto the knuckle",
+        "context": "We're going to clean this up because it is filthy we're keeping that  These are the bolts that slid into the carrier that hold it onto the knuckle  These were keeping and cleaning",
+        "frame": "frames/brake_pro_frame_178.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required for bolt removal",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "be mindful of loose bolts falling off, use a torque wrench if possible",
+            "efficiency_tip": "clean as you go to avoid spreading dirt and grime"
+        }
+    },
+    {
+        "step_number": 64,
+        "timestamp": "361.04-362.64",
+        "action": "These were keeping and cleaning",
+        "context": "These are the bolts that slid into the carrier that hold it onto the knuckle  These were keeping and cleaning  Here's your slide pins remember we took those out earlier we have to clean those",
+        "frame": "frames/brake_pro_frame_180.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required for cleaning, potential for slipping or dropping parts.",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Use a soft-bristled brush to clean and avoid scratching the carrier.",
+            "efficiency_tip": "Organize tools and parts before starting to minimize searching time."
+        }
+    },
+    {
+        "step_number": 65,
+        "timestamp": "362.64-366.72",
+        "action": "Here's your slide pins remember we took those out earlier we have to clean those",
+        "context": "These were keeping and cleaning  Here's your slide pins remember we took those out earlier we have to clean those  And keep those as well here's your brake pads",
+        "frame": "frames/brake_pro_frame_181.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Working with tools and equipment requires moderate force and control.",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Keep hands and face clear of moving parts. Ensure brake pads are properly seated before proceeding.",
+            "efficiency_tip": "Clean the slide pins and brake pads simultaneously to reduce downtime."
+        }
+    },
+    {
+        "step_number": 66,
+        "timestamp": "367.04-369.84",
+        "action": "And keep those as well here's your brake pads",
+        "context": "Here's your slide pins remember we took those out earlier we have to clean those  And keep those as well here's your brake pads  Obviously we don't need these anymore they can go on the trash",
+        "frame": "frames/brake_pro_frame_183.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Handling sharp edges and potential contamination risk",
+            "ppe": [
+                "gloves",
+                "eye protection"
+            ],
+            "warning": "Handle slide pins with care to avoid cuts or scratches. Dispose of used brake pads properly.",
+            "efficiency_tip": "Use a tray or container to collect slide pins for easy cleaning and organization."
+        }
+    },
+    {
+        "step_number": 67,
+        "timestamp": "369.84-373.28",
+        "action": "Obviously we don't need these anymore they can go on the trash",
+        "context": "And keep those as well here's your brake pads  Obviously we don't need these anymore they can go on the trash  And here's the little clips that these go into those are trash as well we don't need those",
+        "frame": "frames/brake_pro_frame_184.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Minimal risk, handling old parts, no heavy lifting or sharp edges",
+            "ppe": [],
+            "warning": "Ensure brake pads are securely stored to avoid any tripping hazards",
+            "efficiency_tip": "Designate a specific area for storing removed parts and keep the workspace organized"
+        }
+    },
+    {
+        "step_number": 68,
+        "timestamp": "379.20-380.48",
+        "action": "Keep no keep",
+        "context": "And here's the little clips that these go into those are trash as well we don't need those  Keep no keep  Time to take the rotor off easier said than done especially with some vehicles that have this screw right here",
+        "frame": "frames/brake_pro_frame_189.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "lifting and removing a heavy rotor",
+            "ppe": [
+                "lifting equipment",
+                "gloves"
+            ],
+            "warning": "use proper lifting techniques to avoid injury",
+            "efficiency_tip": "consider using a hoist or assistant to reduce strain"
+        }
+    },
+    {
+        "step_number": 69,
+        "timestamp": "381.20-386.08",
+        "action": "Time to take the rotor off easier said than done especially with some vehicles that have this screw right here",
+        "context": "Keep no keep  Time to take the rotor off easier said than done especially with some vehicles that have this screw right here  It's a rotary taining screw",
+        "frame": "frames/brake_pro_frame_190.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "rotary retaining screw may be difficult to loosen, requiring moderate force and potentially injuring hands or fingers",
+            "ppe": [
+                "gloves",
+                "torque wrench"
+            ],
+            "warning": "Use a torque wrench to ensure correct tightening, avoid sudden or excessive force when loosening the screw.",
+            "efficiency_tip": "Apply penetrating oil to the screw before attempting to loosen it, and use a breaker bar for added leverage if necessary."
+        }
+    },
+    {
+        "step_number": 70,
+        "timestamp": "386.08-387.60",
+        "action": "It's a rotary taining screw",
+        "context": "Time to take the rotor off easier said than done especially with some vehicles that have this screw right here  It's a rotary taining screw  And it holds the rotor in the place",
+        "frame": "frames/brake_pro_frame_193.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "lifting and handling heavy rotor with potential for injury",
+            "ppe": [
+                "gloves",
+                "back support"
+            ],
+            "warning": "be cautious when lifting, use proper technique to avoid strain or injury",
+            "efficiency_tip": "use a rotor puller tool for easier removal"
+        }
+    },
+    {
+        "step_number": 71,
+        "timestamp": "388.00-389.68",
+        "action": "And it holds the rotor in the place",
+        "context": "It's a rotary taining screw  And it holds the rotor in the place  Painting the butt air pain in the butt looks like a Phillips head",
+        "frame": "frames/brake_pro_frame_194.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "rotary torque can cause injury if not controlled",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Ensure proper torque setting and avoid over-tightening",
+            "efficiency_tip": "Use a torque wrench for precision control"
+        }
+    },
+    {
+        "step_number": 72,
+        "timestamp": "389.68-392.56",
+        "action": "Painting the butt air pain in the butt looks like a Phillips head",
+        "context": "And it holds the rotor in the place  Painting the butt air pain in the butt looks like a Phillips head  And you could put one in there if you had a Phillips head three on this one I believe",
+        "frame": "frames/brake_pro_frame_194.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required for insertion and potential torque",
+            "ppe": [
+                "Safety glasses"
+            ],
+            "warning": "Be cautious not to apply excessive force or twist, which may damage the rotor or surrounding components",
+            "efficiency_tip": "Use a steady and controlled motion to insert the screwdriver"
+        }
+    },
+    {
+        "step_number": 73,
+        "timestamp": "420.88-425.84",
+        "action": "Top on we're going to insert a pH 3 Phillips head into it now. It's all set",
+        "context": "So we're going to put our  Top on we're going to insert a pH 3 Phillips head into it now. It's all set  We're going to insert it into the rotor screw here",
+        "frame": "frames/brake_pro_frame_210.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "torque and moderate force required for screwing",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "be mindful of rotor screw's direction and torque to avoid damage",
+            "efficiency_tip": "use a torque wrench to ensure accurate torque"
+        }
+    },
+    {
+        "step_number": 74,
+        "timestamp": "426.24-429.52",
+        "action": "We're going to insert it into the rotor screw here",
+        "context": "Top on we're going to insert a pH 3 Phillips head into it now. It's all set  We're going to insert it into the rotor screw here  And as we're pushing in and we're",
+        "frame": "frames/brake_pro_frame_213.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required for insertion, risk of injury from accidental push or slipping",
+            "ppe": [
+                "Safety glasses",
+                "Wrist strap"
+            ],
+            "warning": "Make sure to align the screw properly before inserting the pH 3 Phillips head to avoid damaging the rotor",
+            "efficiency_tip": "Use a gentle and controlled motion when inserting the screw to avoid applying excessive force"
+        }
+    },
+    {
+        "step_number": 75,
+        "timestamp": "430.32-432.64",
+        "action": "And as we're pushing in and we're",
+        "context": "We're going to insert it into the rotor screw here  And as we're pushing in and we're  Turning it to the left not a lot. We're just turning to the left. Give us a pressure",
+        "frame": "frames/brake_pro_frame_215.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required for insertion",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "apply gentle and controlled pressure to avoid damaging the screw or surrounding components",
+            "efficiency_tip": "use a torque wrench if available to ensure proper tightening"
+        }
+    },
+    {
+        "step_number": 76,
+        "timestamp": "433.68-436.56",
+        "action": "Turning it to the left not a lot. We're just turning to the left. Give us a pressure",
+        "context": "And as we're pushing in and we're  Turning it to the left not a lot. We're just turning to the left. Give us a pressure  We're going to hit the back side of this and it's going to automatically spin and come off for us",
+        "frame": "frames/brake_pro_frame_216.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Minimal physical effort required, no heavy lifting or force involved",
+            "ppe": [],
+            "warning": "Make sure to keep your body positioned at a comfortable distance from any potential hazards",
+            "efficiency_tip": "Maintain consistent pressure and smooth motion for efficient turning"
+        }
+    },
+    {
+        "step_number": 77,
+        "timestamp": "448.56-452.00",
+        "action": "There you go",
+        "context": "Here we go  There you go  Only takes a couple hits now the rotor retaining clip screw",
+        "frame": "frames/brake_pro_frame_224.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Minimal risk, no heavy tools or high forces involved.",
+            "ppe": [],
+            "warning": "Be mindful of your surroundings to avoid accidental tool misplacement.",
+            "efficiency_tip": "Use a screwdriver with good grip and leverage to reduce the number of hits required."
+        }
+    },
+    {
+        "step_number": 78,
+        "timestamp": "453.04-456.16",
+        "action": "Only takes a couple hits now the rotor retaining clip screw",
+        "context": "There you go  Only takes a couple hits now the rotor retaining clip screw  Is out you want to save that yeah, it's up to you",
+        "frame": "frames/brake_pro_frame_226.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Minimal risk, just using hand tools",
+            "PPE": [
+                "Safety glasses"
+            ],
+            "warning": "Be mindful of small parts and clean workspace",
+            "efficiency_tip": "Use a magnetic screwdriver to pick up screws"
+        }
+    },
+    {
+        "step_number": 79,
+        "timestamp": "457.44-460.00",
+        "action": "Is out you want to save that yeah, it's up to you",
+        "context": "Only takes a couple hits now the rotor retaining clip screw  Is out you want to save that yeah, it's up to you  At this point we just want to pull the rotor off",
+        "frame": "frames/brake_pro_frame_228.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Minimal physical force required.",
+            "ppe": [],
+            "warning": "Be mindful of any remaining clips or debris that may interfere with rotor removal.",
+            "efficiency_tip": "Gently rock the rotor back and forth to dislodge it from its mounting."
+        }
+    },
+    {
+        "step_number": 80,
+        "timestamp": "460.80-463.52",
+        "action": "At this point we just want to pull the rotor off",
+        "context": "Is out you want to save that yeah, it's up to you  At this point we just want to pull the rotor off  Before I show you guys how to reinstall the new brakes. I want to take in grats",
+        "frame": "frames/brake_pro_frame_230.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "lifting and removing heavy components (rotor)",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Use proper lifting techniques to avoid straining your back, and ensure a stable work surface.",
+            "efficiency_tip": "Consider enlisting a second person to help lift the rotor, or using a lift assist tool for added safety."
+        }
+    },
+    {
+        "step_number": 81,
+        "timestamp": "465.04-468.24",
+        "action": "Before I show you guys how to reinstall the new brakes. I want to take in grats",
+        "context": "At this point we just want to pull the rotor off  Before I show you guys how to reinstall the new brakes. I want to take in grats  You got the old ones off. It wasn't that bad right?",
+        "frame": "frames/brake_pro_frame_232.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required to remove rotor",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "be careful not to damage surrounding components",
+            "efficiency_tip": "use a breaker bar for extra leverage"
+        }
+    },
+    {
+        "step_number": 82,
+        "timestamp": "468.32-470.08",
+        "action": "You got the old ones off. It wasn't that bad right?",
+        "context": "Before I show you guys how to reinstall the new brakes. I want to take in grats  You got the old ones off. It wasn't that bad right?  All right now there are some steps along the way during reinstall that you got to focus on",
+        "frame": "frames/brake_pro_frame_234.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "minimal physical effort involved, only handling a metal bracket",
+            "PPE": [
+                "Gloves"
+            ],
+            "warning": "Be mindful not to scratch or damage surrounding components",
+            "efficiency_tip": "Take your time and ensure the bracket is securely placed"
+        }
+    },
+    {
+        "step_number": 83,
+        "timestamp": "481.12-484.00",
+        "action": "I'm going to take this bracket that we took off. I'm just going to put it here",
+        "context": "Let's get the new ones on  I'm going to take this bracket that we took off. I'm just going to put it here  So we'll take some brake clean",
+        "frame": "frames/brake_pro_frame_240.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required for handling and placing the bracket",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Be mindful of any sharp edges or points on the bracket, handle with care",
+            "efficiency_tip": "Use a lifting aid or have someone assist to reduce strain"
+        }
+    },
+    {
+        "step_number": 84,
+        "timestamp": "484.56-486.40",
+        "action": "So we'll take some brake clean",
+        "context": "I'm going to take this bracket that we took off. I'm just going to put it here  So we'll take some brake clean  We're going to clean it because it is filthy",
+        "frame": "frames/brake_pro_frame_242.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Minimal risk, no heavy lifting or hazardous materials involved",
+            "ppe": [
+                "Gloves"
+            ],
+            "warning": "Be mindful of slippery surfaces and tripping hazards",
+            "efficiency_tip": "Use a soft-bristled brush to clean the bracket effectively"
+        }
+    },
+    {
+        "step_number": 85,
+        "timestamp": "486.40-488.16",
+        "action": "We're going to clean it because it is filthy",
+        "context": "So we'll take some brake clean  We're going to clean it because it is filthy  And we don't want to reinstall it",
+        "frame": "frames/brake_pro_frame_243.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "cleaning chemicals can be hazardous if not handled properly",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "always follow safety data sheet instructions and use in a well-ventilated area",
+            "efficiency_tip": "use a soft-bristled brush to remove large debris before using cleaning chemicals"
+        }
+    },
+    {
+        "step_number": 86,
+        "timestamp": "490.24-492.24",
+        "action": "And we don't want to reinstall it",
+        "context": "We're going to clean it because it is filthy  And we don't want to reinstall it  That way",
+        "frame": "frames/brake_pro_frame_245.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required for cleaning",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "avoid using harsh chemicals or excessive water pressure",
+            "efficiency_tip": "use compressed air to loosen debris before cleaning"
+        }
+    },
+    {
+        "step_number": 87,
+        "timestamp": "493.44-494.64",
+        "action": "That way",
+        "context": "And we don't want to reinstall it  That way  And we'll take a wire brush to it and just try to get off some of this",
+        "frame": "frames/brake_pro_frame_246.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required, surface rust may indicate weakness in material",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Apply even pressure, avoid applying excessive force that can cause breakage",
+            "efficiency_tip": "Use a lifting aid or buddy to assist with installation"
+        }
+    },
+    {
+        "step_number": 88,
+        "timestamp": "502.72-504.88",
+        "action": "Surface rust is on it",
+        "context": "And we'll take a wire brush to it and just try to get off some of this  Surface rust is on it  After that we're going to take our brand new shiny rotor",
+        "frame": "frames/brake_pro_frame_251.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "surface rust can hide underlying damage or sharp edges",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "be cautious when handling rusty parts to avoid cuts or abrasions",
+            "efficiency_tip": "wear gloves and inspect the rotor carefully before handling"
+        }
+    },
+    {
+        "step_number": 89,
+        "timestamp": "507.44-510.00",
+        "action": "After that we're going to take our brand new shiny rotor",
+        "context": "Surface rust is on it  After that we're going to take our brand new shiny rotor  And put that on first we're just going backwards",
+        "frame": "frames/brake_pro_frame_253.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required for disassembly",
+            "ppe": [
+                "gloves",
+                " safety glasses"
+            ],
+            "warning": "Be careful not to damage surrounding components",
+            "efficiency_tip": "Use a suitable tool and work in reverse to avoid applying excessive force"
+        }
+    },
+    {
+        "step_number": 90,
+        "timestamp": "510.80-513.44",
+        "action": "And put that on first we're just going backwards",
+        "context": "After that we're going to take our brand new shiny rotor  And put that on first we're just going backwards  In the steps",
+        "frame": "frames/brake_pro_frame_255.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "minimal risk, no heavy lifting or high forces involved",
+            "ppe": [],
+            "warning": "be mindful of your workspace and avoid tripping hazards",
+            "efficiency_tip": "use a straight path for the rotor installation to reduce fatigue"
+        }
+    },
+    {
+        "step_number": 91,
+        "timestamp": "514.40-515.92",
+        "action": "In the steps",
+        "context": "And put that on first we're just going backwards  In the steps  Let's install that",
+        "frame": "frames/brake_pro_frame_257.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Minimal risk as no heavy lifting or hazardous materials involved.",
+            "ppe": [],
+            "warning": "Verify correct installation to prevent damage or malfunction.",
+            "efficiency_tip": "Double-check instructions to avoid unnecessary rework."
+        }
+    },
+    {
+        "step_number": 92,
+        "timestamp": "516.08-518.08",
+        "action": "Let's install that",
+        "context": "In the steps  Let's install that  And we're definitely going to take some brake clean to this as well",
+        "frame": "frames/brake_pro_frame_258.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "exposure to chemicals (brake clean)",
+            "ppe": [
+                "gloves",
+                "safety goggles"
+            ],
+            "warning": "work in a well-ventilated area, avoid skin contact and inhalation",
+            "efficiency_tip": "use a brush applicator for controlled application"
+        }
+    },
+    {
+        "step_number": 93,
+        "timestamp": "518.88-521.28",
+        "action": "And we're definitely going to take some brake clean to this as well",
+        "context": "Let's install that  And we're definitely going to take some brake clean to this as well  Because they pack these with oil",
+        "frame": "frames/brake_pro_frame_259.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Working with brake fluid and oils",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Avoid skin contact and inhalation of vapors",
+            "efficiency_tip": "Wipe down surfaces before cleaning to minimize residue"
+        }
+    },
+    {
+        "step_number": 94,
+        "timestamp": "524.40-526.08",
+        "action": "Because they pack these with oil",
+        "context": "And we're definitely going to take some brake clean to this as well  Because they pack these with oil  And you want to make sure",
+        "frame": "frames/brake_pro_frame_262.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "using tools and chemicals that can cause skin irritation or chemical exposure",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "work in a well-ventilated area, avoid skin contact with brake clean",
+            "efficiency_tip": "apply brake clean to a small area first to test for any adverse reactions"
+        }
+    },
+    {
+        "step_number": 95,
+        "timestamp": "527.52-529.52",
+        "action": "And you want to make sure",
+        "context": "Because they pack these with oil  And you want to make sure  That it's nice and clean",
+        "frame": "frames/brake_pro_frame_263.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Handling greased parts minimizes risk of skin irritation or contamination.",
+            "ppe": [
+                "Gloves"
+            ],
+            "warning": "Wipe hands and tools clean after handling greased parts.",
+            "efficiency_tip": "Use lint-free cloths to minimize residue transfer."
+        }
+    },
+    {
+        "step_number": 96,
+        "timestamp": "529.60-531.52",
+        "action": "That it's nice and clean",
+        "context": "And you want to make sure  That it's nice and clean  And don't forget to hit the back side of the rotor as well",
+        "frame": "frames/brake_pro_frame_264.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required for cleaning, potential tool slipping",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Use gentle pressure and avoid sharp edges",
+            "efficiency_tip": "Clean in sections to maintain good visibility"
+        }
+    },
+    {
+        "step_number": 97,
+        "timestamp": "531.52-536.08",
+        "action": "And don't forget to hit the back side of the rotor as well",
+        "context": "That it's nice and clean  And don't forget to hit the back side of the rotor as well  Now it's time to take our bracket and we're going to reinstall it over the rotor",
+        "frame": "frames/brake_pro_frame_265.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "no significant hazards identified",
+            "ppe": [],
+            "warning": "ensure proper torque specification for reinstallation",
+            "efficiency_tip": "use a torque wrench to avoid over-tightening"
+        }
+    },
+    {
+        "step_number": 98,
+        "timestamp": "541.84-545.44",
+        "action": "Now it's time to take our bracket and we're going to reinstall it over the rotor",
+        "context": "And don't forget to hit the back side of the rotor as well  Now it's time to take our bracket and we're going to reinstall it over the rotor  We're not going to torque these two bolts down the spec just yet",
+        "frame": "frames/brake_pro_frame_270.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required for reinstallation",
+            "ppe": [
+                "gloves",
+                "eye protection"
+            ],
+            "warning": "avoid over-tightening to prevent damage",
+            "efficiency_tip": "use a torque wrench to ensure accurate tightening"
+        }
+    },
+    {
+        "step_number": 99,
+        "timestamp": "560.16-566.56",
+        "action": "We're not going to torque these two bolts down the spec just yet",
+        "context": "Now it's time to take our bracket and we're going to reinstall it over the rotor  We're not going to torque these two bolts down the spec just yet  But we are going to tighten them. I think in this application they're 85 or 90 foot pounds",
+        "frame": "frames/brake_pro_frame_280.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required for tightening bolts",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Be careful not to overtighten, as this can damage surrounding components",
+            "efficiency_tip": "Use a torque wrench if possible to ensure correct tightness"
+        }
+    },
+    {
+        "step_number": 100,
+        "timestamp": "566.56-572.00",
+        "action": "But we are going to tighten them. I think in this application they're 85 or 90 foot pounds",
+        "context": "We're not going to torque these two bolts down the spec just yet  But we are going to tighten them. I think in this application they're 85 or 90 foot pounds  Right now I just want to get them tightened up",
+        "frame": "frames/brake_pro_frame_283.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Tightening bolts requires moderate force and torque",
+            "ppe": [
+                "Wrench gloves"
+            ],
+            "warning": "Avoid overtightening, use a torque wrench if possible",
+            "efficiency_tip": "Use a ratchet and socket to reduce fatigue"
+        }
+    },
+    {
+        "step_number": 101,
+        "timestamp": "572.64-574.40",
+        "action": "Right now I just want to get them tightened up",
+        "context": "But we are going to tighten them. I think in this application they're 85 or 90 foot pounds  Right now I just want to get them tightened up  Come on now",
+        "frame": "frames/brake_pro_frame_286.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required for torqueing, potential tool kickback",
+            "PPE": [
+                "Torque wrench with proper grip",
+                "Gloves"
+            ],
+            "warning": "Use proper technique and maintain control during tightening process",
+            "efficiency_tip": "Pre-torque the bolt head to reduce overall effort"
+        }
+    },
+    {
+        "step_number": 102,
+        "timestamp": "576.64-578.64",
+        "action": "Come on now",
+        "context": "Right now I just want to get them tightened up  Come on now  There we go",
+        "frame": "frames/brake_pro_frame_288.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required for tightening",
+            "ppe": [
+                "Wrenching gloves"
+            ],
+            "warning": "Avoid over-tightening, use correct torque",
+            "efficiency_tip": "Use a ratchet and socket to speed up process"
+        }
+    },
+    {
+        "step_number": 103,
+        "timestamp": "578.96-580.00",
+        "action": "There we go",
+        "context": "Come on now  There we go  You're going to get some new clips with your brake pads and you want to install these",
+        "frame": "frames/brake_pro_frame_289.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required for installation",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Use proper grip to avoid straining your hands.",
+            "efficiency_tip": "Use a clip installer tool if available."
+        }
+    },
+    {
+        "step_number": 104,
+        "timestamp": "580.00-584.72",
+        "action": "You're going to get some new clips with your brake pads and you want to install these",
+        "context": "There we go  You're going to get some new clips with your brake pads and you want to install these  And they're easy and if you're unsure of the orientation",
+        "frame": "frames/brake_pro_frame_290.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Minimal risk as it involves basic installation of brake pad clips.",
+            "ppe": [],
+            "warning": "Double-check clip orientation to ensure proper installation.",
+            "efficiency_tip": "Use a clip-installing tool for faster and more accurate installation."
+        }
+    },
+    {
+        "step_number": 105,
+        "timestamp": "584.88-587.60",
+        "action": "And they're easy and if you're unsure of the orientation",
+        "context": "You're going to get some new clips with your brake pads and you want to install these  And they're easy and if you're unsure of the orientation  Or how it goes my suggestion would be that you take some pictures",
+        "frame": "frames/brake_pro_frame_292.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Simple installation process with minimal risk.",
+            "ppe": [
+                "Basic hand protection (gloves)"
+            ],
+            "warning": "Double-check clip orientation before installation to avoid mistakes.",
+            "efficiency_tip": "Use a magnet to align the clips and make installation faster."
+        }
+    },
+    {
+        "step_number": 106,
+        "timestamp": "598.72-602.16",
+        "action": "When you're pointing them back on i say that with everything that i do if i'm unsure",
+        "context": "So that you know what it looks like  When you're pointing them back on i say that with everything that i do if i'm unsure  I'll snap a few photos of it take a quick video of it that way when i go to reinstall",
+        "frame": "frames/brake_pro_frame_299.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Uncertainty about orientation may lead to misalignment or improper reinstallation.",
+            "ppe": [
+                "camera"
+            ],
+            "warning": "Double-check your work before proceeding and consider documenting each step for future reference.",
+            "efficiency_tip": "Take clear photos and videos of each step to avoid mistakes and save time."
+        }
+    },
+    {
+        "step_number": 107,
+        "timestamp": "602.16-606.72",
+        "action": "I'll snap a few photos of it take a quick video of it that way when i go to reinstall",
+        "context": "When you're pointing them back on i say that with everything that i do if i'm unsure  I'll snap a few photos of it take a quick video of it that way when i go to reinstall  I'm certain of which direction things go",
+        "frame": "frames/brake_pro_frame_301.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Uncertainty about reinstallation directions can lead to incorrect assembly and potential damage",
+            "PPE": [
+                "Camera"
+            ],
+            "warning": "Verify correct installation before proceeding",
+            "efficiency_tip": "Document process for future reference"
+        }
+    },
+    {
+        "step_number": 108,
+        "timestamp": "607.44-609.68",
+        "action": "I'm certain of which direction things go",
+        "context": "I'll snap a few photos of it take a quick video of it that way when i go to reinstall  I'm certain of which direction things go  We're at the point now where we're ready to install our pads now",
+        "frame": "frames/brake_pro_frame_303.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Tools and moderate force required for installation.",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Ensure correct alignment before tightening to avoid damage or misalignment.",
+            "efficiency_tip": "Consider a torque wrench for precise tightening."
+        }
+    },
+    {
+        "step_number": 109,
+        "timestamp": "609.68-612.80",
+        "action": "We're at the point now where we're ready to install our pads now",
+        "context": "I'm certain of which direction things go  We're at the point now where we're ready to install our pads now  There is an orientation to this make sure that before you take the old pads off",
+        "frame": "frames/brake_pro_frame_304.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required for pad removal",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Ensure proper orientation to avoid damage or misalignment",
+            "efficiency_tip": "Consider using a puller tool for added leverage and control"
+        }
+    },
+    {
+        "step_number": 110,
+        "timestamp": "612.88-617.44",
+        "action": "There is an orientation to this make sure that before you take the old pads off",
+        "context": "We're at the point now where we're ready to install our pads now  There is an orientation to this make sure that before you take the old pads off  You understand exactly how they go",
+        "frame": "frames/brake_pro_frame_306.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required for pad installation",
+            "ppe": [
+                "Gloves"
+            ],
+            "warning": "Double-check pad orientation to avoid incorrect installation",
+            "efficiency_tip": "Consider using a pad alignment tool for precise placement"
+        }
+    },
+    {
+        "step_number": 111,
+        "timestamp": "617.44-619.20",
+        "action": "You understand exactly how they go",
+        "context": "There is an orientation to this make sure that before you take the old pads off  You understand exactly how they go  This particular",
+        "frame": "frames/brake_pro_frame_308.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "orienting correctly minimizes risk of misassembly or incorrect pad placement",
+            "ppe": [],
+            "warning": "Take your time and double-check pad orientation before removal",
+            "efficiency_tip": "Make a mental note of the correct orientation to speed up the process"
+        }
+    },
+    {
+        "step_number": 112,
+        "timestamp": "619.84-621.36",
+        "action": "This particular",
+        "context": "You understand exactly how they go  This particular  Pad has this clip on it",
+        "frame": "frames/brake_pro_frame_309.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required for clip removal",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "be mindful of finger placement to avoid pinch hazards",
+            "efficiency_tip": "use a steady, controlled motion when removing the clip"
+        }
+    },
+    {
+        "step_number": 113,
+        "timestamp": "621.36-623.36",
+        "action": "Pad has this clip on it",
+        "context": "This particular  Pad has this clip on it  This one does not so if i wasn't paying attention when i was",
+        "frame": "frames/brake_pro_frame_310.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required to remove clip, potential for tool slipping or user error.",
+            "PPE": [
+                "Wrist strap",
+                "Safety glasses"
+            ],
+            "warning": "Ensure proper grip and control when removing clip. Avoid sudden movements.",
+            "efficiency_tip": "Use a gentle prying motion with the tool, rather than applying excessive force."
+        }
+    },
+    {
+        "step_number": 114,
+        "timestamp": "623.36-626.48",
+        "action": "This one does not so if i wasn't paying attention when i was",
+        "context": "Pad has this clip on it  This one does not so if i wasn't paying attention when i was  Disassembling it i wouldn't know what side this pad goes on",
+        "frame": "frames/brake_pro_frame_311.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Potential for mis-assembly or incorrect placement of pad due to similar clips.",
+            "ppe": [
+                "Safety glasses"
+            ],
+            "warning": "Double-check the clip orientation before assembly to avoid errors.",
+            "efficiency_tip": "Take a photo of the correct configuration and store it with the disassembly instructions for future reference."
+        }
+    },
+    {
+        "step_number": 115,
+        "timestamp": "626.96-630.56",
+        "action": "Disassembling it i wouldn't know what side this pad goes on",
+        "context": "This one does not so if i wasn't paying attention when i was  Disassembling it i wouldn't know what side this pad goes on  I know this pad goes inside and this clip is up",
+        "frame": "frames/brake_pro_frame_313.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Losing track of component orientation can lead to incorrect assembly, potentially causing damage or equipment failure.",
+            "ppe": [
+                "Safety glasses",
+                "Gloves"
+            ],
+            "warning": "Double-check part markings and diagrams before proceeding. Verify correct orientation before reassembling.",
+            "efficiency_tip": "Take a moment to study the diagram and note the pad's location before disassembling further."
+        }
+    },
+    {
+        "step_number": 116,
+        "timestamp": "630.80-634.32",
+        "action": "I know this pad goes inside and this clip is up",
+        "context": "Disassembling it i wouldn't know what side this pad goes on  I know this pad goes inside and this clip is up  And this one obviously can only face one direction, but it's the front side",
+        "frame": "frames/brake_pro_frame_315.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Confusion about assembly orientation may lead to incorrect installation or forceful manipulation.",
+            "ppe": [
+                "safety glasses"
+            ],
+            "warning": "Double-check component labels and ensure correct orientation before handling. Avoid applying unnecessary force.",
+            "efficiency_tip": "Take a moment to study the parts layout and label orientation before proceeding."
+        }
+    },
+    {
+        "step_number": 117,
+        "timestamp": "634.88-638.56",
+        "action": "And this one obviously can only face one direction, but it's the front side",
+        "context": "I know this pad goes inside and this clip is up  And this one obviously can only face one direction, but it's the front side  Here's another step that a lot of people miss i'm going to take some brake calip grease",
+        "frame": "frames/brake_pro_frame_317.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "No high-risk activities involved, just applying lubricant.",
+            "ppe": [],
+            "warning": "Make sure to wipe off excess grease and avoid contaminating other components.",
+            "efficiency_tip": "Use a small amount of brake caliper grease to minimize waste."
+        }
+    },
+    {
+        "step_number": 118,
+        "timestamp": "639.44-643.36",
+        "action": "Here's another step that a lot of people miss i'm going to take some brake calip grease",
+        "context": "And this one obviously can only face one direction, but it's the front side  Here's another step that a lot of people miss i'm going to take some brake calip grease  And i'm going to grease the ears",
+        "frame": "frames/brake_pro_frame_319.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Manual handling of heavy tools and potential for fluid spills",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Be mindful of your grip and posture when lifting tools, and ensure a clean workspace to avoid slips and falls.",
+            "efficiency_tip": "Use a tool holder or clamp to secure the caliper, reducing manual handling and increasing control."
+        }
+    },
+    {
+        "step_number": 119,
+        "timestamp": "644.00-646.24",
+        "action": "And i'm going to grease the ears",
+        "context": "Here's another step that a lot of people miss i'm going to take some brake calip grease  And i'm going to grease the ears  These are called the ears of the pads i'm going to put a little grease there",
+        "frame": "frames/brake_pro_frame_322.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Using heavy tools and applying moderate force to reach brake caliper ears",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Apply even pressure and avoid over-tightening to prevent damaging the brake caliper",
+            "efficiency_tip": "Use a long-reach tool to reduce reaching strain"
+        }
+    },
+    {
+        "step_number": 120,
+        "timestamp": "646.32-649.52",
+        "action": "These are called the ears of the pads i'm going to put a little grease there",
+        "context": "And i'm going to grease the ears  These are called the ears of the pads i'm going to put a little grease there  A little bit of grease there same with this one we're going to grease the tips",
+        "frame": "frames/brake_pro_frame_323.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required for greasing, potential for oil spills and skin contact",
+            "ppe": [
+                "gloves",
+                "eye protection"
+            ],
+            "warning": "Apply grease sparingly to avoid excess spillage. Use a rag or brush to contain any drips.",
+            "efficiency_tip": "Use a small amount of grease and apply it evenly to minimize waste and mess"
+        }
+    },
+    {
+        "step_number": 121,
+        "timestamp": "649.52-653.04",
+        "action": "A little bit of grease there same with this one we're going to grease the tips",
+        "context": "These are called the ears of the pads i'm going to put a little grease there  A little bit of grease there same with this one we're going to grease the tips  Of the brake pads before we reinstall them back into the bracket",
+        "frame": "frames/brake_pro_frame_324.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Minimal risk, lubrication process",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Keep work surface clean and free of grease spills",
+            "efficiency_tip": "Use a small amount of grease to avoid excess waste"
+        }
+    },
+    {
+        "step_number": 122,
+        "timestamp": "674.64-677.36",
+        "action": "Correct this is forward i turn it sideways",
+        "context": "Make sure that it's facing the shape of the rotor which it is this would be backwards  Correct this is forward i turn it sideways  And you see the slot here and a slot here",
+        "frame": "frames/brake_pro_frame_337.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "minimal risk from light manual handling and lubrication",
+            "PPE": [],
+            "warning": "wear gloves if needed, avoid slipping hazards",
+            "efficiency_tip": "apply consistent pressure for even coverage"
+        }
+    },
+    {
+        "step_number": 123,
+        "timestamp": "706.88-709.68",
+        "action": "And now we can add some new lubricant to them",
+        "context": "Get those nice and clean  And now we can add some new lubricant to them  Don't be shy with the amount of grease you put on your brake caliper slide pins",
+        "frame": "frames/brake_pro_frame_353.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force and tools used, but proper application of grease requires attention to avoid mess and potential slipping hazards.",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Apply lubricant in a well-ventilated area, away from heat sources. Avoid over-greasing, as excess lubricant can attract dirt and debris.",
+            "efficiency_tip": "Use a clean cloth to wipe off excess lubricant and avoid reapplying unnecessary amounts."
+        }
+    },
+    {
+        "step_number": 124,
+        "timestamp": "710.48-714.08",
+        "action": "Don't be shy with the amount of grease you put on your brake caliper slide pins",
+        "context": "And now we can add some new lubricant to them  Don't be shy with the amount of grease you put on your brake caliper slide pins  You don't want to overdo it for sure",
+        "frame": "frames/brake_pro_frame_355.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Torque and moderate force required, potential for accidental over-application of lubricant.",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Apply lubricant evenly and carefully to avoid excess accumulation. Use a small amount at a time.",
+            "efficiency_tip": "Use a lubricant applicator or cloth to control the amount of grease applied."
+        }
+    },
+    {
+        "step_number": 125,
+        "timestamp": "714.16-715.68",
+        "action": "You don't want to overdo it for sure",
+        "context": "Don't be shy with the amount of grease you put on your brake caliper slide pins  You don't want to overdo it for sure  But you want to make sure you have enough on as well",
+        "frame": "frames/brake_pro_frame_357.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Excess grease can lead to improper installation and reduced brake performance.",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Apply a reasonable amount of grease, avoiding excess. Inspect for proper installation after application.",
+            "efficiency_tip": "Use a consistent application pattern to ensure even coverage."
+        }
+    }
+]

@@ -1,0 +1,2020 @@
+[
+    {
+        "step_number": 1,
+        "timestamp": "6.24-7.24",
+        "action": "into it.",
+        "context": "and we thought we'd use the opportunity to show you how we do a brake job, so let's get  into it.  Alright, so we're going to have Clayton come over, Clayton's going to take these apart,",
+        "frame": "frames/workshop_safetyy_frame_3.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required for cleaning may cause strain or injury",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "lift with knees, not back; take regular breaks to avoid fatigue",
+            "efficiency_tip": "use the right cleaning solution and tools to reduce scrubbing time"
+        }
+    },
+    {
+        "step_number": 2,
+        "timestamp": "14.92-17.68",
+        "action": "we're going to show you how we clean them, we're very particular about the way we do",
+        "context": "Alright, so we're going to have Clayton come over, Clayton's going to take these apart,  we're going to show you how we clean them, we're very particular about the way we do  brakes.",
+        "frame": "frames/workshop_safetyy_frame_7.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required for cleaning and maintenance",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Be careful not to get brake dust or fluids in eyes or skin.",
+            "efficiency_tip": "Use a clean cloth to minimize re-debris."
+        }
+    },
+    {
+        "step_number": 3,
+        "timestamp": "17.68-19.08",
+        "action": "brakes.",
+        "context": "we're going to show you how we clean them, we're very particular about the way we do  brakes.  It doesn't really take that much longer, it takes a couple more minutes but we very, very",
+        "frame": "frames/workshop_safetyy_frame_8.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Handling brake components requires moderate force and potential for tool-related injuries.",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Be mindful of sharp edges and points on brake components. Use a clean work surface to prevent foreign debris from entering the braking system.",
+            "efficiency_tip": "Develop a consistent cleaning process and consider using a bench vise to stabilize parts for faster and safer cleaning."
+        }
+    },
+    {
+        "step_number": 4,
+        "timestamp": "19.08-23.56",
+        "action": "It doesn't really take that much longer, it takes a couple more minutes but we very, very",
+        "context": "brakes.  It doesn't really take that much longer, it takes a couple more minutes but we very, very  rarely have brake comebacks.",
+        "frame": "frames/workshop_safetyy_frame_9.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Minimal risk, rare brake comebacks",
+            "ppe": [],
+            "warning": "Verify brake pads and fluid levels regularly to prevent sudden failures",
+            "efficiency_tip": "Use a torque wrench for consistent tightening"
+        }
+    },
+    {
+        "step_number": 5,
+        "timestamp": "23.56-25.36",
+        "action": "rarely have brake comebacks.",
+        "context": "It doesn't really take that much longer, it takes a couple more minutes but we very, very  rarely have brake comebacks.  We don't have vibrations and we don't have noise complaints.",
+        "frame": "frames/workshop_safetyy_frame_11.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Minimal risk of injury or damage due to rare brake comeback issues.",
+            "ppe": [],
+            "warning": "Verify proper brake pad installation to avoid potential future issues.",
+            "efficiency_tip": "Streamline process by pre-organizing tools and minimizing handling."
+        }
+    },
+    {
+        "step_number": 6,
+        "timestamp": "25.36-28.72",
+        "action": "We don't have vibrations and we don't have noise complaints.",
+        "context": "rarely have brake comebacks.  We don't have vibrations and we don't have noise complaints.  We do use quality products which is a part of it but we're going to kind of go over",
+        "frame": "frames/workshop_safetyy_frame_12.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "No vibrations or noise complaints, reducing risk of injury.",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Be mindful of your body position while lifting to avoid strain.",
+            "efficiency_tip": "Use proper lifting techniques to reduce fatigue."
+        }
+    },
+    {
+        "step_number": 7,
+        "timestamp": "56.88-66.36",
+        "action": "All right Clayton, he's got the hook.",
+        "context": "Here's Clayton, Clayton is going to go ahead and start taking it apart.  All right Clayton, he's got the hook.  Definitely never hang the caliper.",
+        "frame": "frames/workshop_safetyy_frame_28.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required to secure caliper",
+            "ppe": [
+                "gloves",
+                "caliper holder"
+            ],
+            "warning": "Ensure hook is securely attached before applying force",
+            "efficiency_tip": "Use caliper holder to reduce strain on hands and wrists"
+        }
+    },
+    {
+        "step_number": 8,
+        "timestamp": "66.36-68.24",
+        "action": "Definitely never hang the caliper.",
+        "context": "All right Clayton, he's got the hook.  Definitely never hang the caliper.  A lot of people want to take this caliper and they want to hook it right there.",
+        "frame": "frames/workshop_safetyy_frame_33.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required, potential for overexertion or tool slippage",
+            "ppe": [
+                "gloves",
+                "eye protection"
+            ],
+            "warning": "keep hands clear of moving parts and avoid sudden movements",
+            "efficiency_tip": "use a stable surface and maintain good grip on the hook"
+        }
+    },
+    {
+        "step_number": 9,
+        "timestamp": "68.24-72.16",
+        "action": "A lot of people want to take this caliper and they want to hook it right there.",
+        "context": "Definitely never hang the caliper.  A lot of people want to take this caliper and they want to hook it right there.  That's a good way for that caliper to fall.",
+        "frame": "frames/workshop_safetyy_frame_34.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "injury risk from falling equipment",
+            "ppe": [
+                "Safety Harness",
+                "Caliper Support"
+            ],
+            "warning": "Never hang the caliper; it can fall and cause injury.",
+            "efficiency_tip": "Use a stable support or lifting device to avoid accidents."
+        }
+    },
+    {
+        "step_number": 10,
+        "timestamp": "72.16-74.28",
+        "action": "That's a good way for that caliper to fall.",
+        "context": "A lot of people want to take this caliper and they want to hook it right there.  That's a good way for that caliper to fall.  A lot of people will take this caliper and rather than doing this they're going to take",
+        "frame": "frames/workshop_safetyy_frame_36.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "Risk of injury from dropped caliper or improper handling",
+            "ppe": [
+                "Safety Glasses",
+                "Gloved Hands"
+            ],
+            "warning": "Always securely hold or store the caliper to avoid accidents",
+            "efficiency_tip": "Use a caliper holder or stand to minimize handling"
+        }
+    },
+    {
+        "step_number": 11,
+        "timestamp": "74.28-79.16",
+        "action": "A lot of people will take this caliper and rather than doing this they're going to take",
+        "context": "That's a good way for that caliper to fall.  A lot of people will take this caliper and rather than doing this they're going to take  and do that.",
+        "frame": "frames/workshop_safetyy_frame_37.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Minimal risk of injury or damage from using caliper in this manner.",
+            "ppe": [
+                "Safety glasses"
+            ],
+            "warning": "Ensure caliper is securely held to avoid accidental drops.",
+            "efficiency_tip": "Use a stabilizing surface or have a second person assist for added stability."
+        }
+    },
+    {
+        "step_number": 12,
+        "timestamp": "114.96-128.84",
+        "action": "All right, so the first thing you also saw was Clayton used the little holes here that",
+        "context": "Sorry Clayton, go ahead.  All right, so the first thing you also saw was Clayton used the little holes here that  are threaded to just run a bolt in to pop this off.",
+        "frame": "frames/workshop_safetyy_frame_57.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "using a caliper with mechanical force can lead to accidental injury or damage",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "always ensure proper grip and control when using tools",
+            "efficiency_tip": "consider using a dedicated tool for this task to reduce risk"
+        }
+    },
+    {
+        "step_number": 13,
+        "timestamp": "128.84-132.12",
+        "action": "are threaded to just run a bolt in to pop this off.",
+        "context": "All right, so the first thing you also saw was Clayton used the little holes here that  are threaded to just run a bolt in to pop this off.  Some of them don't have that.",
+        "frame": "frames/workshop_safetyy_frame_64.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "minimal risk due to no heavy lifting or force required",
+            "ppe": [],
+            "warning": "be mindful of small parts and avoid eye damage from loose debris",
+            "efficiency_tip": "use the threaded holes if available to speed up disassembly"
+        }
+    },
+    {
+        "step_number": 14,
+        "timestamp": "132.12-133.64",
+        "action": "Some of them don't have that.",
+        "context": "are threaded to just run a bolt in to pop this off.  Some of them don't have that.  You know, it's okay if you got a shock it, you know, just hit it with a hammer if you're",
+        "frame": "frames/workshop_safetyy_frame_66.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Potential for pinching or crushing hands/fingers if not done correctly.",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Ensure bolt is properly seated and use controlled motion to avoid sudden movements.",
+            "efficiency_tip": "Use a wrench with good grip and consider using a breaker bar for extra leverage."
+        }
+    },
+    {
+        "step_number": 15,
+        "timestamp": "190.00-193.84",
+        "action": "class, we just had a vehicle there, we were going to be able to do a bridge out on.",
+        "context": "We were out, I was giving a class up in Connecticut and we just happened to, it was a hands-on  class, we just had a vehicle there, we were going to be able to do a bridge out on.  We pulled it all apart, we cleaned this thing up and I thought it actually looked pretty",
+        "frame": "frames/workshop_safetyy_frame_95.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "working with mechanical components under tension",
+            "ppe": [
+                "safety glasses"
+            ],
+            "warning": "ensure all parts are properly secured before proceeding",
+            "efficiency_tip": "use a torque wrench for consistent force application"
+        }
+    },
+    {
+        "step_number": 16,
+        "timestamp": "193.84-198.56",
+        "action": "We pulled it all apart, we cleaned this thing up and I thought it actually looked pretty",
+        "context": "class, we just had a vehicle there, we were going to be able to do a bridge out on.  We pulled it all apart, we cleaned this thing up and I thought it actually looked pretty  decent.",
+        "frame": "frames/workshop_safetyy_frame_96.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Heavy tools, moderate force required for reassembly",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Watch for flying debris and sharp edges during reassembly",
+            "efficiency_tip": "Use a torque wrench to ensure proper fastening"
+        }
+    },
+    {
+        "step_number": 17,
+        "timestamp": "198.56-199.72",
+        "action": "decent.",
+        "context": "We pulled it all apart, we cleaned this thing up and I thought it actually looked pretty  decent.  We put the new rotor back on it and we went ahead and checked run out on it.",
+        "frame": "frames/workshop_safetyy_frame_99.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Minimal risk of injury or damage",
+            "ppe": [],
+            "warning": "Verify proper torque specification to ensure assembly is secure.",
+            "efficiency_tip": "Use a torque wrench to ensure consistent and accurate tightening."
+        }
+    },
+    {
+        "step_number": 18,
+        "timestamp": "199.72-203.04",
+        "action": "We put the new rotor back on it and we went ahead and checked run out on it.",
+        "context": "decent.  We put the new rotor back on it and we went ahead and checked run out on it.  Not something that we normally do, I just wanted to show the class how to check run out.",
+        "frame": "frames/workshop_safetyy_frame_99.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Using torque can cause tools to slip or break if not properly secured.",
+            "ppe": [
+                "wrench gloves"
+            ],
+            "warning": "Ensure proper grip and control of tools when applying torque.",
+            "efficiency_tip": "Use a torque wrench for precise measurements."
+        }
+    },
+    {
+        "step_number": 19,
+        "timestamp": "203.04-206.68",
+        "action": "Not something that we normally do, I just wanted to show the class how to check run out.",
+        "context": "We put the new rotor back on it and we went ahead and checked run out on it.  Not something that we normally do, I just wanted to show the class how to check run out.  We checked it after the new one was on and it was 9000's run out which is a massive amount.",
+        "frame": "frames/workshop_safetyy_frame_101.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required for rotor installation and checking run out",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Be mindful of loose tools and falling parts when working on rotors",
+            "efficiency_tip": "Use a torque wrench to ensure proper installation and reduce error"
+        }
+    },
+    {
+        "step_number": 20,
+        "timestamp": "211.88-214.72",
+        "action": "And the very first words that everybody's mouth as they were standing around including",
+        "context": "We checked it after the new one was on and it was 9000's run out which is a massive amount.  And the very first words that everybody's mouth as they were standing around including  some text that were standing behind us was, oh, that junk rotor.",
+        "frame": "frames/workshop_safetyy_frame_105.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required for rotor check",
+            "ppe": [
+                "Gloves"
+            ],
+            "warning": "Be mindful of sharp edges and loose components",
+            "efficiency_tip": "Use a torque wrench to ensure consistent force"
+        }
+    },
+    {
+        "step_number": 21,
+        "timestamp": "214.72-217.92",
+        "action": "some text that were standing behind us was, oh, that junk rotor.",
+        "context": "And the very first words that everybody's mouth as they were standing around including  some text that were standing behind us was, oh, that junk rotor.  I'm not going to name the brand.",
+        "frame": "frames/workshop_safetyy_frame_107.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Working with old or worn-out parts can lead to unexpected failures and injuries.",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Be cautious when handling rotor blades, as they can still pose a hazard even if they're considered 'junk'.",
+            "efficiency_tip": "Take the time to properly inspect and clean the area before starting work."
+        }
+    },
+    {
+        "step_number": 22,
+        "timestamp": "217.92-219.16",
+        "action": "I'm not going to name the brand.",
+        "context": "some text that were standing behind us was, oh, that junk rotor.  I'm not going to name the brand.  So, so well before we can then the rotor, let's take it back off, let's be sure.",
+        "frame": "frames/workshop_safetyy_frame_108.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "lifting and handling heavy engine components (rotor)",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Use proper lifting techniques to avoid straining back and shoulders",
+            "efficiency_tip": "Consider enlisting a second person to assist with rotor removal"
+        }
+    },
+    {
+        "step_number": 23,
+        "timestamp": "219.16-223.00",
+        "action": "So, so well before we can then the rotor, let's take it back off, let's be sure.",
+        "context": "I'm not going to name the brand.  So, so well before we can then the rotor, let's take it back off, let's be sure.  So we took it back off and we checked the hub and the hub was true but I felt my fingers",
+        "frame": "frames/workshop_safetyy_frame_109.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Potential for finger strain or discomfort from using excessive force on rotor removal",
+            "ppe": [
+                "Gloves"
+            ],
+            "warning": "Use a gentle and controlled motion when removing rotors to avoid injury",
+            "efficiency_tip": "Use a rotor puller tool instead of relying on manual force"
+        }
+    },
+    {
+        "step_number": 24,
+        "timestamp": "223.00-228.16",
+        "action": "So we took it back off and we checked the hub and the hub was true but I felt my fingers",
+        "context": "So, so well before we can then the rotor, let's take it back off, let's be sure.  So we took it back off and we checked the hub and the hub was true but I felt my fingers  on it and there were some spots.",
+        "frame": "frames/workshop_safetyy_frame_111.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required to scrape and brush the hub",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "be cautious when using screwdriver and wire brush, avoid scratching skin or eyes",
+            "efficiency_tip": "use a brush with stiff bristles for better cleaning efficiency"
+        }
+    },
+    {
+        "step_number": 25,
+        "timestamp": "229.84-234.04",
+        "action": "So we took a screwdriver and we scraped it and we took a wire brush and we brushed it.",
+        "context": "on it and there were some spots.  So we took a screwdriver and we scraped it and we took a wire brush and we brushed it.  We got it perfectly clean and then we put that rotor back on and checked it, it was zero.",
+        "frame": "frames/workshop_safetyy_frame_114.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force used with screwdriver and wire brush",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Use caution when handling sharp edges and points",
+            "efficiency_tip": "Consider using a deburring tool for faster cleaning"
+        }
+    },
+    {
+        "step_number": 26,
+        "timestamp": "234.04-239.64",
+        "action": "We got it perfectly clean and then we put that rotor back on and checked it, it was zero.",
+        "context": "So we took a screwdriver and we scraped it and we took a wire brush and we brushed it.  We got it perfectly clean and then we put that rotor back on and checked it, it was zero.  So it wasn't the rotor, it was the fact that we didn't have it clean and it about 3 to",
+        "frame": "frames/workshop_safetyy_frame_117.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "wire brush usage and potential residue",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Ensure thorough cleaning and avoid scratching surfaces",
+            "efficiency_tip": "Use a proper cleaning solution and a soft-bristled brush for better results"
+        }
+    },
+    {
+        "step_number": 27,
+        "timestamp": "239.64-243.16",
+        "action": "So it wasn't the rotor, it was the fact that we didn't have it clean and it about 3 to",
+        "context": "We got it perfectly clean and then we put that rotor back on and checked it, it was zero.  So it wasn't the rotor, it was the fact that we didn't have it clean and it about 3 to  5,000 miles out of the vehicle would have been back vibrating and it would have had another",
+        "frame": "frames/workshop_safetyy_frame_119.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Using uncleaned components may lead to vibration issues and decreased performance.",
+            "ppe": [
+                "Safety glasses",
+                "Gloves"
+            ],
+            "warning": "Ensure all parts are thoroughly cleaned before assembly to prevent premature wear and damage.",
+            "efficiency_tip": "Designate a cleaning station for each component to streamline the process and reduce errors."
+        }
+    },
+    {
+        "step_number": 28,
+        "timestamp": "243.16-245.92",
+        "action": "5,000 miles out of the vehicle would have been back vibrating and it would have had another",
+        "context": "So it wasn't the rotor, it was the fact that we didn't have it clean and it about 3 to  5,000 miles out of the vehicle would have been back vibrating and it would have had another  rotor put on it and that would have kept happening.",
+        "frame": "frames/workshop_safetyy_frame_121.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "No mechanical injury risk, but improper cleaning may cause wear or vibration issues.",
+            "PPE": [
+                "Gloves"
+            ],
+            "warning": "Ensure proper cleaning procedures are followed to prevent premature wear and vibrations.",
+            "efficiency_tip": "Regularly clean the rotor to maintain optimal performance and extend its lifespan."
+        }
+    },
+    {
+        "step_number": 29,
+        "timestamp": "245.92-247.68",
+        "action": "rotor put on it and that would have kept happening.",
+        "context": "5,000 miles out of the vehicle would have been back vibrating and it would have had another  rotor put on it and that would have kept happening.  So the very first thing you're going to do when you get the rotor off is we're going",
+        "frame": "frames/workshop_safetyy_frame_122.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Lifting and handling heavy rotors poses a risk of injury or strain.",
+            "ppe": [
+                "gloves",
+                "back support"
+            ],
+            "warning": "Use proper lifting techniques and maintain good posture to avoid back strain. Be mindful of your surroundings to prevent accidents.",
+            "efficiency_tip": "Consider enlisting a second person to assist with rotor removal for added safety and efficiency."
+        }
+    },
+    {
+        "step_number": 30,
+        "timestamp": "247.68-251.20",
+        "action": "So the very first thing you're going to do when you get the rotor off is we're going",
+        "context": "rotor put on it and that would have kept happening.  So the very first thing you're going to do when you get the rotor off is we're going  to get this hub perfectly clean.",
+        "frame": "frames/workshop_safetyy_frame_123.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "cleaning surface, no heavy lifting or sharp objects involved",
+            "ppe": [],
+            "warning": "wear protective gloves if cleaning with chemicals",
+            "efficiency_tip": "use compressed air to blow away debris before wiping clean"
+        }
+    },
+    {
+        "step_number": 31,
+        "timestamp": "251.20-253.80",
+        "action": "to get this hub perfectly clean.",
+        "context": "So the very first thing you're going to do when you get the rotor off is we're going  to get this hub perfectly clean.  So clean is going to come in here, it's going to show you a couple things that we use",
+        "frame": "frames/workshop_safetyy_frame_125.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "no heavy tools or fluids involved, just cleaning",
+            "ppe": [],
+            "warning": "watch out for small parts and debris",
+            "efficiency_tip": "use compressed air to speed up cleaning process"
+        }
+    },
+    {
+        "step_number": 32,
+        "timestamp": "256.92-258.16",
+        "action": "to get them clean.",
+        "context": "So clean is going to come in here, it's going to show you a couple things that we use  to get them clean.  If you've got a European vehicle that uses lug bolts, we've got a large tool that goes around",
+        "frame": "frames/workshop_safetyy_frame_128.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "using a large tool for lug bolts can cause accidental torque or slip",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "make sure to keep both hands on the tool and avoid sudden movements",
+            "efficiency_tip": "use a mat or non-slip surface to prevent tool slipping"
+        }
+    },
+    {
+        "step_number": 33,
+        "timestamp": "258.16-263.44",
+        "action": "If you've got a European vehicle that uses lug bolts, we've got a large tool that goes around",
+        "context": "to get them clean.  If you've got a European vehicle that uses lug bolts, we've got a large tool that goes around  it and spins and cleans it.",
+        "frame": "frames/workshop_safetyy_frame_129.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required to position and use the lug bolt tool",
+            "ppe": [
+                "gloves",
+                "steel-toed shoes"
+            ],
+            "warning": "Be mindful of your body positioning to avoid strain or fatigue",
+            "efficiency_tip": "Use a consistent, controlled motion to minimize physical exertion"
+        }
+    },
+    {
+        "step_number": 34,
+        "timestamp": "353.00-357.48",
+        "action": "So right here we can see we still got a little bit of a high spot right here, we still",
+        "context": "so this is what this is going to do.  So right here we can see we still got a little bit of a high spot right here, we still  got some corrosion and stuff in here and this is deaf and I can fill this with my hand,",
+        "frame": "frames/workshop_safetyy_frame_176.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "lifting lug bolts on European vehicle",
+            "ppe": [
+                "gloves",
+                "wheel chocks"
+            ],
+            "warning": "be mindful of corrosion and high spots when lifting",
+            "efficiency_tip": "use wheel chocks to stabilize the vehicle before lifting"
+        }
+    },
+    {
+        "step_number": 35,
+        "timestamp": "357.48-361.12",
+        "action": "got some corrosion and stuff in here and this is deaf and I can fill this with my hand,",
+        "context": "So right here we can see we still got a little bit of a high spot right here, we still  got some corrosion and stuff in here and this is deaf and I can fill this with my hand,  this is going to be a problem so Clayton is going to take that same thing and go in between",
+        "frame": "frames/workshop_safetyy_frame_178.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "corrosion and potential for injury from sharp edges",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Avoid filling this area with your hand to prevent cuts or injuries. Use a safe and controlled method to address corrosion.",
+            "efficiency_tip": "Consider using a corrosion-resistant material or a protective coating to minimize future issues."
+        }
+    },
+    {
+        "step_number": 36,
+        "timestamp": "361.12-364.52",
+        "action": "this is going to be a problem so Clayton is going to take that same thing and go in between",
+        "context": "got some corrosion and stuff in here and this is deaf and I can fill this with my hand,  this is going to be a problem so Clayton is going to take that same thing and go in between  them.",
+        "frame": "frames/workshop_safetyy_frame_180.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Corrosion and debris present; potential for slips, trips, or falls",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Wear PPE to prevent injury from sharp edges or slippery surfaces",
+            "efficiency_tip": "Clean the area thoroughly before proceeding to ensure a stable working environment"
+        }
+    },
+    {
+        "step_number": 37,
+        "timestamp": "398.28-418.72",
+        "action": "That's good.",
+        "context": "That's it.  That's good.  So yeah I know that was, you know it took a few minutes to do that.",
+        "frame": "frames/workshop_safetyy_frame_199.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required for lifting and maneuvering",
+            "PPE": [
+                "gloves",
+                "steel-toed shoes"
+            ],
+            "warning": "Bend at the knees, lift with straight back, avoid sudden movements",
+            "efficiency_tip": "Use proper body mechanics to reduce fatigue"
+        }
+    },
+    {
+        "step_number": 38,
+        "timestamp": "418.72-421.92",
+        "action": "So yeah I know that was, you know it took a few minutes to do that.",
+        "context": "That's good.  So yeah I know that was, you know it took a few minutes to do that.  A lot of people were like oh man what a waste but it's not a waste.",
+        "frame": "frames/workshop_safetyy_frame_209.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Lifting and maneuvering can cause strain or injury if proper techniques are not used.",
+            "ppe": [
+                "back support",
+                "ergonomic lifting aids"
+            ],
+            "warning": "Take regular breaks to avoid fatigue, and use proper lifting techniques to minimize strain.",
+            "efficiency_tip": "Use a dolly or pulley system to reduce the need for heavy lifting when possible."
+        }
+    },
+    {
+        "step_number": 39,
+        "timestamp": "421.92-426.32",
+        "action": "A lot of people were like oh man what a waste but it's not a waste.",
+        "context": "So yeah I know that was, you know it took a few minutes to do that.  A lot of people were like oh man what a waste but it's not a waste.  I mean because now when we put that rotor on that rotor is going to sit flush and we're",
+        "frame": "frames/workshop_safetyy_frame_210.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required for rotor installation",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "ensure proper torque specification to avoid damage or misalignment",
+            "efficiency_tip": "use a socket wrench to reduce manual effort"
+        }
+    },
+    {
+        "step_number": 40,
+        "timestamp": "426.32-430.32",
+        "action": "I mean because now when we put that rotor on that rotor is going to sit flush and we're",
+        "context": "A lot of people were like oh man what a waste but it's not a waste.  I mean because now when we put that rotor on that rotor is going to sit flush and we're  not going to have any run out in it so we're not going to have vibrations down the road.",
+        "frame": "frames/workshop_safetyy_frame_213.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Minimal risk, no hazardous materials or machinery involved.",
+            "ppe": [],
+            "warning": "Verify rotor seating and alignment to prevent vibrations.",
+            "efficiency_tip": "Double-check rotor installation for proper fitment."
+        }
+    },
+    {
+        "step_number": 41,
+        "timestamp": "430.32-433.88",
+        "action": "not going to have any run out in it so we're not going to have vibrations down the road.",
+        "context": "I mean because now when we put that rotor on that rotor is going to sit flush and we're  not going to have any run out in it so we're not going to have vibrations down the road.  Okay so those few minutes right there will save you from taking this whole brake job",
+        "frame": "frames/workshop_safetyy_frame_215.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required for installation",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Ensure proper torque and alignment to avoid vibrations",
+            "efficiency_tip": "Use a level or straightedge to ensure rotor is properly seated"
+        }
+    },
+    {
+        "step_number": 42,
+        "timestamp": "433.88-436.96",
+        "action": "Okay so those few minutes right there will save you from taking this whole brake job",
+        "context": "not going to have any run out in it so we're not going to have vibrations down the road.  Okay so those few minutes right there will save you from taking this whole brake job  back apart under warranty later.",
+        "frame": "frames/workshop_safetyy_frame_216.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "No vibration risk, reducing likelihood of injury or damage.",
+            "ppe": [],
+            "warning": "Verify proper installation to prevent future issues.",
+            "efficiency_tip": "Take the extra time upfront to avoid costly rework."
+        }
+    },
+    {
+        "step_number": 43,
+        "timestamp": "436.96-439.40",
+        "action": "back apart under warranty later.",
+        "context": "Okay so those few minutes right there will save you from taking this whole brake job  back apart under warranty later.  So go ahead and take the time to do that.",
+        "frame": "frames/workshop_safetyy_frame_218.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Minimal physical effort required, no heavy lifting or tools involved.",
+            "PPE": [],
+            "warning": "Verify brake performance after completion to ensure proper functioning.",
+            "efficiency_tip": "Take your time and double-check connections to avoid rework."
+        }
+    },
+    {
+        "step_number": 44,
+        "timestamp": "440.68-442.16",
+        "action": "So we got that done now.",
+        "context": "So go ahead and take the time to do that.  So we got that done now.  Clayton is going to take a little bit of brake clean on a rag or brake clean and shoot it",
+        "frame": "frames/workshop_safetyy_frame_220.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Chemical exposure and potential splashing",
+            "ppe": [
+                "goggles",
+                "mask"
+            ],
+            "warning": "Avoid inhaling vapors. Apply brake clean carefully to avoid spills.",
+            "efficiency_tip": "Use a rag or brush for even application, minimizing excess liquid"
+        }
+    },
+    {
+        "step_number": 45,
+        "timestamp": "442.16-446.84",
+        "action": "Clayton is going to take a little bit of brake clean on a rag or brake clean and shoot it",
+        "context": "So we got that done now.  Clayton is going to take a little bit of brake clean on a rag or brake clean and shoot it  off there and catch it on the rag.",
+        "frame": "frames/workshop_safetyy_frame_221.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Using brake clean without proper containment can lead to accidental splashing and skin exposure.",
+            "ppe": [
+                "goggles",
+                "face shield"
+            ],
+            "warning": "Ensure a rag is available to catch any spills, and apply the brake clean slowly and carefully.",
+            "efficiency_tip": "Use a dedicated cleaning area with good ventilation to minimize risks."
+        }
+    },
+    {
+        "step_number": 46,
+        "timestamp": "446.84-459.64",
+        "action": "off there and catch it on the rag.",
+        "context": "Clayton is going to take a little bit of brake clean on a rag or brake clean and shoot it  off there and catch it on the rag.  And then she's good to go.",
+        "frame": "frames/workshop_safetyy_frame_223.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "chemical splashing, potential inhalation risk",
+            "ppe": [
+                "goggles",
+                "safety glasses"
+            ],
+            "warning": "ensure rag is securely held and avoid sudden movements",
+            "efficiency_tip": "use a well-ventilated area and consider using a brush to minimize residue"
+        }
+    },
+    {
+        "step_number": 47,
+        "timestamp": "502.40-504.92",
+        "action": "Let's say you've got some unusual pad wear.",
+        "context": "If you're getting in here and you're aggressive you won't know.  Let's say you've got some unusual pad wear.  So it looks pretty even.",
+        "frame": "frames/workshop_safetyy_frame_251.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required for lifting and adjusting the brake pads",
+            "PPE": [
+                "brake pad gloves"
+            ],
+            "warning": "Take care not to pinch your fingers while offloading the old pads",
+            "efficiency_tip": "Use a pad holder or specialized tool to reduce strain"
+        }
+    },
+    {
+        "step_number": 48,
+        "timestamp": "504.92-506.84",
+        "action": "So it looks pretty even.",
+        "context": "Let's say you've got some unusual pad wear.  So it looks pretty even.  We might be a little thinner on this side and a little thinner over there.",
+        "frame": "frames/workshop_safetyy_frame_252.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required to adjust brake pads.",
+            "ppe": [
+                "Brake cleaner gloves"
+            ],
+            "warning": "Avoid sudden movements or jerking actions.",
+            "efficiency_tip": "Use a slow and deliberate motion when making adjustments."
+        }
+    },
+    {
+        "step_number": 49,
+        "timestamp": "519.00-521.76",
+        "action": "And you go in here and you get real aggressive with this and you turn it and you start",
+        "context": "up.  And you go in here and you get real aggressive with this and you turn it and you start  pulling it.",
+        "frame": "frames/workshop_safetyy_frame_259.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force and potential for sudden movements",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "keep hands away from moving parts, avoid jerky movements",
+            "efficiency_tip": "use steady and controlled motion to minimize strain"
+        }
+    },
+    {
+        "step_number": 50,
+        "timestamp": "521.76-522.76",
+        "action": "pulling it.",
+        "context": "And you go in here and you get real aggressive with this and you turn it and you start  pulling it.  You could actually pop it loose and then it could be easy to move after that.",
+        "frame": "frames/workshop_safetyy_frame_260.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required, risk of injury if not controlled",
+            "ppe": [
+                "gloves",
+                "wrist protection"
+            ],
+            "warning": "be cautious and gentle when pulling to avoid sudden release",
+            "efficiency_tip": "use a slow and steady motion to minimize jerking movements"
+        }
+    },
+    {
+        "step_number": 51,
+        "timestamp": "522.76-526.00",
+        "action": "You could actually pop it loose and then it could be easy to move after that.",
+        "context": "pulling it.  You could actually pop it loose and then it could be easy to move after that.  So like right now that looks now it's easy.",
+        "frame": "frames/workshop_safetyy_frame_261.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required, risk of sudden movement or loss of grip",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "apply gentle but consistent force, avoid sudden jerks",
+            "efficiency_tip": "use a pry bar or lever to amplify pulling force"
+        }
+    },
+    {
+        "step_number": 52,
+        "timestamp": "531.20-532.96",
+        "action": "to bind up again really soon.",
+        "context": "Now that's not good because that grease is still breaking down in there and it's going  to bind up again really soon.  But a lot of times it's not quite this hard and if you get in there and you're pulling",
+        "frame": "frames/workshop_safetyy_frame_265.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required, risk of straining or pulling",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Apply steady pressure, avoid sudden jerks",
+            "efficiency_tip": "Use a bit of lubricant to reduce friction"
+        }
+    },
+    {
+        "step_number": 53,
+        "timestamp": "532.96-536.56",
+        "action": "But a lot of times it's not quite this hard and if you get in there and you're pulling",
+        "context": "to bind up again really soon.  But a lot of times it's not quite this hard and if you get in there and you're pulling  on around on that caliper you'll break these loose and then you've lost your diagnostic",
+        "frame": "frames/workshop_safetyy_frame_266.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required to pull on caliper",
+            "ppe": [
+                "gloves",
+                "caliper wrench"
+            ],
+            "warning": "be careful not to apply too much force, as this can cause damage or loss of diagnostic information",
+            "efficiency_tip": "use a good grip and gentle pulling motion to avoid breaking loose the caliper"
+        }
+    },
+    {
+        "step_number": 54,
+        "timestamp": "536.56-540.52",
+        "action": "on around on that caliper you'll break these loose and then you've lost your diagnostic",
+        "context": "But a lot of times it's not quite this hard and if you get in there and you're pulling  on around on that caliper you'll break these loose and then you've lost your diagnostic  ability to inspect it and go well what was causing that to bind up and my looking for something",
+        "frame": "frames/workshop_safetyy_frame_268.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "using force on caliper may lead to damage or loss of diagnostic capability",
+            "ppe": [
+                "gloves",
+                "caliper wrench"
+            ],
+            "warning": "avoid applying excessive force, instead use proper tools and techniques",
+            "efficiency_tip": "use a controlled motion and consider using a puller tool for added leverage"
+        }
+    },
+    {
+        "step_number": 55,
+        "timestamp": "540.52-544.72",
+        "action": "ability to inspect it and go well what was causing that to bind up and my looking for something",
+        "context": "on around on that caliper you'll break these loose and then you've lost your diagnostic  ability to inspect it and go well what was causing that to bind up and my looking for something  else or was it just a slide.",
+        "frame": "frames/workshop_safetyy_frame_270.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required to break loose caliper components",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "be careful not to damage surrounding components during disassembly",
+            "efficiency_tip": "use a soft-bristled brush or cloth to help loosen stuck parts"
+        }
+    },
+    {
+        "step_number": 56,
+        "timestamp": "550.84-554.60",
+        "action": "But first before we take them apart we're going to show you how we clean the cradle.",
+        "context": "So we want to go ahead and get those taken apart.  But first before we take them apart we're going to show you how we clean the cradle.  So let you go ahead and pop the pads out of there.",
+        "frame": "frames/workshop_safetyy_frame_275.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "manual force required, potential for tool misuse or injury from sharp edges",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "handle tools carefully to avoid accidental drops or cuts",
+            "efficiency_tip": "use a soft surface to prevent damage and reduce noise"
+        }
+    },
+    {
+        "step_number": 57,
+        "timestamp": "554.60-558.16",
+        "action": "So let you go ahead and pop the pads out of there.",
+        "context": "But first before we take them apart we're going to show you how we clean the cradle.  So let you go ahead and pop the pads out of there.  We got new.",
+        "frame": "frames/workshop_safetyy_frame_277.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required for popping out the pads",
+            "ppe": [
+                "gloves",
+                "eye protection"
+            ],
+            "warning": "make sure to keep hands and eyes away from sharp edges",
+            "efficiency_tip": "use a gentle rocking motion instead of applying sudden force"
+        }
+    },
+    {
+        "step_number": 58,
+        "timestamp": "558.16-559.16",
+        "action": "We got new.",
+        "context": "So let you go ahead and pop the pads out of there.  We got new.  I don't know if they're anything.",
+        "frame": "frames/workshop_safetyy_frame_279.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Minimal risk, as it appears to be a routine maintenance procedure",
+            "ppe": [],
+            "warning": "Verify proper pad removal to avoid scratching surrounding surfaces",
+            "efficiency_tip": "Use a pad remover tool for easier and faster removal"
+        }
+    },
+    {
+        "step_number": 59,
+        "timestamp": "566.24-570.08",
+        "action": "Alright so let's go ahead and head over to the, we'll take the go ahead and take the",
+        "context": "They want to go grab them.  Alright so let's go ahead and head over to the, we'll take the go ahead and take the  one I like to do is I like to put the bolts in here.",
+        "frame": "frames/workshop_safetyy_frame_283.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": " Minor risk of minor cuts or scratches from loose bolts",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Use a soft cloth or paper towel to handle bolts and avoid scratching yourself",
+            "efficiency_tip": "Use a bolt organizer tray to keep them tidy and easily accessible"
+        }
+    },
+    {
+        "step_number": 60,
+        "timestamp": "570.08-572.08",
+        "action": "one I like to do is I like to put the bolts in here.",
+        "context": "Alright so let's go ahead and head over to the, we'll take the go ahead and take the  one I like to do is I like to put the bolts in here.  Yeah.",
+        "frame": "frames/workshop_safetyy_frame_285.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "using torque and moderate force on bolts",
+            "PPE": [
+                "gloves"
+            ],
+            "warning": "make sure to not overtighten or strip threads",
+            "efficiency_tip": "use a torque wrench for accurate tightening"
+        }
+    },
+    {
+        "step_number": 61,
+        "timestamp": "572.08-573.08",
+        "action": "Yeah.",
+        "context": "one I like to do is I like to put the bolts in here.  Yeah.  Okay.",
+        "frame": "frames/workshop_safetyy_frame_286.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required for tightening bolts",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "use correct torque specification to avoid damage or injury",
+            "efficiency_tip": "use a ratchet and extension for easier access"
+        }
+    },
+    {
+        "step_number": 62,
+        "timestamp": "573.08-574.08",
+        "action": "Okay.",
+        "context": "Yeah.  Okay.  So Clayton said he likes to put the bolts in so he cleans the bolts too.",
+        "frame": "frames/workshop_safetyy_frame_286.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required to clean bolts, potential for slips or falls.",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Use a soft-bristled brush and avoid applying excessive force.",
+            "efficiency_tip": "Clean bolts in batches to maintain consistent technique and reduce fatigue."
+        }
+    },
+    {
+        "step_number": 63,
+        "timestamp": "574.08-581.84",
+        "action": "So Clayton said he likes to put the bolts in so he cleans the bolts too.",
+        "context": "Okay.  So Clayton said he likes to put the bolts in so he cleans the bolts too.  Alright we're going to leave the slides in because we don't want anything.",
+        "frame": "frames/workshop_safetyy_frame_287.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "no high-risk activities, just routine maintenance",
+            "ppe": [],
+            "warning": "ensure clean workspace to avoid accidents",
+            "efficiency_tip": "use a cleaning solution specifically designed for metal"
+        }
+    },
+    {
+        "step_number": 64,
+        "timestamp": "581.84-586.64",
+        "action": "Alright we're going to leave the slides in because we don't want anything.",
+        "context": "So Clayton said he likes to put the bolts in so he cleans the bolts too.  Alright we're going to leave the slides in because we don't want anything.  We're going to show you why we're going to leave the slides in for right now.",
+        "frame": "frames/workshop_safetyy_frame_290.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Using cleaned bolts may reduce friction, but increased torque or force could still cause injury.",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Ensure proper hand positioning and avoid applying excessive force when tightening bolts.",
+            "efficiency_tip": "Consider using a torque wrench to reduce the risk of over-tightening."
+        }
+    },
+    {
+        "step_number": 65,
+        "timestamp": "586.64-589.88",
+        "action": "We're going to show you why we're going to leave the slides in for right now.",
+        "context": "Alright we're going to leave the slides in because we don't want anything.  We're going to show you why we're going to leave the slides in for right now.  He's going to pull the pads out.",
+        "frame": "frames/workshop_safetyy_frame_293.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "No hazardous materials or equipment involved.",
+            "ppe": [],
+            "warning": "Verify pad removal does not compromise slide integrity.",
+            "efficiency_tip": "Use a soft-bristled brush to remove any debris from the pads."
+        }
+    },
+    {
+        "step_number": 66,
+        "timestamp": "589.88-590.88",
+        "action": "He's going to pull the pads out.",
+        "context": "We're going to show you why we're going to leave the slides in for right now.  He's going to pull the pads out.  He's going to pull the hand out right on clips out.",
+        "frame": "frames/workshop_safetyy_frame_294.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required, risk of injury if proper technique not used.",
+            "ppe": [
+                "gloves",
+                "wrist protection"
+            ],
+            "warning": "Use gentle but firm motion when pulling hand and clips out.",
+            "efficiency_tip": "Keep fingers away from clips to avoid accidental activation."
+        }
+    },
+    {
+        "step_number": 67,
+        "timestamp": "590.88-596.88",
+        "action": "He's going to pull the hand out right on clips out.",
+        "context": "He's going to pull the pads out.  He's going to pull the hand out right on clips out.  Yeah.",
+        "frame": "frames/workshop_safetyy_frame_295.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required, potential tool failure or slipping",
+            "ppe": [
+                "gloves",
+                "work shoes"
+            ],
+            "warning": "Ensure proper grip and control to avoid accidents",
+            "efficiency_tip": "Use a combination wrench for added leverage"
+        }
+    },
+    {
+        "step_number": 68,
+        "timestamp": "596.88-598.88",
+        "action": "Yeah.",
+        "context": "He's going to pull the hand out right on clips out.  Yeah.  Yeah.",
+        "frame": "frames/workshop_safetyy_frame_298.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required, risk of slipping or losing grip",
+            "PPE": [
+                "gloves"
+            ],
+            "warning": "ensure secure grip and maintain control throughout process",
+            "efficiency_tip": "use a firm but gentle motion to avoid straining"
+        }
+    },
+    {
+        "step_number": 69,
+        "timestamp": "599.88-600.88",
+        "action": "Yeah.",
+        "context": "Yeah.  Yeah.  I think every pad that we ever buy comes with new hardware.",
+        "frame": "frames/workshop_safetyy_frame_299.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Minimal risk, handling existing hardware",
+            "ppe": [
+                "Gloves"
+            ],
+            "warning": "Verify hardware is securely fastened before use",
+            "efficiency_tip": "Use a tool to drive screws for consistent results"
+        }
+    },
+    {
+        "step_number": 70,
+        "timestamp": "600.88-608.52",
+        "action": "I think every pad that we ever buy comes with new hardware.",
+        "context": "Yeah.  I think every pad that we ever buy comes with new hardware.  Most pads you buy today comes with new hardware.",
+        "frame": "frames/workshop_safetyy_frame_300.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "no hazardous activities involved",
+            "ppe": [],
+            "warning": "verify old hardware is properly secured before discarding or reinstalling",
+            "efficiency_tip": "check for any reusable components to reduce waste"
+        }
+    },
+    {
+        "step_number": 71,
+        "timestamp": "608.52-612.92",
+        "action": "Most pads you buy today comes with new hardware.",
+        "context": "I think every pad that we ever buy comes with new hardware.  Most pads you buy today comes with new hardware.  Obviously if it doesn't you want to be a little more gentle than Clayton is being right",
+        "frame": "frames/workshop_safetyy_frame_304.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Potential for injury or damage from improper handling of new hardware",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Handle with care, avoid sudden movements, and ensure proper installation",
+            "efficiency_tip": "Double-check included documentation before attempting installation"
+        }
+    },
+    {
+        "step_number": 72,
+        "timestamp": "612.92-618.12",
+        "action": "Obviously if it doesn't you want to be a little more gentle than Clayton is being right",
+        "context": "Most pads you buy today comes with new hardware.  Obviously if it doesn't you want to be a little more gentle than Clayton is being right  now, I might reuse that.",
+        "frame": "frames/workshop_safetyy_frame_306.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Risk of rusty hardware breaking or causing injury due to sudden movement",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Apply gentle and controlled force when handling old or rusted parts",
+            "efficiency_tip": "Use a soft-faced hammer and work from multiple angles to minimize surprise movements"
+        }
+    },
+    {
+        "step_number": 73,
+        "timestamp": "635.44-640.16",
+        "action": "There's a lot of rust right here and it's built up and it's going to push out if we don't",
+        "context": "This is extremely rough right here.  There's a lot of rust right here and it's built up and it's going to push out if we don't  clean this perfectly.",
+        "frame": "frames/workshop_safetyy_frame_317.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "lifting heavy parts with rust and corrosion can cause injury or damage",
+            "ppe": [
+                "gloves",
+                "lifter"
+            ],
+            "warning": "be cautious when lifting, use proper techniques to avoid injury",
+            "efficiency_tip": "use a rust-inhibiting cleaner to make the process easier"
+        }
+    },
+    {
+        "step_number": 74,
+        "timestamp": "640.16-641.56",
+        "action": "clean this perfectly.",
+        "context": "There's a lot of rust right here and it's built up and it's going to push out if we don't  clean this perfectly.  When we put the new anti-rattle clip it's going to push that anti-rattle clip out and it's",
+        "frame": "frames/workshop_safetyy_frame_320.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "risk of rust flaking off and causing eye or skin irritation",
+            "ppe": [
+                "goggles",
+                "dust mask"
+            ],
+            "warning": "be cautious when cleaning, avoid inhaling dust or debris",
+            "efficiency_tip": "use a gentle cleaning method and minimize dust disturbance"
+        }
+    },
+    {
+        "step_number": 75,
+        "timestamp": "641.56-646.40",
+        "action": "When we put the new anti-rattle clip it's going to push that anti-rattle clip out and it's",
+        "context": "clean this perfectly.  When we put the new anti-rattle clip it's going to push that anti-rattle clip out and it's  not going to allow that pad to move freely.",
+        "frame": "frames/workshop_safetyy_frame_320.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Tooling forces may be applied",
+            "ppe": [
+                "gloves",
+                "anti-slip mat"
+            ],
+            "warning": "Apply steady pressure, avoid sudden movements",
+            "efficiency_tip": "Use a soft cloth to minimize resistance"
+        }
+    },
+    {
+        "step_number": 76,
+        "timestamp": "646.40-648.84",
+        "action": "not going to allow that pad to move freely.",
+        "context": "When we put the new anti-rattle clip it's going to push that anti-rattle clip out and it's  not going to allow that pad to move freely.  You've got to remember that these pads have got to move freely in here so that they can",
+        "frame": "frames/workshop_safetyy_frame_323.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Potential for stuck or damaged components due to reduced movement",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Ensure proper alignment and gentle force when installing the anti-rattle clip",
+            "efficiency_tip": "Apply even pressure and check pad movement after installation"
+        }
+    },
+    {
+        "step_number": 77,
+        "timestamp": "648.84-652.72",
+        "action": "You've got to remember that these pads have got to move freely in here so that they can",
+        "context": "not going to allow that pad to move freely.  You've got to remember that these pads have got to move freely in here so that they can  release off the rotor.",
+        "frame": "frames/workshop_safetyy_frame_324.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required to hold pad in place",
+            "ppe": [
+                "Gloves"
+            ],
+            "warning": "Be mindful of finger placement to avoid accidental movement",
+            "efficiency_tip": "Use a light touch and controlled motion to minimize strain"
+        }
+    },
+    {
+        "step_number": 78,
+        "timestamp": "652.72-654.12",
+        "action": "release off the rotor.",
+        "context": "You've got to remember that these pads have got to move freely in here so that they can  release off the rotor.  Otherwise, otherwise you're going to, it's going to bind up on the rotor and we're out",
+        "frame": "frames/workshop_safetyy_frame_326.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "lifting car, heavy tools",
+            "ppe": [
+                "safety glasses",
+                "gloves"
+            ],
+            "warning": "ensure pads move freely to avoid binding",
+            "efficiency_tip": "use a lift or jack stands for safe lifting"
+        }
+    },
+    {
+        "step_number": 79,
+        "timestamp": "654.12-658.94",
+        "action": "Otherwise, otherwise you're going to, it's going to bind up on the rotor and we're out",
+        "context": "release off the rotor.  Otherwise, otherwise you're going to, it's going to bind up on the rotor and we're out  prematurely.",
+        "frame": "frames/workshop_safetyy_frame_327.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required for release",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "apply gentle, controlled motion to avoid sudden binding",
+            "efficiency_tip": "practice rotor release technique to ensure smooth execution"
+        }
+    },
+    {
+        "step_number": 80,
+        "timestamp": "658.94-659.94",
+        "action": "prematurely.",
+        "context": "Otherwise, otherwise you're going to, it's going to bind up on the rotor and we're out  prematurely.  So, I know I've seen a lot of people, they go to put pads back in, they won't fit in",
+        "frame": "frames/workshop_safetyy_frame_329.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "injury risk from lifting car and premature engine shutdown",
+            "ppe": [
+                "gloves",
+                "back support"
+            ],
+            "warning": "lift carefully and ensure pads are properly seated to avoid engine damage",
+            "efficiency_tip": "use a lift assist or have an assistant to reduce strain"
+        }
+    },
+    {
+        "step_number": 81,
+        "timestamp": "659.94-664.38",
+        "action": "So, I know I've seen a lot of people, they go to put pads back in, they won't fit in",
+        "context": "prematurely.  So, I know I've seen a lot of people, they go to put pads back in, they won't fit in  there to take a hammer and tap the pad in.",
+        "frame": "frames/workshop_safetyy_frame_329.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "unnecessary force and potential misalignment",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Use proper alignment tools to avoid unnecessary force. Consider using a soft-faced hammer or a press to avoid damaging components.",
+            "efficiency_tip": "Check pad design before installation and ensure proper fitment."
+        }
+    },
+    {
+        "step_number": 82,
+        "timestamp": "664.38-666.12",
+        "action": "there to take a hammer and tap the pad in.",
+        "context": "So, I know I've seen a lot of people, they go to put pads back in, they won't fit in  there to take a hammer and tap the pad in.  I mean, it should not take that much to put the pad in.",
+        "frame": "frames/workshop_safetyy_frame_332.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required for tapping",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "use gentle taps and avoid applying excessive force",
+            "efficiency_tip": "align pads properly before attempting to tap into place"
+        }
+    },
+    {
+        "step_number": 83,
+        "timestamp": "666.12-668.60",
+        "action": "I mean, it should not take that much to put the pad in.",
+        "context": "there to take a hammer and tap the pad in.  I mean, it should not take that much to put the pad in.  They should be able to go in by hand.",
+        "frame": "frames/workshop_safetyy_frame_333.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "no heavy force or high-risk tools involved",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "use gentle taps and avoid using excessive force",
+            "efficiency_tip": "pre-assemble parts to reduce manual adjustments"
+        }
+    },
+    {
+        "step_number": 84,
+        "timestamp": "668.60-670.48",
+        "action": "They should be able to go in by hand.",
+        "context": "I mean, it should not take that much to put the pad in.  They should be able to go in by hand.  You don't want them flopping around because then they're going to make noise.",
+        "frame": "frames/workshop_safetyy_frame_334.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required, potential for injury if not careful",
+            "ppe": [
+                "gloves",
+                " safety glasses"
+            ],
+            "warning": "use proper hand placement and avoid sudden movements to prevent strain or eye damage",
+            "efficiency_tip": "use a soft-faced hammer to reduce impact stress"
+        }
+    },
+    {
+        "step_number": 85,
+        "timestamp": "695.76-700.12",
+        "action": "You've got to be sure that in these edges right here that you're going to get that clean",
+        "context": "You got a little pocket screwdriver on the show here.  You've got to be sure that in these edges right here that you're going to get that clean  because that's where a lot of that stuff will sit and push it off of there, right?",
+        "frame": "frames/workshop_safetyy_frame_347.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required for reaching into edges.",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Be mindful of fingers getting pinched or caught.",
+            "efficiency_tip": "Use a mirror or flashlight to illuminate the area and reduce stretching."
+        }
+    },
+    {
+        "step_number": 86,
+        "timestamp": "700.12-703.36",
+        "action": "because that's where a lot of that stuff will sit and push it off of there, right?",
+        "context": "You've got to be sure that in these edges right here that you're going to get that clean  because that's where a lot of that stuff will sit and push it off of there, right?  So everywhere inside of here where that anvil rod clip is going to sit and needs to be",
+        "frame": "frames/workshop_safetyy_frame_350.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required to clean edges",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "be mindful of sharp edges and anvil rod clip",
+            "efficiency_tip": "use a soft-bristled brush or cloth to minimize scratching"
+        }
+    },
+    {
+        "step_number": 87,
+        "timestamp": "703.36-706.36",
+        "action": "So everywhere inside of here where that anvil rod clip is going to sit and needs to be",
+        "context": "because that's where a lot of that stuff will sit and push it off of there, right?  So everywhere inside of here where that anvil rod clip is going to sit and needs to be  clean, we'll show you how we do it.",
+        "frame": "frames/workshop_safetyy_frame_351.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required for assembly",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Be mindful of anvil rod clip positioning to avoid injury",
+            "efficiency_tip": "Use a torque wrench to ensure secure fastening"
+        }
+    },
+    {
+        "step_number": 88,
+        "timestamp": "789.16-791.36",
+        "action": "the NL right I cooked those I get that.",
+        "context": "And obviously you don't want to do this or you want to tape it off or just clean it where  the NL right I cooked those I get that.  But 99% of the cars are going to work on normal every day.",
+        "frame": "frames/workshop_safetyy_frame_394.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required for assembly",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "ensure proper torque to avoid damage or malfunction",
+            "efficiency_tip": "use a wrench with a comfortable grip to reduce fatigue"
+        }
+    },
+    {
+        "step_number": 89,
+        "timestamp": "806.68-810.68",
+        "action": "Now we bought it for this and now we use it for all kinds of stuff.",
+        "context": "We used a bead blaster for a lot of stuff.  Now we bought it for this and now we use it for all kinds of stuff.  They do get used every single day for the brake caliper bracket.",
+        "frame": "frames/workshop_safetyy_frame_403.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Tools are being used daily, increasing wear and tear risk.",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Regularly inspect tools for signs of damage or wear.",
+            "efficiency_tip": "Implement a maintenance schedule to ensure tool longevity."
+        }
+    },
+    {
+        "step_number": 90,
+        "timestamp": "810.76-814.96",
+        "action": "They do get used every single day for the brake caliper bracket.",
+        "context": "Now we bought it for this and now we use it for all kinds of stuff.  They do get used every single day for the brake caliper bracket.  So, you know, take them just a couple of minutes to get this clean and then we'll move on",
+        "frame": "frames/workshop_safetyy_frame_405.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required to clean the brake caliper bracket",
+            "ppe": [
+                "Gloves"
+            ],
+            "warning": "Avoid scratching or damaging the surrounding surfaces. Use gentle cleaning motions and avoid using high-pressure tools.",
+            "efficiency_tip": "Use a soft-bristled brush and mild detergent to reduce cleanup time"
+        }
+    },
+    {
+        "step_number": 91,
+        "timestamp": "814.96-818.84",
+        "action": "So, you know, take them just a couple of minutes to get this clean and then we'll move on",
+        "context": "They do get used every single day for the brake caliper bracket.  So, you know, take them just a couple of minutes to get this clean and then we'll move on  to the next step.",
+        "frame": "frames/workshop_safetyy_frame_407.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required for cleaning. Risk of injury from repetitive strain or sharp edges.",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Take regular breaks to avoid fatigue and use gentle scrubbing motions.",
+            "efficiency_tip": "Use a soft-bristled brush to clean the bracket, reducing manual labor."
+        }
+    },
+    {
+        "step_number": 92,
+        "timestamp": "818.84-819.84",
+        "action": "to the next step.",
+        "context": "So, you know, take them just a couple of minutes to get this clean and then we'll move on  to the next step.  All right, so we're out.",
+        "frame": "frames/workshop_safetyy_frame_409.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "moderate force required to clean",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "avoid scratching surfaces",
+            "efficiency_tip": "use a soft cloth or brush"
+        }
+    },
+    {
+        "step_number": 93,
+        "timestamp": "825.88-827.52",
+        "action": "This one was pretty bad.",
+        "context": "All right, so we're out.  This one was pretty bad.  But if you look, Clayton has got where the pads go, perfectly clean.",
+        "frame": "frames/workshop_safetyy_frame_412.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Minimal risk involved, no heavy lifting or sharp objects.",
+            "ppe": [
+                "Safety glasses"
+            ],
+            "warning": "Verify pad placement before proceeding to ensure proper installation.",
+            "efficiency_tip": "Double-check Clayton's work to avoid mistakes."
+        }
+    },
+    {
+        "step_number": 94,
+        "timestamp": "827.52-833.12",
+        "action": "But if you look, Clayton has got where the pads go, perfectly clean.",
+        "context": "This one was pretty bad.  But if you look, Clayton has got where the pads go, perfectly clean.  Absolutely perfectly clean.",
+        "frame": "frames/workshop_safetyy_frame_413.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required to apply pads, potential for injury if proper technique not used.",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Maintain correct posture and use consistent force when applying pads to avoid strain.",
+            "efficiency_tip": "Use a clean and organized workspace to minimize waste and increase productivity."
+        }
+    },
+    {
+        "step_number": 95,
+        "timestamp": "833.12-834.12",
+        "action": "Absolutely perfectly clean.",
+        "context": "But if you look, Clayton has got where the pads go, perfectly clean.  Absolutely perfectly clean.  There's not any kind of grime or anything in these areas.",
+        "frame": "frames/workshop_safetyy_frame_416.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Parsing failed, defaulted",
+            "ppe": [],
+            "warning": "Check step manually",
+            "efficiency_tip": "Proceed carefully"
+        }
+    },
+    {
+        "step_number": 96,
+        "timestamp": "873.32-876.88",
+        "action": "So we see here, make sure they go back in the right spot.",
+        "context": "clean, good grease on them.  So we see here, make sure they go back in the right spot.  There is an upper and lower on many cars.",
+        "frame": "frames/workshop_safetyy_frame_436.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "No physical risk or heavy lifting required.",
+            "ppe": [],
+            "warning": "Double-check the correct placement to avoid misinstallation.",
+            "efficiency_tip": "Use a visual checklist to ensure all parts are in place."
+        }
+    },
+    {
+        "step_number": 97,
+        "timestamp": "876.88-879.28",
+        "action": "There is an upper and lower on many cars.",
+        "context": "So we see here, make sure they go back in the right spot.  There is an upper and lower on many cars.  So that's pretty nasty grease there.",
+        "frame": "frames/workshop_safetyy_frame_438.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Lifting heavy car parts and working with greasy surfaces can lead to muscle strain or slipping accidents.",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Make sure to lift with your legs, not your back. Clean up spills immediately.",
+            "efficiency_tip": "Use a lifting assist tool if possible, and consider a non-slip mat for the work area."
+        }
+    },
+    {
+        "step_number": 98,
+        "timestamp": "879.28-881.12",
+        "action": "So that's pretty nasty grease there.",
+        "context": "There is an upper and lower on many cars.  So that's pretty nasty grease there.  We're going to clean that off good.",
+        "frame": "frames/workshop_safetyy_frame_439.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "Lifting heavy objects (cars) with potential for injury",
+            "ppe": [
+                "gloves",
+                "ladder safety gear"
+            ],
+            "warning": "Always lift with proper technique and have a spotter",
+            "efficiency_tip": "Use a hydraulic lift or jack to reduce physical strain"
+        }
+    },
+    {
+        "step_number": 99,
+        "timestamp": "897.04-900.00",
+        "action": "There's this one that goes in this hole, this one in this hole.",
+        "context": "So this is what I say.  There's this one that goes in this hole, this one in this hole.  So as this goes back on the vehicle, this is the lower and the other one's the upper.",
+        "frame": "frames/workshop_safetyy_frame_448.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "lifting heavy tools and manual torque may cause injury or strain",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Ensure proper lifting techniques and use assistance if necessary. Avoid applying excessive force.",
+            "efficiency_tip": "Use a lift-assist device or buddy system for heavy tools, and apply gentle but consistent torque"
+        }
+    },
+    {
+        "step_number": 100,
+        "timestamp": "900.00-906.20",
+        "action": "So as this goes back on the vehicle, this is the lower and the other one's the upper.",
+        "context": "There's this one that goes in this hole, this one in this hole.  So as this goes back on the vehicle, this is the lower and the other one's the upper.  So that matters.",
+        "frame": "frames/workshop_safetyy_frame_450.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "inadequate lubrication may lead to increased force or torque",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "ensure correct grease type and application to avoid excessive force",
+            "efficiency_tip": "use a grease gun with the correct nozzle tip for this task"
+        }
+    },
+    {
+        "step_number": 101,
+        "timestamp": "925.68-927.96",
+        "action": "But you don't want to make sure you're using the proper grease though.",
+        "context": "that I like.  But you don't want to make sure you're using the proper grease though.  It needs to be a brake grease.",
+        "frame": "frames/workshop_safetyy_frame_462.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Improper grease use can lead to reduced braking performance and increased risk of accidents.",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Always check the label before applying brake grease, and ensure proper application to avoid contamination.",
+            "efficiency_tip": "Use a grease gun with a needle applicator for precise application and minimize waste."
+        }
+    },
+    {
+        "step_number": 102,
+        "timestamp": "927.96-929.04",
+        "action": "It needs to be a brake grease.",
+        "context": "But you don't want to make sure you're using the proper grease though.  It needs to be a brake grease.  This is super high temperature.",
+        "frame": "frames/workshop_safetyy_frame_463.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "Injury risk from improper lubrication and high temperatures",
+            "ppe": [
+                "Gloves",
+                "Safety glasses"
+            ],
+            "warning": "Always check the grease type before applying, especially at high temperatures to avoid injuries.",
+            "efficiency_tip": "Use a silicone-based grease for brake systems to ensure proper lubrication and minimize risks."
+        }
+    },
+    {
+        "step_number": 103,
+        "timestamp": "929.04-932.40",
+        "action": "This is super high temperature.",
+        "context": "It needs to be a brake grease.  This is super high temperature.  So you've got to use something that's going to withstand that temperature.",
+        "frame": "frames/workshop_safetyy_frame_464.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "working with high-temperature materials requires specialized equipment and precautions",
+            "ppe": [
+                "heat-resistant gloves",
+                "safety glasses"
+            ],
+            "warning": "ensure proper ventilation, avoid skin contact, and monitor temperature levels",
+            "efficiency_tip": "use a silicone-based grease to reduce the risk of thermal degradation"
+        }
+    },
+    {
+        "step_number": 104,
+        "timestamp": "932.40-934.72",
+        "action": "So you've got to use something that's going to withstand that temperature.",
+        "context": "This is super high temperature.  So you've got to use something that's going to withstand that temperature.  Wheel bearing grease is not the right grease to use.",
+        "frame": "frames/workshop_safetyy_frame_466.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "Injury risk from working with high-temperature materials without proper protection.",
+            "ppe": [
+                "Heat-resistant gloves",
+                "Safety glasses"
+            ],
+            "warning": "Use heat-resistant materials and take regular breaks to avoid fatigue and heat exhaustion.",
+            "efficiency_tip": "Preheat the workspace or use cooling systems to reduce temperature exposure."
+        }
+    },
+    {
+        "step_number": 105,
+        "timestamp": "934.72-937.56",
+        "action": "Wheel bearing grease is not the right grease to use.",
+        "context": "So you've got to use something that's going to withstand that temperature.  Wheel bearing grease is not the right grease to use.  So don't put wheel bearing grease.",
+        "frame": "frames/workshop_safetyy_frame_467.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Incorrect grease choice for high temperature",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Use appropriate grease to avoid damage and potential fire hazards.",
+            "efficiency_tip": "Double-check product specifications before application."
+        }
+    },
+    {
+        "step_number": 106,
+        "timestamp": "937.56-938.76",
+        "action": "So don't put wheel bearing grease.",
+        "context": "Wheel bearing grease is not the right grease to use.  So don't put wheel bearing grease.  Don't use white lithium.",
+        "frame": "frames/workshop_safetyy_frame_468.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "Incorrect lubricant can lead to premature bearing failure and potential vehicle control loss.",
+            "ppe": [
+                "Gloves"
+            ],
+            "warning": "Always verify lubricant type and specifications before application.",
+            "efficiency_tip": "Consult relevant documentation or seek guidance from a qualified professional if unsure."
+        }
+    },
+    {
+        "step_number": 107,
+        "timestamp": "938.76-939.76",
+        "action": "Don't use white lithium.",
+        "context": "So don't put wheel bearing grease.  Don't use white lithium.  White lithium is going to pull off there in about two seconds.",
+        "frame": "frames/workshop_safetyy_frame_469.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "Incorrect grease can lead to premature bearing failure and injury from falling parts",
+            "ppe": [
+                "Gloves",
+                "Safety glasses"
+            ],
+            "warning": "Do not apply white lithium grease; it will deteriorate quickly. Use the correct grease for wheel bearings.",
+            "efficiency_tip": "Use a high-quality grease and follow the manufacturer's instructions to ensure proper application."
+        }
+    },
+    {
+        "step_number": 108,
+        "timestamp": "939.76-942.12",
+        "action": "White lithium is going to pull off there in about two seconds.",
+        "context": "Don't use white lithium.  White lithium is going to pull off there in about two seconds.  So don't use white lithium.",
+        "frame": "frames/workshop_safetyy_frame_469.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required to ensure safety",
+            "ppe": [
+                "Gloves"
+            ],
+            "warning": "Be prepared for sudden release of white lithium. Keep hands and eyes clear.",
+            "efficiency_tip": "Have materials ready before attempting this step."
+        }
+    },
+    {
+        "step_number": 109,
+        "timestamp": "942.12-944.16",
+        "action": "So don't use white lithium.",
+        "context": "White lithium is going to pull off there in about two seconds.  So don't use white lithium.  Use a brake grease.",
+        "frame": "frames/workshop_safetyy_frame_471.jpg",
+        "ai_analysis": {
+            "risk_level": "HIGH",
+            "reason": "Incorrect material choice for braking system",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Use appropriate materials to avoid damage or injury",
+            "efficiency_tip": "Choose a suitable brake grease to ensure safe and reliable braking"
+        }
+    },
+    {
+        "step_number": 110,
+        "timestamp": "944.16-946.04",
+        "action": "Use a brake grease.",
+        "context": "So don't use white lithium.  Use a brake grease.  Make sure that, and you don't have to go.",
+        "frame": "frames/workshop_safetyy_frame_472.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Incorrect lubricant choice can lead to premature wear",
+            "ppe": [],
+            "warning": "Use brake grease as specified to ensure proper braking performance and extend component life.",
+            "efficiency_tip": "Apply lubricant correctly to minimize waste and optimize results."
+        }
+    },
+    {
+        "step_number": 111,
+        "timestamp": "946.04-949.40",
+        "action": "Make sure that, and you don't have to go.",
+        "context": "Use a brake grease.  Make sure that, and you don't have to go.  Don't be globbin' this thing up where you're putting so much in there that the pin can't",
+        "frame": "frames/workshop_safetyy_frame_473.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "static equipment, minimal force required",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "blow excess grease away from eyes and skin",
+            "efficiency_tip": "use a clean brush to apply grease for precise application"
+        }
+    },
+    {
+        "step_number": 112,
+        "timestamp": "967.60-968.60",
+        "action": "Blow it out.",
+        "context": "Don't spray it out.  Blow it out.  Once he gets the big stuff out of there, he'll spray it out with some brake clean.",
+        "frame": "frames/workshop_safetyy_frame_483.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "exposure to chemicals (brake clean)",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "avoid inhaling fumes and ensure good ventilation",
+            "efficiency_tip": "wear protective gear to prevent skin and eye irritation"
+        }
+    },
+    {
+        "step_number": 113,
+        "timestamp": "968.60-974.60",
+        "action": "Once he gets the big stuff out of there, he'll spray it out with some brake clean.",
+        "context": "Blow it out.  Once he gets the big stuff out of there, he'll spray it out with some brake clean.  Get it clean.",
+        "frame": "frames/workshop_safetyy_frame_484.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Using brake clean and compressed air to blow out debris can pose a moderate risk of chemical exposure and eye irritation.",
+            "ppe": [
+                "safety glasses",
+                "respirator"
+            ],
+            "warning": "Use proper ventilation, avoid inhaling fumes, and keep skin covered.",
+            "efficiency_tip": "Wear gloves to protect hands from chemicals and debris."
+        }
+    },
+    {
+        "step_number": 114,
+        "timestamp": "974.60-975.60",
+        "action": "Get it clean.",
+        "context": "Once he gets the big stuff out of there, he'll spray it out with some brake clean.  Get it clean.  And he'll blow it out with some air.",
+        "frame": "frames/workshop_safetyy_frame_487.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "chemicals and compressed air can be hazardous if not handled properly",
+            "ppe": [
+                "gloves",
+                "ventilated mask"
+            ],
+            "warning": "use chemical resistant gloves, ventilate workspace when blowing out air",
+            "efficiency_tip": "shake off excess brake clean before blowing out air to reduce waste"
+        }
+    },
+    {
+        "step_number": 115,
+        "timestamp": "975.60-980.96",
+        "action": "And he'll blow it out with some air.",
+        "context": "Get it clean.  And he'll blow it out with some air.  And now this takes a few minutes.",
+        "frame": "frames/workshop_safetyy_frame_487.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Using compressed air can pose risk of eye injury or respiratory issues",
+            "ppe": [
+                "safety glasses",
+                "mask"
+            ],
+            "warning": "Make sure air is released slowly and keep a safe distance from face",
+            "efficiency_tip": "Use a blower with adjustable airflow to reduce pressure"
+        }
+    },
+    {
+        "step_number": 116,
+        "timestamp": "980.96-982.80",
+        "action": "And now this takes a few minutes.",
+        "context": "And he'll blow it out with some air.  And now this takes a few minutes.  I get it.",
+        "frame": "frames/workshop_safetyy_frame_490.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "No high-risk activities involved.",
+            "ppe": [],
+            "warning": "Be mindful of your surroundings and ensure the area is clear before proceeding.",
+            "efficiency_tip": "Keep the air source nearby to minimize delays."
+        }
+    },
+    {
+        "step_number": 117,
+        "timestamp": "982.80-983.80",
+        "action": "I get it.",
+        "context": "And now this takes a few minutes.  I get it.  I can tell you right now, if you weren't on video and Clayton's sitting over here doing",
+        "frame": "frames/workshop_safetyy_frame_491.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "minimal risk due to familiarity with task",
+            "ppe": [],
+            "warning": "still follow proper procedure to avoid complacency",
+            "efficiency_tip": "develop muscle memory for faster execution"
+        }
+    },
+    {
+        "step_number": 118,
+        "timestamp": "987.44-990.52",
+        "action": "this and he's been doing this, he does this all the time.",
+        "context": "I can tell you right now, if you weren't on video and Clayton's sitting over here doing  this and he's been doing this, he does this all the time.  There's no way that this corner is going to take more than 25 minutes to a half hour to",
+        "frame": "frames/workshop_safetyy_frame_493.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Repetitive task with minimal risk",
+            "PPE": [
+                "Safety glasses"
+            ],
+            "warning": "Maintain focus, avoid distractions",
+            "efficiency_tip": "Use a timer to stay on track"
+        }
+    },
+    {
+        "step_number": 119,
+        "timestamp": "990.52-994.76",
+        "action": "There's no way that this corner is going to take more than 25 minutes to a half hour to",
+        "context": "this and he's been doing this, he does this all the time.  There's no way that this corner is going to take more than 25 minutes to a half hour to  do.",
+        "frame": "frames/workshop_safetyy_frame_495.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required; repeated motion may lead to fatigue and decreased precision.",
+            "ppe": [
+                "gloves"
+            ],
+            "warning": "Take regular breaks to avoid strain and maintain focus.",
+            "efficiency_tip": "Consider using a cornering tool for improved leverage and reduced effort."
+        }
+    },
+    {
+        "step_number": 120,
+        "timestamp": "994.76-995.76",
+        "action": "do.",
+        "context": "There's no way that this corner is going to take more than 25 minutes to a half hour to  do.  Most brake jobs you get paid, you know, 1.2, 1.4, 1.5.",
+        "frame": "frames/workshop_safetyy_frame_497.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required for brake job",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Ensure proper clearance and avoid over-tightening",
+            "efficiency_tip": "Use a torque wrench to ensure accurate tightening"
+        }
+    },
+    {
+        "step_number": 121,
+        "timestamp": "995.76-999.92",
+        "action": "Most brake jobs you get paid, you know, 1.2, 1.4, 1.5.",
+        "context": "do.  Most brake jobs you get paid, you know, 1.2, 1.4, 1.5.  So there's no excuse not to do this.",
+        "frame": "frames/workshop_safetyy_frame_497.jpg",
+        "ai_analysis": {
+            "risk_level": "MEDIUM",
+            "reason": "Moderate force required for brake job",
+            "ppe": [
+                "gloves",
+                "safety glasses"
+            ],
+            "warning": "Apply even pressure and avoid sudden movements to prevent injury",
+            "efficiency_tip": "Use a torque wrench for precise measurements to reduce risk of over-tightening"
+        }
+    },
+    {
+        "step_number": 122,
+        "timestamp": "1005.76-1008.60",
+        "action": "No squeaks, no vibrations, none of that.",
+        "context": "And again, not having to come back.  No squeaks, no vibrations, none of that.  So, don't be shy about the brake clean.",
+        "frame": "frames/workshop_safetyy_frame_502.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Minimal risk; cleaning brake components after bead blasting",
+            "PPE": [
+                "Gloves"
+            ],
+            "warning": "Ensure all loose debris is removed to prevent interference with braking performance",
+            "efficiency_tip": "Use a soft-bristled brush or cloth to effectively remove grit without spreading it around"
+        }
+    },
+    {
+        "step_number": 123,
+        "timestamp": "1056.40-1069.60",
+        "action": "Now, what he's doing now is he's just making sure there's no grit from the bead blaster",
+        "context": "Sometimes we've got to be reminded.  Now, what he's doing now is he's just making sure there's no grit from the bead blaster  in the bolt hole.",
+        "frame": "frames/workshop_safetyy_frame_528.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "No mechanical hazards involved.",
+            "ppe": [],
+            "warning": "Verify clearness of bolt hole before proceeding.",
+            "efficiency_tip": "Use a small brush to quickly remove debris."
+        }
+    },
+    {
+        "step_number": 124,
+        "timestamp": "1069.60-1072.36",
+        "action": "in the bolt hole.",
+        "context": "Now, what he's doing now is he's just making sure there's no grit from the bead blaster  in the bolt hole.  Make sure there's no grit at all on it.",
+        "frame": "frames/workshop_safetyy_frame_534.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "Minimal risk of injury or equipment damage",
+            "ppe": [
+                "Gloves"
+            ],
+            "warning": "Ensure thorough cleaning to prevent debris accumulation",
+            "efficiency_tip": "Use a soft-bristled brush or cloth for efficient grit removal"
+        }
+    },
+    {
+        "step_number": 125,
+        "timestamp": "1072.36-1079.60",
+        "action": "Make sure there's no grit at all on it.",
+        "context": "in the bolt hole.  Make sure there's no grit at all on it.  Now, this is where you just want to use the right amount.",
+        "frame": "frames/workshop_safetyy_frame_536.jpg",
+        "ai_analysis": {
+            "risk_level": "LOW",
+            "reason": "minimal risk of contamination or foreign material interference",
+            "ppe": [],
+            "warning": "ensure surface cleanliness to prevent assembly issues",
+            "efficiency_tip": "use a clean cloth or brush if necessary, before proceeding"
+        }
+    }
+]

@@ -1,0 +1,12 @@
+{
+  "name": "mechanic-safety-assistant",
+  "version": "1.0.0",
+  "description": "AI-Powered Mechanic Safety Assistant",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

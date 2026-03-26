@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mechanic Safety Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@400;600;700&family=Exo+2:wght@300;600;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="noise-overlay"></div>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-icon">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 3L33 10.5V25.5L18 33L3 25.5V10.5L18 3Z" stroke="#F97316" stroke-width="1.5" fill="none"/>
+            <path d="M18 10L25 14V22L18 26L11 22V14L18 10Z" stroke="#F97316" stroke-width="1" fill="rgba(249,115,22,0.1)"/>
+            <circle cx="18" cy="18" r="2.5" fill="#F97316"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">MECH<span class="brand-accent">SAFE</span></span>
+          <span class="brand-sub">AI Safety Assistant v1.0</span>
+        </div>
+      </div>
+      <div class="header-status">
+        <span class="status-dot"></span>
+        <span class="status-label">SYSTEM ONLINE</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-layout">
+
+    <!-- ══════════════════════════════
+         MODULE 01 — STEP BROWSER
+    ════════════════════════════════ -->
+    <section class="panel-section" id="section-browser">
+      <div class="section-label">
+        <span class="section-tag">MODULE 01</span>
+        <h2>Repair Step Browser</h2>
+      </div>
+
+      <!-- Video Selector -->
+      <div class="selector-bar">
+        <label class="field-label" for="videoSelect">SELECT PROCEDURE</label>
+        <div class="select-wrapper">
+          <select id="videoSelect">
+            <option value="">— Choose a repair procedure —</option>
+            <option value="brake_beginner">Brake Beginner</option>
+            <option value="brake_pro">Brake Pro</option>
+            <option value="oil_change">Oil Change</option>
+            <option value="workshop_safety">Workshop Safety</option>
+          </select>
+          <div class="select-arrow">▾</div>
+        </div>
+      </div>
+
+      <!-- Step Viewer (hidden until loaded) -->
+      <div class="viewer-grid" id="stepViewer" style="display:none">
+
+        <!-- Left: Frame + Action -->
+        <div class="viewer-left">
+          <div class="frame-card">
+            <div class="frame-header">
+              <span class="frame-label">FRAME CAPTURE</span>
+              <span class="frame-ts mono" id="stepTimestamp">—</span>
+            </div>
+            <div class="frame-wrap">
+              <img id="stepImage" src="" alt="Step frame"/>
+              <div class="frame-missing" id="frameMissing">
+                <svg viewBox="0 0 64 64" fill="none">
+                  <rect x="8" y="8" width="48" height="48" rx="4" stroke="#555" stroke-width="2"/>
+                  <line x1="8" y1="8" x2="56" y2="56" stroke="#555" stroke-width="2"/>
+                  <line x1="56" y1="8" x2="8" y2="56" stroke="#555" stroke-width="2"/>
+                </svg>
+                <p>Frame not available</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="action-card">
+            <span class="action-tag">ACTION</span>
+            <p class="action-text" id="stepAction">—</p>
+          </div>
+        </div>
+
+        <!-- Right: AI Safety Panel -->
+        <div class="viewer-right">
+          <div class="safety-panel">
+            <div class="safety-header">
+              <span>AI SAFETY ANALYSIS</span>
+              <div class="risk-badge" id="riskBadge">—</div>
+            </div>
+            <div class="safety-grid">
+              <div class="safety-row">
+                <div class="safety-icon">📌</div>
+                <div class="safety-content">
+                  <span class="safety-field-label">REASON</span>
+                  <p class="safety-value" id="safetyReason">—</p>
+                </div>
+              </div>
+              <div class="safety-row">
+                <div class="safety-icon">🦺</div>
+                <div class="safety-content">
+                  <span class="safety-field-label">PPE REQUIRED</span>
+                  <div class="ppe-tags" id="safetyPpe"></div>
+                </div>
+              </div>
+              <div class="safety-row warning-row">
+                <div class="safety-icon">⚠️</div>
+                <div class="safety-content">
+                  <span class="safety-field-label">WARNING</span>
+                  <p class="safety-value" id="safetyWarning">—</p>
+                </div>
+              </div>
+              <div class="safety-row tip-row">
+                <div class="safety-icon">⚡</div>
+                <div class="safety-content">
+                  <span class="safety-field-label">EFFICIENCY TIP</span>
+                  <p class="safety-value" id="safetyTip">—</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Navigation -->
+      <div class="nav-bar" id="navBar" style="display:none">
+        <button class="nav-btn" id="btnPrev" disabled>
+          <span>←</span> PREV
+        </button>
+        <div class="progress-block">
+          <div class="progress-label" id="progressLabel">Step — / —</div>
+          <div class="progress-track">
+            <div class="progress-fill" id="progressFill" style="width:0%"></div>
+          </div>
+        </div>
+        <button class="nav-btn" id="btnNext">
+          NEXT <span>→</span>
+        </button>
+      </div>
+
+      <!-- States -->
+      <div class="empty-state" id="emptyState">
+        <div class="empty-icon">🔧</div>
+        <p>Select a repair procedure to begin</p>
+      </div>
+      <div class="loading-state" id="loadingState" style="display:none">
+        <div class="spinner"></div>
+        <p>Loading steps...</p>
+      </div>
+      <div class="error-state" id="errorState" style="display:none">
+        <div class="empty-icon">⚠️</div>
+        <p id="errorMsg">Could not load steps.</p>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════
+         MODULE 02 — IMAGE ANALYZER
+    ════════════════════════════════ -->
+    <section class="panel-section" id="section-analyzer">
+      <div class="section-label">
+        <span class="section-tag">MODULE 02</span>
+        <h2>Image Safety Analyzer</h2>
+      </div>
+
+      <div class="analyzer-layout">
+
+        <!-- Upload + Controls -->
+        <div class="upload-panel">
+
+          <div class="upload-drop-zone" id="dropZone">
+            <div class="drop-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="4" y="4" width="40" height="40" rx="4" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/>
+                <path d="M24 16V32M16 24L24 16L32 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <p class="drop-label">Drop image here or</p>
+            <label class="file-btn" for="imageUpload">Choose File</label>
+            <input type="file" id="imageUpload" accept="image/*"/>
+            <p class="drop-hint">JPG · PNG · WEBP</p>
+          </div>
+
+          <div class="upload-preview" id="uploadPreview" style="display:none">
+            <img id="previewImg" src="" alt="Preview"/>
+            <button class="clear-btn" id="clearImage">✕ Clear</button>
+          </div>
+
+          <div class="analyzer-controls">
+            <label class="field-label" for="taskSelect">TASK TYPE</label>
+            <div class="select-wrapper">
+              <select id="taskSelect">
+                <option value="">— Select task type —</option>
+                <option value="brake_beginner">Brake Beginner</option>
+                <option value="brake_pro">Brake Pro</option>
+                <option value="oil_change">Oil Change</option>
+                <option value="workshop_safety">Workshop Safety</option>
+              </select>
+              <div class="select-arrow">▾</div>
+            </div>
+            <button class="analyze-btn" id="analyzeBtn">
+              <span>⚡</span> ANALYZE IMAGE
+            </button>
+          </div>
+        </div>
+
+        <!-- Result -->
+        <div class="result-panel" id="analyzeResult" style="display:none">
+          <div class="result-badge">🤖 AI MATCH RESULT</div>
+          <p class="result-hint">Based on your uploaded image, this is the closest matching repair step.</p>
+
+          <div class="result-frame-wrap">
+            <img id="resultImage" src="" alt="Matched frame"/>
+            <div class="result-frame-missing" id="resultFrameMissing" style="display:none">
+              <p>Frame not available</p>
+            </div>
+          </div>
+
+          <div class="result-action-row">
+            <span class="action-tag">ACTION</span>
+            <p class="action-text" id="resultAction">—</p>
+          </div>
+
+          <div class="result-ts-row">
+            <span class="safety-field-label">TIMESTAMP</span>
+            <span class="mono" id="resultTimestamp">—</span>
+          </div>
+
+          <div class="safety-panel result-safety">
+            <div class="safety-header">
+              <span>AI SAFETY ANALYSIS</span>
+              <div class="risk-badge" id="resultRiskBadge">—</div>
+            </div>
+            <div class="safety-grid">
+              <div class="safety-row">
+                <div class="safety-icon">📌</div>
+                <div class="safety-content">
+                  <span class="safety-field-label">REASON</span>
+                  <p class="safety-value" id="resultReason">—</p>
+                </div>
+              </div>
+              <div class="safety-row">
+                <div class="safety-icon">🦺</div>
+                <div class="safety-content">
+                  <span class="safety-field-label">PPE REQUIRED</span>
+                  <div class="ppe-tags" id="resultPpe"></div>
+                </div>
+              </div>
+              <div class="safety-row warning-row">
+                <div class="safety-icon">⚠️</div>
+                <div class="safety-content">
+                  <span class="safety-field-label">WARNING</span>
+                  <p class="safety-value" id="resultWarning">—</p>
+                </div>
+              </div>
+              <div class="safety-row tip-row">
+                <div class="safety-icon">⚡</div>
+                <div class="safety-content">
+                  <span class="safety-field-label">EFFICIENCY TIP</span>
+                  <p class="safety-value" id="resultTip">—</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="analyze-empty" id="analyzeEmpty">
+          <div class="empty-icon">🔍</div>
+          <p>Upload an image and select a task to get safety guidance</p>
+        </div>
+        <div class="analyze-loading" id="analyzeLoading" style="display:none">
+          <div class="spinner"></div>
+          <p>Analyzing image...</p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    MECHSAFE AI — Protecting mechanics one step at a time
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
